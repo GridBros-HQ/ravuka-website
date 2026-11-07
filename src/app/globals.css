@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-emerald: #008f55;
+  --color-brand-yellow: #ffd400;
+  --color-brand-mint: #a8efc5;
+  --color-brand-white: #ffffff;
+  --color-brand-charcoal: #17221d;
+  --font-sans: var(--font-inter), sans-serif;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #17221d;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), sans-serif;
+}
