@@ -1,4 +1,5 @@
 import Container from "@/components/layout/Container";
+import { team } from "@/content/team";
 import PageHeader from "@/components/sections/PageHeader";
 import Badge from "@/components/ui/Badge";
 import Button from "@/components/ui/Button";
@@ -70,6 +71,38 @@ export default function AboutPage() {
               ))}
             </ul>
           </div>
+          <div>
+            <h2 className="font-display text-3xl font-bold text-white">
+              Founding team
+            </h2>
+            <p className="mt-4 max-w-3xl text-lg text-white/80">
+              GridBroz Technologies is built by three developers and founders.
+            </p>
+            <ul className="mt-6 grid gap-6 sm:grid-cols-3">
+              {team.map((member) => {
+                const initials = member.name
+                  .split(" ")
+                  .map((part) => part[0])
+                  .join("");
+
+                return (
+                  <Card as="li" key={member.name} className="text-center">
+                    <div
+                      aria-hidden="true"
+                      className="mx-auto flex size-16 items-center justify-center rounded-full border border-white/20 bg-white/10 font-display text-xl font-bold text-white"
+                    >
+                      {initials}
+                    </div>
+                    <h3 className="mt-4 font-display text-lg font-bold text-white">
+                      {member.name}
+                    </h3>
+                    <p className="mt-1 text-sm text-white/70">{member.role}</p>
+                  </Card>
+                );
+              })}
+            </ul>
+          </div>
+          {/* TODO: add photos and short bios when available */}
           <div className="text-center">
             <p className="font-display text-2xl font-bold text-white">
               Build Beyond Boundaries.
@@ -80,7 +113,6 @@ export default function AboutPage() {
           </div>
           {/* TODO: add the company story */}
           {/* TODO: add the mission and vision */}
-          {/* TODO: add the founding team */}
         </Container>
       </section>
     </>
