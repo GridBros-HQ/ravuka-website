@@ -2,6 +2,7 @@
 
 @theme {
   --color-brand-emerald: #008f55;
+  --color-brand-emerald-dark: #007a49;
   --color-brand-yellow: #ffd400;
   --color-brand-mint: #a8efc5;
   --color-brand-white: #ffffff;
@@ -18,4 +19,10 @@ body {
   background-color: var(--background);
   color: var(--foreground);
   font-family: var(--font-inter), sans-serif;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand-charcoal);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px var(--color-brand-mint);
 }

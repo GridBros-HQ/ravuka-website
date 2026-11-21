@@ -16,10 +16,13 @@ These rules govern all development on this project. Every contributor (human or 
 | Name     | Hex       | Usage notes                                      |
 | -------- | --------- | ------------------------------------------------ |
 | Emerald  | `#008F55` | Primary brand colour, text, buttons, accents     |
+| Emerald Dark | `#007A49` | Small text and button fills on light backgrounds (AA-safe). Not for large decorative use. |
 | Yellow   | `#FFD400` | Backgrounds only (never as text on white)        |
 | Mint     | `#A8EFC5` | Light accents, highlights, secondary backgrounds |
 | White    | `#FFFFFF` | Page backgrounds, card backgrounds               |
 | Charcoal | `#17221D` | Body text, headings, text on Yellow backgrounds  |
+
+Text on Mint must be Charcoal. Use brand-emerald only for large text (24px+, or 18.66px+ bold), icons and accents.
 
 - No other colours except neutral tints derived from Charcoal.
 
