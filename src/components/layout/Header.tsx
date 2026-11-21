@@ -4,6 +4,7 @@ import { navItems } from "@/content/navigation";
 import Button from "@/components/ui/Button";
 import Container from "./Container";
 import MobileNav from "./MobileNav";
+import NavLink from "./NavLink";
 
 export default function Header() {
   return (
@@ -20,15 +21,14 @@ export default function Header() {
         </Link>
         <nav aria-label="Main navigation" className="hidden items-center gap-6 md:flex">
           {navItems.map((item) => (
-            <Link
-              className="text-sm font-medium text-white/80 decoration-brand-pink decoration-2 underline-offset-8 hover:text-white hover:underline"
-              href={item.href}
+            <NavLink
               key={item.href}
+              href={item.href}
+              className="text-sm font-medium text-white/80 decoration-brand-pink decoration-2 underline-offset-8 hover:text-white hover:underline"
             >
               {item.label}
-            </Link>
+            </NavLink>
           ))}
-          {/* TODO: active-link indicator when pages exist */}
           <Button href="/contact">Request a quote</Button>
         </nav>
         <MobileNav />

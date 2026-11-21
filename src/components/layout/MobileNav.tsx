@@ -1,9 +1,9 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useState } from "react";
 import { navItems } from "@/content/navigation";
 import Button from "@/components/ui/Button";
+import NavLink from "./NavLink";
 
 export default function MobileNav() {
   const [isOpen, setIsOpen] = useState(false);
@@ -40,13 +40,14 @@ export default function MobileNav() {
         <ul className="mx-auto max-w-6xl px-4 py-2 sm:px-6">
           {navItems.map((item) => (
             <li key={item.href}>
-              <Link
-                className="block py-3 text-white/90 hover:text-white"
+              <NavLink
+                key={item.href}
                 href={item.href}
                 onClick={() => setIsOpen(false)}
+                className="block py-3 text-white/90 hover:text-white"
               >
                 {item.label}
-              </Link>
+              </NavLink>
             </li>
           ))}
         </ul>
