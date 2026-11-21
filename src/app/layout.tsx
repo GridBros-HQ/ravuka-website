@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter, Oxanium } from "next/font/google";
 import Footer from "@/components/layout/Footer";
 import Header from "@/components/layout/Header";
+import CtaBand from "@/components/sections/CtaBand";
 import "./globals.css";
 
 const inter = Inter({
@@ -40,6 +41,8 @@ export default function RootLayout({
         <main className="flex-1" id="main-content">
           {children}
         </main>
+        {/* TODO: hide on /contact when that page exists */}
+        <CtaBand />
         <Footer />
       </body>
     </html>

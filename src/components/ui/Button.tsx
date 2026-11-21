@@ -3,7 +3,7 @@ import type { ButtonHTMLAttributes, ReactNode } from "react";
 
 import { cn } from "@/lib/cn";
 
-type Variant = "primary" | "secondary" | "outline";
+type Variant = "primary" | "secondary" | "outline" | "dark";
 type Size = "md" | "lg";
 
 type SharedProps = {
@@ -31,6 +31,7 @@ const variantClasses: Record<Variant, string> = {
     "bg-brand-cyan text-brand-navy hover:brightness-110 hover:shadow-lg hover:shadow-brand-cyan/40 active:brightness-95",
   outline:
     "border-2 border-white/30 bg-transparent text-white hover:border-brand-cyan hover:text-brand-cyan active:bg-white/5",
+  dark: "bg-brand-navy text-white hover:bg-white hover:text-brand-navy active:brightness-95",
 };
 
 function getClasses(variant: Variant, size: Size, className?: string) {
