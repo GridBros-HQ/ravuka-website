@@ -16,7 +16,7 @@ export default function Divisions() {
         </p>
         <div className="mt-10 grid gap-6 md:grid-cols-2">
           <Card as="article" interactive className="flex flex-col">
-            <Badge>Coming soon</Badge>
+            <Badge className="self-start">Coming soon</Badge>
             <h3 className="mt-4 font-display text-xl font-bold text-white">
               Our software products
             </h3>
@@ -30,7 +30,7 @@ export default function Divisions() {
             </Button>
           </Card>
           <Card as="article" interactive className="flex flex-col">
-            <Badge variant="cyan">For clients</Badge>
+            <Badge variant="cyan" className="self-start">For clients</Badge>
             <h3 className="mt-4 font-display text-xl font-bold text-white">
               Custom software and services
             </h3>
