@@ -8,13 +8,7 @@
   --color-brand-cyan: #00d5e8;
   --color-brand-navy: #090b20;
   --font-display: var(--font-oxanium), "Arial Black", sans-serif;
-
-  /* TODO: remove old emerald/mint/charcoal tokens in the restyle task */
-  --color-brand-emerald: #008f55;
-  --color-brand-emerald-dark: #007a49;
-  --color-brand-mint: #a8efc5;
   --color-brand-white: #ffffff;
-  --color-brand-charcoal: #17221d;
   --font-sans: var(--font-inter), sans-serif;
 }
 
@@ -23,8 +17,12 @@
 }
 
 :root {
-  --background: #ffffff;
-  --foreground: #17221d;
+  --background: #090b20;
+  --foreground: #ffffff;
+}
+
+html {
+  color-scheme: dark;
 }
 
 body {
@@ -33,8 +31,26 @@ body {
   font-family: var(--font-inter), sans-serif;
 }
 
+@layer base {
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+  }
+}
+
 :focus-visible {
-  outline: 2px solid var(--color-brand-charcoal);
+  outline: 2px solid var(--color-brand-cyan);
   outline-offset: 2px;
-  box-shadow: 0 0 0 4px var(--color-brand-mint);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

@@ -29,9 +29,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${inter.variable} ${oxanium.variable}`}>
-      <body className="flex min-h-screen flex-col bg-brand-white text-brand-charcoal antialiased">
+      <body className="flex min-h-screen flex-col bg-brand-navy text-brand-white antialiased">
         <a
-          className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-brand-yellow focus:px-4 focus:py-2 focus:text-brand-charcoal"
+          className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-brand-yellow focus:px-4 focus:py-2 focus:text-brand-navy"
           href="#main-content"
         >
           Skip to main content

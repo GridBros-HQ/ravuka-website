@@ -18,8 +18,8 @@ export default function Card({
   return (
     <Component
       className={cn(
-        "rounded-2xl border border-brand-charcoal/10 bg-brand-white p-6 shadow-sm",
-        interactive && "motion-safe:transition-shadow hover:shadow-md",
+        "rounded-2xl border border-white/10 bg-white/5 p-6 text-white backdrop-blur-sm",
+        interactive && "motion-safe:transition-colors hover:border-white/20 hover:bg-white/10",
         className,
       )}
     >

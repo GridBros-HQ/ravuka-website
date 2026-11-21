@@ -1,29 +1,34 @@
 import Link from "next/link";
+import { GridBrozLogo } from "@/components/brand";
 import { navItems } from "@/content/navigation";
+import Button from "@/components/ui/Button";
 import Container from "./Container";
 import MobileNav from "./MobileNav";
 
 export default function Header() {
   return (
-    <header className="sticky top-0 z-40 border-b border-brand-charcoal/10 bg-brand-white">
+    <header className="sticky top-0 z-40 border-b border-white/10 bg-brand-navy/90 backdrop-blur">
       <Container className="flex items-center justify-between py-4">
-        <Link aria-label="GridBroz Technologies home" className="text-brand-charcoal" href="/">
-          {/* TODO: The logo SVG replaces this wordmark. */}
-          <span className="block text-lg font-bold leading-tight">GridBroz</span>
-          <span className="block text-[0.625rem] font-semibold uppercase tracking-[0.2em]">
-            Technologies
+        <Link href="/" aria-label="GridBroz Technologies home" className="shrink-0">
+          <span className="sm:hidden">
+            <GridBrozLogo variant="horizontal" theme="dark" size="sm" />
+          </span>
+          <span className="hidden sm:inline-flex">
+            <GridBrozLogo variant="horizontal" theme="dark" size="md" />
           </span>
         </Link>
         <nav aria-label="Main navigation" className="hidden items-center gap-6 md:flex">
           {navItems.map((item) => (
             <Link
-              className="text-sm font-medium text-brand-charcoal underline-offset-4 hover:underline"
+              className="text-sm font-medium text-white/80 decoration-brand-pink decoration-2 underline-offset-8 hover:text-white hover:underline"
               href={item.href}
               key={item.href}
             >
               {item.label}
             </Link>
           ))}
+          {/* TODO: active-link indicator when pages exist */}
+          <Button href="/contact">Request a quote</Button>
         </nav>
         <MobileNav />
       </Container>

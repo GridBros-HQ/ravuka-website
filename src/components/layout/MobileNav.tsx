@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { navItems } from "@/content/navigation";
+import Button from "@/components/ui/Button";
 
 export default function MobileNav() {
   const [isOpen, setIsOpen] = useState(false);
@@ -24,7 +25,7 @@ export default function MobileNav() {
         aria-controls="mobile-navigation"
         aria-expanded={isOpen}
         aria-label={isOpen ? "Close navigation" : "Open navigation"}
-        className="rounded border border-brand-charcoal/10 px-3 py-2 text-sm font-medium text-brand-charcoal"
+        className="rounded-lg border border-white/20 px-3 py-2 text-sm font-medium text-white hover:bg-white/10"
         onClick={() => setIsOpen((open) => !open)}
         type="button"
       >
@@ -32,7 +33,7 @@ export default function MobileNav() {
       </button>
       <nav
         aria-label="Mobile navigation"
-        className="absolute inset-x-0 top-full border-b border-brand-charcoal/10 bg-brand-white"
+        className="absolute inset-x-0 top-full border-b border-white/10 bg-brand-navy"
         hidden={!isOpen}
         id="mobile-navigation"
       >
@@ -40,7 +41,7 @@ export default function MobileNav() {
           {navItems.map((item) => (
             <li key={item.href}>
               <Link
-                className="block py-3 text-brand-charcoal underline-offset-4 hover:underline"
+                className="block py-3 text-white/90 hover:text-white"
                 href={item.href}
                 onClick={() => setIsOpen(false)}
               >
@@ -49,6 +50,11 @@ export default function MobileNav() {
             </li>
           ))}
         </ul>
+        <div className="mx-auto max-w-6xl px-4 pb-4 sm:px-6">
+          <Button href="/contact" className="w-full">
+            Request a quote
+          </Button>
+        </div>
       </nav>
     </div>
   );
