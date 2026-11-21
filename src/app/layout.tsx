@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
+import Footer from "@/components/layout/Footer";
+import Header from "@/components/layout/Header";
 import "./globals.css";
 
 const inter = Inter({
@@ -20,8 +22,18 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={inter.variable}>
-      <body className="min-h-screen bg-brand-white text-brand-charcoal antialiased">
-        {children}
+      <body className="flex min-h-screen flex-col bg-brand-white text-brand-charcoal antialiased">
+        <a
+          className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-brand-yellow focus:px-4 focus:py-2 focus:text-brand-charcoal"
+          href="#main-content"
+        >
+          Skip to main content
+        </a>
+        <Header />
+        <main className="flex-1" id="main-content">
+          {children}
+        </main>
+        <Footer />
       </body>
     </html>
   );
