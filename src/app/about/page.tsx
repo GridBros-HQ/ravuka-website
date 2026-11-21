@@ -1,0 +1,88 @@
+import Container from "@/components/layout/Container";
+import PageHeader from "@/components/sections/PageHeader";
+import Badge from "@/components/ui/Badge";
+import Button from "@/components/ui/Button";
+import Card from "@/components/ui/Card";
+
+export const metadata = {
+  title: "About",
+  description:
+    "A software and technology company building products and solutions that businesses can depend on.",
+};
+
+export default function AboutPage() {
+  return (
+    <>
+      <PageHeader
+        title="About GridBroz Technologies"
+        intro="A software and technology company building products and solutions that businesses can depend on."
+      />
+      <section className="py-16 sm:py-20">
+        <Container className="space-y-16">
+          <div className="grid gap-6 md:grid-cols-2">
+            <Card as="article">
+              <h2 className="font-display text-xl font-bold text-white">
+                Our own software products
+              </h2>
+              <p className="mt-3 text-white/80">
+                We design, build and maintain software products that we own,
+                starting with a point-of-sale and business management system for
+                businesses in Kenya.
+              </p>
+            </Card>
+            <Card as="article">
+              <h2 className="font-display text-xl font-bold text-white">
+                Services for clients
+              </h2>
+              <p className="mt-3 text-white/80">
+                We build websites, online stores, custom software and
+                AI-powered tools for clients, and provide consulting and
+                technical support.
+              </p>
+            </Card>
+          </div>
+          <div>
+            <h2 className="font-display text-3xl font-bold text-white">
+              Our ambition
+            </h2>
+            <p className="mt-4 max-w-3xl text-lg text-white/80">
+              To grow GridBroz into a recognised technology brand with multiple
+              software products serving businesses and organisations.
+            </p>
+          </div>
+          <div>
+            <h2 className="font-display text-3xl font-bold text-white">
+              What we stand for
+            </h2>
+            <ul className="mt-6 flex flex-wrap gap-3">
+              {[
+                "Innovative",
+                "Professional",
+                "Modern",
+                "Reliable",
+                "Technology-driven",
+                "Creative",
+                "Business-focused",
+              ].map((word) => (
+                <li key={word}>
+                  <Badge variant="outline">{word}</Badge>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div className="text-center">
+            <p className="font-display text-2xl font-bold text-white">
+              Build Beyond Boundaries.
+            </p>
+            <Button className="mt-6" href="/contact">
+              Get in touch
+            </Button>
+          </div>
+          {/* TODO: add the company story */}
+          {/* TODO: add the mission and vision */}
+          {/* TODO: add the founding team */}
+        </Container>
+      </section>
+    </>
+  );
+}
