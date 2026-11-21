@@ -19,8 +19,12 @@ const oxanium = Oxanium({
 });
 
 export const metadata: Metadata = {
-  title: "GridBroz Technologies | Build Beyond Boundaries",
-  description: "GridBroz Technologies official website. Build Beyond Boundaries.",
+  title: {
+    default: "GridBroz Technologies | Build Beyond Boundaries",
+    template: "%s | GridBroz Technologies",
+  },
+  description:
+    "GridBroz Technologies builds software products and custom technology solutions for businesses. Build Beyond Boundaries.",
 };
 
 export default function RootLayout({
