@@ -111,7 +111,7 @@ export default function QuoteForm() {
 
   if (isSent) {
     return (
-      <div role="status" className="space-y-4">
+      <div role="status" className="mt-6 space-y-4">
         <p>Thank you. We have received your request and will reply soon.</p>
         <Button
           variant="outline"
