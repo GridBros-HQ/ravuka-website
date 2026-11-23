@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Inter, Oxanium } from "next/font/google";
 import Footer from "@/components/layout/Footer";
 import Header from "@/components/layout/Header";
+import OfflineBanner from "@/components/layout/OfflineBanner";
 import CtaBandGate from "@/components/sections/CtaBandGate";
 import { siteUrl } from "@/lib/site-url";
 import "./globals.css";
@@ -54,6 +55,7 @@ export default function RootLayout({
         >
           Skip to main content
         </a>
+        <OfflineBanner />
         <Header />
         <main className="flex-1" id="main-content">
           {children}
