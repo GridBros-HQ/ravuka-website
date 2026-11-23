@@ -6,7 +6,7 @@ import CtaBand from "./CtaBand";
 export default function CtaBandGate() {
   const pathname = usePathname();
 
-  if (pathname.startsWith("/contact")) return null;
+  if (pathname === "/" || pathname.startsWith("/contact")) return null;
 
   return <CtaBand />;
 }
