@@ -47,7 +47,19 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} ${oxanium.variable}`}>
+    <html
+      lang="en"
+      className={`${inter.variable} ${oxanium.variable}`}
+      suppressHydrationWarning
+    >
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "try{if(sessionStorage.getItem('gb-intro')==='1')document.documentElement.dataset.intro='seen'}catch(e){}",
+          }}
+        />
+      </head>
       <body className="flex min-h-screen flex-col bg-brand-navy text-brand-white antialiased">
         <a
           className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-brand-yellow focus:px-4 focus:py-2 focus:text-brand-navy"
