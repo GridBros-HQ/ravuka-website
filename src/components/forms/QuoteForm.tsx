@@ -60,6 +60,11 @@ export default function QuoteForm() {
         return;
       }
 
+      if (response.status === 429) {
+        setFormError("Too many requests. Please wait a few minutes and try again.");
+        return;
+      }
+
       if (response.ok) {
         setIsSent(true);
         return;

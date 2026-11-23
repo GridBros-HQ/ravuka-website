@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 
+import { isRateLimited } from "@/lib/rate-limit";
 import { sendQuote } from "@/lib/send-quote";
 import { validateQuote } from "@/lib/quote-validation";
 
@@ -22,6 +23,12 @@ export async function POST(request: Request) {
     return NextResponse.json({ ok: true }, { status: 200 });
   }
 
+  const clientKey =
+    request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "unknown";
+  if (isRateLimited(clientKey)) {
+    return NextResponse.json({ error: "rate-limited" }, { status: 429 });
+  }
+
   const result = validateQuote(body);
   if (!result.ok) {
     return NextResponse.json({ errors: result.errors }, { status: 400 });
@@ -30,6 +37,9 @@ export async function POST(request: Request) {
   const sendResult = await sendQuote(result.data);
   if (sendResult === "not-configured") {
     return NextResponse.json({ error: "not-configured" }, { status: 503 });
+  }
+  if (sendResult === "failed") {
+    return NextResponse.json({ error: "send-failed" }, { status: 502 });
   }
 
   return NextResponse.json({ ok: true }, { status: 200 });
