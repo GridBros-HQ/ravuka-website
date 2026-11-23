@@ -1,4 +1,5 @@
 import Container from "@/components/layout/Container";
+import QuoteForm from "@/components/forms/QuoteForm";
 import PageHeader from "@/components/sections/PageHeader";
 import Card from "@/components/ui/Card";
 import { siteConfig } from "@/content/site";
@@ -19,7 +20,7 @@ export default function ContactPage() {
       />
       <section className="py-16 sm:py-20">
         <Container>
-          <div className="grid gap-6 md:grid-cols-2">
+          <div className="grid gap-6 lg:grid-cols-2">
             <Card as="article">
               <h2 className="font-display text-xl font-bold text-white">
                 Get in touch
@@ -79,12 +80,9 @@ export default function ContactPage() {
                   </li>
                 ))}
               </ul>
-              <p className="mt-4 text-sm text-white/70">
-                An online request form is coming soon.
-              </p>
+              <QuoteForm />
             </Card>
           </div>
-          {/* TODO: quotation form with validation and email delivery in a later task */}
         </Container>
       </section>
     </>

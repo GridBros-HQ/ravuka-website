@@ -16,6 +16,7 @@ type SharedProps = {
 type ButtonProps = SharedProps &
   Omit<ButtonHTMLAttributes<HTMLButtonElement>, "children" | "className" | "type"> & {
     href?: undefined;
+    type?: "button" | "submit" | "reset";
   };
 
 type LinkButtonProps = SharedProps & {
@@ -53,11 +54,18 @@ export default function Button(props: Props) {
     );
   }
 
-  const { variant = "primary", size = "md", className, children, ...buttonProps } = props;
+  const {
+    variant = "primary",
+    size = "md",
+    className,
+    children,
+    type = "button",
+    ...buttonProps
+  } = props;
   return (
     <button
       {...buttonProps}
-      type="button"
+      type={type}
       className={cn(
         getClasses(variant, size, className),
         props.disabled && "cursor-not-allowed opacity-50",
