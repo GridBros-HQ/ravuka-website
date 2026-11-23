@@ -8,7 +8,7 @@ import NavLink from "./NavLink";
 
 export default function Header() {
   return (
-    <header className="sticky top-0 z-40 border-b border-white/10 bg-brand-navy/90 shadow-lg shadow-brand-pink/10 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b border-white/10 bg-brand-navy/95 shadow-lg shadow-brand-pink/10 max-md:backdrop-blur-none md:backdrop-blur-sm">
       <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-px bg-brand-gradient" />
       <Container className="flex items-center justify-between py-4">
         <Link href="/" aria-label="GridBroz Technologies home" className="shrink-0">

@@ -25,11 +25,9 @@
   @keyframes sun-pulse {
     from {
       transform: scale(1);
-      filter: brightness(1);
     }
     to {
       transform: scale(1.04);
-      filter: brightness(1.12);
     }
   }
 }
