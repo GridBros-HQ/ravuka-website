@@ -2,7 +2,6 @@
 
 import { useEffect, useState } from "react";
 import GridBrozLogo from "@/components/brand/GridBrozLogo";
-import PalmSilhouette from "@/components/ui/PalmSilhouette";
 
 export default function IntroSplash() {
   const [phase, setPhase] = useState<"playing" | "done">("playing");
@@ -48,24 +47,17 @@ export default function IntroSplash() {
         setPhase("done");
       }}
     >
-      <div
-        className="pointer-events-none absolute inset-0 intro-glow bg-[radial-gradient(ellipse_at_center,color-mix(in_srgb,var(--color-brand-purple)_35%,transparent),color-mix(in_srgb,var(--color-brand-pink)_15%,transparent)_50%,transparent)]"
-      />
-      <div
-        className="pointer-events-none intro-sun absolute bottom-[24%] left-1/2 size-[min(60vw,18rem)] -translate-x-1/2 rounded-full bg-linear-to-b from-brand-yellow via-brand-orange to-brand-pink will-change-transform [mask-image:linear-gradient(to_bottom,black_60%,transparent)] max-sm:size-[min(48vw,14rem)]"
-      />
-      <div className="pointer-events-none absolute inset-x-0 bottom-0 h-[24%] bg-brand-navy">
-        <div className="intro-glow pointer-events-none absolute inset-x-[-20%] bottom-0 h-full origin-top [transform:perspective(500px)_rotateX(60deg)] [background-size:56px_56px] [background-image:linear-gradient(to_right,color-mix(in_srgb,var(--color-brand-cyan)_55%,transparent)_1px,transparent_1px),linear-gradient(to_bottom,color-mix(in_srgb,var(--color-brand-cyan)_55%,transparent)_1px,transparent_1px)] [mask-image:linear-gradient(to_bottom,transparent,black_40%)]" />
-        <div className="intro-line pointer-events-none absolute inset-x-0 top-0 h-px bg-brand-gradient" />
-      </div>
-      <PalmSilhouette className="intro-palm pointer-events-none absolute bottom-0 right-[2%] h-[40%] w-auto text-brand-navy" />
-      <div className="pointer-events-none absolute left-1/2 top-[34%] -translate-x-1/2 -translate-y-1/2">
-        <div className="pointer-events-none absolute inset-[-2rem] -z-10 rounded-full bg-radial-[at_center] from-brand-pink/30 via-brand-purple/25 to-transparent blur-2xl" />
-        <div className="intro-logo pointer-events-none relative">
-          <GridBrozLogo variant="stacked" size="lg" showTagline />
+      <div className="intro-bg pointer-events-none absolute inset-0" />
+      <div className="pointer-events-none absolute inset-0 bg-linear-to-b from-brand-navy/50 via-brand-navy/20 to-brand-navy/60" />
+      <div className="pointer-events-none absolute inset-0 flex items-center justify-center px-4">
+        <div className="intro-panel relative rounded-3xl border border-white/25 bg-brand-navy/55 px-8 py-10 shadow-2xl shadow-brand-pink/20 backdrop-blur-xl max-sm:backdrop-blur-md sm:px-14 sm:py-12">
+          <div className="intro-logo">
+            <GridBrozLogo variant="stacked" size="lg" showTagline />
+          </div>
+          <div className="intro-line mx-auto mt-6 h-px w-40 bg-brand-gradient" />
         </div>
       </div>
-      <div className="intro-hint pointer-events-none absolute inset-x-0 bottom-6 text-center text-sm text-brand-white/70">
+      <div className="intro-hint pointer-events-none absolute inset-x-0 bottom-6 text-center text-sm text-white/80">
         Click or press any key to skip
       </div>
     </div>
