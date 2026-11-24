@@ -8,14 +8,14 @@ import NavLink from "./NavLink";
 
 export default function Header() {
   return (
-    <header className="sticky top-0 z-40 border-b border-white/10 bg-brand-navy/95 shadow-lg shadow-brand-pink/10 max-md:backdrop-blur-none md:backdrop-blur-sm">
+    <header className="sticky top-0 z-40 h-[var(--header-h)] border-b border-white/15 bg-brand-navy/90 shadow-lg shadow-brand-pink/10 supports-[backdrop-filter]:bg-brand-navy/35 backdrop-blur-xl">
       <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-px bg-brand-gradient" />
-      <Container className="flex items-center justify-between py-4">
+      <Container className="flex h-full items-center justify-between">
         <Link href="/" aria-label="GridBroz Technologies home" className="shrink-0">
-          <span className="sm:hidden">
+          <span className="lg:hidden">
             <GridBrozLogo variant="horizontal" theme="dark" size="sm" />
           </span>
-          <span className="hidden sm:inline-flex">
+          <span className="hidden lg:inline-flex">
             <GridBrozLogo variant="horizontal" theme="dark" size="md" />
           </span>
         </Link>
@@ -24,7 +24,7 @@ export default function Header() {
             <NavLink
               key={item.href}
               href={item.href}
-              className="text-sm font-medium text-white/80 decoration-brand-pink decoration-2 underline-offset-8 hover:text-white hover:underline"
+              className="text-sm font-medium text-white/90 decoration-brand-pink decoration-2 underline-offset-8 hover:text-white hover:underline"
             >
               {item.label}
             </NavLink>
