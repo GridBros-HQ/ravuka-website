@@ -3,6 +3,7 @@ import PageHeader from "@/components/sections/PageHeader";
 import Button from "@/components/ui/Button";
 import Card from "@/components/ui/Card";
 import { services } from "@/content/services";
+import { glassToneOrder } from "@/lib/glass";
 
 export const metadata = {
   title: "Services",
@@ -20,11 +21,12 @@ export default function ServicesPage() {
       <section className="py-16 sm:py-20">
         <Container>
           <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-            {services.map((service) => (
+            {services.map((service, index) => (
               <Card
                 as="article"
                 id={service.slug}
                 interactive
+                tone={glassToneOrder[index % glassToneOrder.length]}
                 className="flex flex-col scroll-mt-24"
                 key={service.slug}
               >

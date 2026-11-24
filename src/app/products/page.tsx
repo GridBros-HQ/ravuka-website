@@ -31,7 +31,7 @@ export default function ProductsPage() {
       />
       <section className="py-16 sm:py-20">
         <Container>
-          <Card as="article" className="p-8 sm:p-10">
+          <Card as="article" tone="pink" className="p-8 sm:p-10">
             <div className="flex">
               <Badge className="self-start">In development</Badge>
             </div>
@@ -62,13 +62,13 @@ export default function ProductsPage() {
             {/* TODO: confirm MVP scope before listing integrations such as M-Pesa, eTIMS or offline mode */}
           </Card>
           <div className="mt-6 grid gap-6 md:grid-cols-2">
-            <Card as="article">
+            <Card as="article" tone="cyan">
               <h3 className="font-display text-xl font-bold text-white">Pricing</h3>
               <p className="mt-3 text-white/80">
                 Pricing and subscription information will be published when it is finalised.
               </p>
             </Card>
-            <Card as="article">
+            <Card as="article" tone="purple">
               <h3 className="font-display text-xl font-bold text-white">More products to come</h3>
               <p className="mt-3 text-white/80">
                 GridBroz is building a portfolio of software products. We will add them here as they

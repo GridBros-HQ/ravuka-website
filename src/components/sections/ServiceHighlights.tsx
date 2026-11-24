@@ -1,7 +1,8 @@
 import Link from "next/link";
 
-import Badge from "@/components/ui/Badge";
 import Container from "@/components/layout/Container";
+import { glassBase, glassToneOrder, glassTones } from "@/lib/glass";
+import { cn } from "@/lib/cn";
 import { services } from "@/content/services";
 
 function getServiceCard(slug: string, href: string, icon: string) {
@@ -15,12 +16,12 @@ function getServiceCard(slug: string, href: string, icon: string) {
 
 const serviceCards = [
   {
-    title: "GridBroz POS",
-    summary:
-      "Point-of-sale and business management for retail shops and small businesses in Kenya.",
-    href: "/products",
-    icon: "bag",
-    badge: "In development",
+    ...getServiceCard(
+      "final-year-projects",
+      "/services#final-year-projects",
+      "graduation",
+    ),
+    title: "Final Year Projects",
   },
   {
     title: "Websites and E-commerce",
@@ -48,11 +49,11 @@ function ServiceIcon({ name }: { name: string }) {
   };
 
   switch (name) {
-    case "bag":
+    case "graduation":
       return (
         <svg {...commonProps}>
-          <path d="M5 8h14l1 12H4L5 8Z" />
-          <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+          <path d="M2 9l10-5 10 5-10 5L2 9Z" />
+          <path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5M22 9v6" />
         </svg>
       );
     case "browser":
@@ -104,20 +105,17 @@ export default function ServiceHighlights() {
               key={card.href}
               href={card.href}
               style={{ animationDelay: `${(index + 1) * 0.1}s` }}
-              className="group flex h-full flex-col rounded-2xl border border-white/15 bg-brand-navy/70 p-5 motion-safe:transition-[transform,border-color,box-shadow] hover:border-white/30 hover:shadow-lg hover:shadow-brand-pink/20 lg:bg-white/10 lg:backdrop-blur-sm motion-safe:hover:-translate-y-1 motion-safe:animate-fade-up"
+              className={cn(
+                "group flex h-full flex-col rounded-2xl p-5 text-white",
+                glassBase,
+                glassTones[glassToneOrder[index % glassToneOrder.length]],
+                "motion-safe:transition-[transform,border-color,box-shadow] hover:border-white/30 hover:shadow-lg hover:shadow-brand-pink/20 motion-safe:hover:-translate-y-1 motion-safe:animate-fade-up",
+              )}
             >
               <div className="flex items-center gap-2">
                 <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-white/20 bg-white/5 text-brand-cyan">
                   <ServiceIcon name={card.icon} />
                 </span>
-                {"badge" in card && (
-                  <Badge
-                    variant="pink"
-                    className="ml-auto whitespace-nowrap px-2 py-1 text-[0.65rem]"
-                  >
-                    {card.badge}
-                  </Badge>
-                )}
               </div>
               <h3 className="mt-4 min-h-[3.5rem] text-balance font-display text-lg font-bold text-white">
                 {card.title === "Websites and E-commerce" ? (

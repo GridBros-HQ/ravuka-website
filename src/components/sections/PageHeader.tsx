@@ -11,10 +11,6 @@ type PageHeaderProps = {
 export default function PageHeader({ title, intro, badge }: PageHeaderProps) {
   return (
     <section className="relative isolate overflow-hidden border-b border-white/10">
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0 -z-10 bg-linear-to-b from-brand-purple/25 to-transparent"
-      />
       <Container className="py-14 sm:py-20">
         <div className="max-w-3xl">
           {badge && <Badge>{badge}</Badge>}

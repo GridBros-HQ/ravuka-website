@@ -21,7 +21,7 @@ export default function ContactPage() {
       <section className="py-16 sm:py-20">
         <Container>
           <div className="grid gap-6 lg:grid-cols-2">
-            <Card as="article">
+            <Card as="article" tone="cyan">
               <h2 className="font-display text-xl font-bold text-white">
                 Get in touch
               </h2>
@@ -55,7 +55,7 @@ export default function ContactPage() {
                 </p>
               )}
             </Card>
-            <Card as="article">
+            <Card as="article" tone="purple">
               <h2 className="font-display text-xl font-bold text-white">
                 Request a quotation
               </h2>

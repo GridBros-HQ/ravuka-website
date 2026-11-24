@@ -20,6 +20,7 @@ export default function PortfolioPage() {
         <Container>
           <Card
             as="article"
+            tone="pink"
             className="mx-auto max-w-2xl p-8 text-center sm:p-10"
           >
             <div className="flex justify-center">

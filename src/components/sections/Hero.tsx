@@ -7,7 +7,7 @@ export default function Hero() {
     <section className="relative -mt-[var(--header-h)] flex min-h-svh items-center">
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-linear-to-r from-brand-navy via-brand-navy/70 to-transparent max-sm:from-brand-navy/90 max-sm:via-brand-navy/75"
+        className="pointer-events-none absolute inset-0 bg-linear-to-r from-brand-navy via-brand-navy/70 to-transparent max-sm:from-brand-navy/90 max-sm:via-brand-navy/75 [mask-image:linear-gradient(to_bottom,black_75%,transparent)]"
       />
       <Container className="relative pt-[calc(var(--header-h)+2rem)] pb-20">
         <div className="max-w-2xl">

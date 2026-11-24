@@ -4,6 +4,7 @@ import PageHeader from "@/components/sections/PageHeader";
 import Badge from "@/components/ui/Badge";
 import Button from "@/components/ui/Button";
 import Card from "@/components/ui/Card";
+import { glassToneOrder } from "@/lib/glass";
 
 export const metadata = {
   title: "About",
@@ -21,7 +22,7 @@ export default function AboutPage() {
       <section className="py-16 sm:py-20">
         <Container className="space-y-16">
           <div className="grid gap-6 md:grid-cols-2">
-            <Card as="article">
+            <Card as="article" tone={glassToneOrder[0]}>
               <h2 className="font-display text-xl font-bold text-white">
                 Our own software products
               </h2>
@@ -31,7 +32,7 @@ export default function AboutPage() {
                 businesses in Kenya.
               </p>
             </Card>
-            <Card as="article">
+            <Card as="article" tone={glassToneOrder[1]}>
               <h2 className="font-display text-xl font-bold text-white">
                 Services for clients
               </h2>
@@ -79,14 +80,19 @@ export default function AboutPage() {
               GridBroz Technologies is built by three developers and founders.
             </p>
             <ul className="mt-6 grid gap-6 sm:grid-cols-3">
-              {team.map((member) => {
+              {team.map((member, index) => {
                 const initials = member.name
                   .split(" ")
                   .map((part) => part[0])
                   .join("");
 
                 return (
-                  <Card as="li" key={member.name} className="text-center">
+                  <Card
+                    as="li"
+                    key={member.name}
+                    tone={glassToneOrder[index % glassToneOrder.length]}
+                    className="text-center"
+                  >
                     <div
                       aria-hidden="true"
                       className="mx-auto flex size-16 items-center justify-center rounded-full border border-white/20 bg-white/10 font-display text-xl font-bold text-white"

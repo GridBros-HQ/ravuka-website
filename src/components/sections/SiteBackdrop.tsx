@@ -2,8 +2,9 @@ import Image from "next/image";
 import CitySkyline from "@/components/ui/CitySkyline";
 import PalmSilhouette from "@/components/ui/PalmSilhouette";
 import HeroParallax from "./HeroParallax";
+import BackdropDim from "./BackdropDim";
 
-export default function HomeBackdrop() {
+export default function SiteBackdrop() {
   return (
     <HeroParallax className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
       <div aria-hidden="true" className="absolute inset-0">
@@ -51,6 +52,7 @@ export default function HomeBackdrop() {
         </div>
         <div className="absolute inset-x-0 top-0 h-44 bg-linear-to-b from-brand-navy/70 to-transparent" />
         <div className="absolute inset-0 bg-brand-navy/45" />
+        <BackdropDim />
         <div className="home-dim absolute inset-0 bg-brand-navy" />
       </div>
     </HeroParallax>

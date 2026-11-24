@@ -4,6 +4,7 @@ import Footer from "@/components/layout/Footer";
 import Header from "@/components/layout/Header";
 import OfflineBanner from "@/components/layout/OfflineBanner";
 import CtaBandGate from "@/components/sections/CtaBandGate";
+import SiteBackdrop from "@/components/sections/SiteBackdrop";
 import { siteUrl } from "@/lib/site-url";
 import "./globals.css";
 
@@ -67,6 +68,7 @@ export default function RootLayout({
         >
           Skip to main content
         </a>
+        <SiteBackdrop />
         <OfflineBanner />
         <Header />
         <main className="flex-1" id="main-content">

@@ -6,6 +6,19 @@ export type Service = {
 };
 
 export const services: Service[] = [
+  // TODO: founders to confirm the exact scope of this offering before launch.
+  {
+    slug: "final-year-projects",
+    title: "Final Year Project Support",
+    summary:
+      "Guidance and development support for university students working on their final-year projects.",
+    items: [
+      "Project idea and scope guidance",
+      "System design and technical mentorship",
+      "Development support",
+      "Documentation and presentation guidance",
+    ],
+  },
   {
     slug: "websites",
     title: "Website Development",

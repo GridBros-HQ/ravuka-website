@@ -6,7 +6,7 @@ import PalmSilhouette from "@/components/ui/PalmSilhouette";
 
 export default function Footer() {
   return (
-    <footer className="relative overflow-hidden border-t border-white/10 bg-linear-to-t from-brand-purple/35 via-brand-navy to-brand-navy text-white">
+    <footer className="relative overflow-hidden border-t border-white/10 bg-linear-to-t from-brand-purple/40 via-brand-navy/70 to-brand-navy/60 text-white md:backdrop-blur-md">
       <div aria-hidden="true" className="pointer-events-none absolute inset-0">
         <PalmSilhouette className="absolute bottom-0 right-4 h-full w-auto text-brand-purple/30" />
         <PalmSilhouette className="absolute bottom-0 right-44 hidden h-3/4 w-auto text-brand-purple/20 md:block" />

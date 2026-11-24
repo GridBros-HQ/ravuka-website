@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 
 import { cn } from "@/lib/cn";
+import { glassBase, glassTones, type GlassTone } from "@/lib/glass";
 
 type Props = {
   children: ReactNode;
@@ -8,6 +9,7 @@ type Props = {
   as?: "div" | "article" | "li";
   id?: string;
   interactive?: boolean;
+  tone?: GlassTone;
 };
 
 export default function Card({
@@ -16,13 +18,17 @@ export default function Card({
   as: Component = "div",
   id,
   interactive = false,
+  tone = "neutral",
 }: Props) {
   return (
     <Component
       id={id}
       className={cn(
-        "rounded-2xl border border-white/10 bg-white/5 p-6 text-white backdrop-blur-sm",
-        interactive && "motion-safe:transition-colors hover:border-white/20 hover:bg-white/10",
+        "rounded-2xl p-6 text-white",
+        glassBase,
+        glassTones[tone],
+        interactive &&
+          "motion-safe:transition-[border-color,box-shadow] hover:border-white/40 hover:shadow-brand-pink/20",
         className,
       )}
     >
