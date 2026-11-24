@@ -29,9 +29,9 @@ const serviceCards = [
     href: "/services#websites",
     icon: "browser",
   },
-  getServiceCard("custom-software", "/services#custom-software", "code"),
-  getServiceCard("ai-automation", "/services#ai-automation", "chip"),
-  getServiceCard("consulting", "/services#consulting", "headset"),
+  { ...getServiceCard("custom-software", "/services#custom-software", "code"), title: "Custom Software" },
+  { ...getServiceCard("ai-automation", "/services#ai-automation", "chip"), title: "AI and Automation" },
+  { ...getServiceCard("consulting", "/services#consulting", "headset"), title: "Consulting and Support" },
 ];
 
 function ServiceIcon({ name }: { name: string }) {
@@ -87,31 +87,49 @@ function ServiceIcon({ name }: { name: string }) {
 
 export default function ServiceHighlights() {
   return (
-    <section className="relative z-10 -mt-20 sm:-mt-24">
+    <section
+      id="highlights"
+      className="relative scroll-mt-[var(--header-h)] py-16 sm:py-24"
+    >
       <Container>
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
+        <h2 className="text-center font-display text-3xl font-bold text-white">
+          What we do
+        </h2>
+        <p className="mx-auto mt-3 max-w-2xl text-center text-white/80">
+          Software products we build and services we deliver for clients.
+        </p>
+        <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
           {serviceCards.map((card, index) => (
             <Link
               key={card.href}
               href={card.href}
               style={{ animationDelay: `${(index + 1) * 0.1}s` }}
-              className="group rounded-2xl border border-white/15 bg-brand-navy/80 p-5 motion-safe:transition-[transform,border-color,box-shadow] hover:border-white/30 hover:shadow-lg hover:shadow-brand-pink/20 md:bg-white/10 md:backdrop-blur-md motion-safe:hover:-translate-y-1 motion-safe:animate-fade-up"
+              className="group flex h-full flex-col rounded-2xl border border-white/15 bg-brand-navy/70 p-5 motion-safe:transition-[transform,border-color,box-shadow] hover:border-white/30 hover:shadow-lg hover:shadow-brand-pink/20 lg:bg-white/10 lg:backdrop-blur-sm motion-safe:hover:-translate-y-1 motion-safe:animate-fade-up"
             >
-              <div className="flex items-start justify-between gap-2">
+              <div className="flex items-center gap-2">
                 <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-white/20 bg-white/5 text-brand-cyan">
                   <ServiceIcon name={card.icon} />
                 </span>
                 {"badge" in card && (
-                  <Badge variant="pink" className="px-2 py-1 text-[10px]">
+                  <Badge
+                    variant="pink"
+                    className="ml-auto whitespace-nowrap px-2 py-1 text-[0.65rem]"
+                  >
                     {card.badge}
                   </Badge>
                 )}
               </div>
-              <h2 className="mt-4 font-display text-lg font-bold text-white">
-                {card.title}
-              </h2>
+              <h3 className="mt-4 min-h-[3.5rem] text-balance font-display text-lg font-bold text-white">
+                {card.title === "Websites and E-commerce" ? (
+                  <>
+                    Websites and <span className="whitespace-nowrap">E-commerce</span>
+                  </>
+                ) : (
+                  card.title
+                )}
+              </h3>
               <p className="mt-2 text-sm text-white/80">{card.summary}</p>
-              <span className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-brand-cyan">
+              <span className="mt-auto inline-flex items-center gap-2 pt-4 text-sm font-semibold text-brand-cyan">
                 Learn more <span aria-hidden="true">→</span>
               </span>
             </Link>

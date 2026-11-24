@@ -15,8 +15,8 @@ const stats = [
 
 export default function AtAGlance() {
   return (
-    <section>
-      <Container className="grid gap-6 py-16 lg:grid-cols-[1fr_1.4fr]">
+    <section className="relative bg-linear-to-b from-brand-navy/30 to-brand-navy/80 py-16 sm:py-24">
+      <Container className="grid items-center gap-6 lg:grid-cols-[1fr_1.4fr]">
         <div className="flex flex-col justify-center">
           <h2 className="text-sm font-semibold uppercase tracking-widest text-white/70">
             At a glance

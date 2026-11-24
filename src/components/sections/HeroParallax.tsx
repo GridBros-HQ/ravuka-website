@@ -12,11 +12,9 @@ export default function HeroParallax({ className, children }: HeroParallaxProps)
 
   useEffect(() => {
     const wrapper = wrapperRef.current;
-    const section = wrapper?.parentElement;
 
     if (
       !wrapper ||
-      !section ||
       !window.matchMedia("(hover: hover) and (pointer: fine)").matches ||
       window.matchMedia("(prefers-reduced-motion: reduce)").matches
     ) {
@@ -24,16 +22,14 @@ export default function HeroParallax({ className, children }: HeroParallaxProps)
     }
 
     const element = wrapper;
-    const heroSection = section;
 
     let frame = 0;
     let pointerX = 0;
     let pointerY = 0;
 
     const handlePointerMove = (event: PointerEvent) => {
-      const bounds = heroSection.getBoundingClientRect();
-      pointerX = Math.max(-0.5, Math.min(0.5, (event.clientX - bounds.left) / bounds.width - 0.5));
-      pointerY = Math.max(-0.5, Math.min(0.5, (event.clientY - bounds.top) / bounds.height - 0.5));
+      pointerX = Math.max(-0.5, Math.min(0.5, event.clientX / window.innerWidth - 0.5));
+      pointerY = Math.max(-0.5, Math.min(0.5, event.clientY / window.innerHeight - 0.5));
 
       if (!frame) {
         frame = window.requestAnimationFrame(() => {
@@ -51,12 +47,12 @@ export default function HeroParallax({ className, children }: HeroParallaxProps)
       element.style.setProperty("--py", "0");
     };
 
-    heroSection.addEventListener("pointermove", handlePointerMove);
-    heroSection.addEventListener("pointerleave", handlePointerLeave);
+    window.addEventListener("pointermove", handlePointerMove);
+    window.addEventListener("pointerleave", handlePointerLeave);
 
     return () => {
-      heroSection.removeEventListener("pointermove", handlePointerMove);
-      heroSection.removeEventListener("pointerleave", handlePointerLeave);
+      window.removeEventListener("pointermove", handlePointerMove);
+      window.removeEventListener("pointerleave", handlePointerLeave);
       if (frame) window.cancelAnimationFrame(frame);
     };
   }, []);
