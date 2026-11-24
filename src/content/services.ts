@@ -11,12 +11,13 @@ export const services: Service[] = [
     slug: "final-year-projects",
     title: "Final Year Project Support",
     summary:
-      "Guidance and development support for university students working on their final-year projects.",
+      "Mentorship and technical guidance for university students on their final-year projects.",
     items: [
       "Project idea and scope guidance",
       "System design and technical mentorship",
-      "Development support",
+      "Guidance during development",
       "Documentation and presentation guidance",
+      "You stay the author: we guide, you build and present",
     ],
   },
   {

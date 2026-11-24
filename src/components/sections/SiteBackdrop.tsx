@@ -1,6 +1,5 @@
 import Image from "next/image";
-import CitySkyline from "@/components/ui/CitySkyline";
-import PalmSilhouette from "@/components/ui/PalmSilhouette";
+import heroCity from "../../../public/images/hero-city.webp";
 import HeroParallax from "./HeroParallax";
 import BackdropDim from "./BackdropDim";
 
@@ -8,22 +7,17 @@ export default function SiteBackdrop() {
   return (
     <HeroParallax className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
       <div aria-hidden="true" className="absolute inset-0">
-        <div className="absolute inset-0 bg-linear-to-b from-brand-navy via-brand-purple/40 to-brand-pink/40" />
-        <div className="absolute inset-0 bg-radial-[at_70%_88%] from-brand-orange/60 to-transparent" />
-        <div className="absolute bottom-[12%] right-[12%] size-80 rounded-full bg-brand-pink/30 blur-3xl max-lg:blur-2xl sm:size-[30rem] lg:size-[36rem]" />
-        <div className="absolute bottom-[15%] right-[18%] size-64 rounded-full bg-linear-to-b from-brand-yellow via-brand-orange to-brand-pink md:animate-sun-pulse motion-reduce:animate-none will-change-transform sm:size-[26rem] lg:size-[34rem] [mask-image:linear-gradient(to_bottom,black_60%,transparent)]" />
-        <CitySkyline className="absolute inset-x-0 bottom-0 h-[45%] w-full" />
-        <PalmSilhouette className="absolute bottom-0 right-[2%] h-[72%] w-auto origin-bottom text-brand-navy motion-safe:animate-sway" />
-        <PalmSilhouette className="absolute bottom-0 right-[24%] hidden h-[48%] w-auto origin-bottom text-brand-navy motion-safe:animate-sway lg:block" />
+        <div className="absolute inset-0 bg-linear-to-b from-brand-navy via-brand-purple/30 to-brand-navy" />
         <div className="absolute inset-0 [transform:translate3d(calc(var(--px,0)*-14px),calc(var(--py,0)*-8px),0)] transition-transform duration-300 ease-out">
           <div className="absolute -inset-[4%]">
             <Image
-              src="/images/hero-city.webp"
+              src={heroCity}
               alt=""
               fill
               priority
               sizes="100vw"
               quality={75}
+              placeholder="blur"
               className="object-cover object-[68%_center] motion-safe:animate-ken-burns"
             />
           </div>
