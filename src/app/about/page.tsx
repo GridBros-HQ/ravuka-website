@@ -77,9 +77,9 @@ export default function AboutPage() {
               Founding team
             </h2>
             <p className="mt-4 max-w-3xl text-lg text-white/80">
-              GridBroz Technologies is built by three developers and founders.
+              GridBroz Technologies is built by a founder and three co-founders, all developers.
             </p>
-            <ul className="mt-6 grid gap-6 sm:grid-cols-3">
+            <ul className="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-4">
               {team.map((member, index) => {
                 const initials = member.name
                   .split(" ")
@@ -99,7 +99,7 @@ export default function AboutPage() {
                     >
                       {initials}
                     </div>
-                    <h3 className="mt-4 font-display text-lg font-bold text-white">
+                    <h3 className="mt-4 break-words text-balance font-display text-lg font-bold text-white">
                       {member.name}
                     </h3>
                     <p className="mt-1 text-sm text-white/70">{member.role}</p>
