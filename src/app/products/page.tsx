@@ -27,13 +27,13 @@ export default function ProductsPage() {
     <>
       <PageHeader
         title="Products"
-        intro="Software products we design, build and maintain ourselves, starting with a point-of-sale and business management system."
+        intro="Software products we plan to design, build and maintain ourselves, starting with a point-of-sale and business management system."
       />
       <section className="py-16 sm:py-20">
         <Container>
           <Card as="article" tone="pink" className="p-8 sm:p-10">
             <div className="flex">
-              <Badge className="self-start">In development</Badge>
+              <Badge className="self-start">Planned</Badge>
             </div>
             <h2 className="mt-4 font-display text-3xl font-bold text-white">GridBroz POS</h2>
             <p className="mt-3 max-w-3xl text-white/80">

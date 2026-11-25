@@ -97,7 +97,7 @@ export default function ServiceHighlights() {
           What we do
         </h2>
         <p className="mx-auto mt-3 max-w-2xl text-center text-white/80">
-          Software products we build and services we deliver for clients.
+          Software solutions and technology services we deliver for clients.
         </p>
         <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
           {serviceCards.map((card, index) => (
