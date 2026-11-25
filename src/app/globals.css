@@ -149,12 +149,8 @@ body {
   z-index: 100;
   overflow: hidden;
   background: var(--color-brand-navy);
-  --intro-dur: 10s;
+  --intro-dur: 4s;
   animation: intro-exit 0.7s ease-in-out calc(var(--intro-dur) - 0.7s) forwards;
-}
-
-.intro-splash.intro-skip {
-  animation: intro-skip-exit 0.35s ease-out forwards;
 }
 
 .intro-bg {
@@ -191,17 +187,6 @@ body {
   to {
     opacity: 0;
     transform: scale(1.04);
-    visibility: hidden;
-    pointer-events: none;
-  }
-}
-
-@keyframes intro-skip-exit {
-  from {
-    opacity: 1;
-  }
-  to {
-    opacity: 0;
     visibility: hidden;
     pointer-events: none;
   }

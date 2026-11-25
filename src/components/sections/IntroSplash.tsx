@@ -5,7 +5,6 @@ import GridBrozLogo from "@/components/brand/GridBrozLogo";
 
 export default function IntroSplash() {
   const [phase, setPhase] = useState<"playing" | "done">("playing");
-  const [skipped, setSkipped] = useState(false);
 
   if (phase === "done") {
     return null;
@@ -13,14 +12,12 @@ export default function IntroSplash() {
 
   return (
     <div
-      role="dialog"
-      aria-modal="true"
-      aria-label="GridBroz introduction"
-      className={`intro-splash${skipped ? " intro-skip" : ""}`}
+      aria-hidden="true"
+      className="intro-splash"
       onAnimationEnd={(event) => {
         if (
           event.target !== event.currentTarget ||
-          (event.animationName !== "intro-exit" && event.animationName !== "intro-skip-exit")
+          event.animationName !== "intro-exit"
         ) {
           return;
         }
@@ -54,13 +51,6 @@ export default function IntroSplash() {
           </div>
         </div>
       </div>
-      <button
-        type="button"
-        onClick={() => setSkipped(true)}
-        className="absolute bottom-6 left-1/2 -translate-x-1/2 rounded-full border border-white/30 bg-brand-navy/60 px-5 py-2 text-sm font-semibold text-white backdrop-blur-md hover:bg-brand-navy/80 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-cyan"
-      >
-        Skip intro
-      </button>
     </div>
   );
 }

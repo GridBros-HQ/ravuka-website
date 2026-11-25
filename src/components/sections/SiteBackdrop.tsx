@@ -16,7 +16,7 @@ export default function SiteBackdrop() {
               fill
               priority
               sizes="100vw"
-              quality={75}
+              quality={85}
               placeholder="blur"
               className="object-cover object-[68%_center] motion-safe:animate-ken-burns"
             />
@@ -45,7 +45,7 @@ export default function SiteBackdrop() {
           <span className="absolute left-[97%] top-[88%] hidden size-1.5 rounded-full bg-brand-cyan motion-safe:animate-twinkle md:block" style={{ animationDelay: "2.7s", animationDuration: "4.6s" }} />
         </div>
         <div className="absolute inset-x-0 top-0 h-44 bg-linear-to-b from-brand-navy/70 to-transparent" />
-        <div className="absolute inset-0 bg-brand-navy/45" />
+        <div className="absolute inset-0 bg-brand-navy/35" />
         <BackdropDim />
         <div className="home-dim absolute inset-0 bg-brand-navy" />
       </div>
