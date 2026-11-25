@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useState, type FormEvent } from "react";
 
 import Button from "@/components/ui/Button";
@@ -326,6 +327,16 @@ export default function QuoteForm() {
       )}
 
       <div>
+        <p className="text-sm text-white/80">
+          We use your details only to reply to your request. Read our{" "}
+          <Link
+            href="/privacy"
+            className="text-brand-cyan underline underline-offset-4 hover:text-white"
+          >
+            Privacy Policy
+          </Link>
+          .
+        </p>
         <Button className="min-h-11" disabled={isSending} type="submit">
           {isSending ? (
             <span className="inline-flex items-center gap-2">

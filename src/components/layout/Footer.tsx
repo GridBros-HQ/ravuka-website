@@ -31,9 +31,37 @@ export default function Footer() {
           </nav>
         </div>
         {/* TODO: contact details */}
-        <p className="mt-8 border-t border-white/10 pt-4 text-sm text-white/70">
-          © {new Date().getFullYear()} GridBroz Technologies
-        </p>
+        <div className="mt-8 flex flex-col gap-3 border-t border-white/10 pt-4 text-sm text-white/70 sm:flex-row sm:items-center sm:justify-between">
+          <p>© {new Date().getFullYear()} GridBroz Technologies</p>
+          <nav aria-label="Legal">
+            <ul className="flex flex-wrap gap-x-5 gap-y-2">
+              <li>
+                <Link
+                  className="text-sm text-white/80 underline-offset-4 hover:text-white hover:underline"
+                  href="/privacy"
+                >
+                  Privacy Policy
+                </Link>
+              </li>
+              <li>
+                <Link
+                  className="text-sm text-white/80 underline-offset-4 hover:text-white hover:underline"
+                  href="/terms"
+                >
+                  Terms of Use
+                </Link>
+              </li>
+              <li>
+                <Link
+                  className="text-sm text-white/80 underline-offset-4 hover:text-white hover:underline"
+                  href="/cookies"
+                >
+                  Cookies
+                </Link>
+              </li>
+            </ul>
+          </nav>
+        </div>
       </Container>
     </footer>
   );
