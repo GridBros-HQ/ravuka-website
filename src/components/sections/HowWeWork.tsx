@@ -1,0 +1,70 @@
+import Container from "@/components/layout/Container";
+import { cn } from "@/lib/cn";
+import { glassBase, glassToneOrder, glassTones } from "@/lib/glass";
+
+const steps = [
+  {
+    number: "01",
+    title: "Discovery",
+    description: "Understanding your requirements and objectives.",
+  },
+  {
+    number: "02",
+    title: "Planning",
+    description: "Defining the technical approach and project scope.",
+  },
+  {
+    number: "03",
+    title: "Design",
+    description: "Creating intuitive and accessible user experiences.",
+  },
+  {
+    number: "04",
+    title: "Development",
+    description: "Building, testing and refining the solution.",
+  },
+  {
+    number: "05",
+    title: "Deployment and Support",
+    description:
+      "Launching the solution and providing ongoing technical assistance.",
+  },
+];
+
+export default function HowWeWork() {
+  return (
+    <section
+      id="how-we-work"
+      className="relative scroll-mt-[var(--header-h)] py-16 sm:py-24"
+    >
+      <Container>
+        <h2 className="text-center font-display text-3xl font-bold text-white">
+          How we work
+        </h2>
+        <p className="mx-auto mt-3 max-w-2xl text-center text-white/80">
+          A clear process from first conversation to launch and beyond.
+        </p>
+        <ol className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
+          {steps.map((step, index) => (
+            <li
+              key={step.number}
+              className={cn(
+                "flex h-full flex-col rounded-2xl p-5",
+                glassBase,
+                glassTones[glassToneOrder[index % glassToneOrder.length]],
+              )}
+            >
+              <span className="font-display text-3xl font-extrabold text-brand-cyan">
+                {step.number}
+              </span>
+              <h3 className="mt-3 font-display text-lg font-bold text-white">
+                {step.title}
+              </h3>
+              <p className="mt-2 text-sm text-white/80">{step.description}</p>
+            </li>
+          ))}
+        </ol>
+      </Container>
+    </section>
+  );
+}

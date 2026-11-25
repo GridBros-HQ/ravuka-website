@@ -1,7 +1,10 @@
 import AtAGlance from "@/components/sections/AtAGlance";
+import FeaturedProduct from "@/components/sections/FeaturedProduct";
 import Hero from "@/components/sections/Hero";
+import HowWeWork from "@/components/sections/HowWeWork";
 import IntroSplash from "@/components/sections/IntroSplash";
 import ServiceHighlights from "@/components/sections/ServiceHighlights";
+import WhyGridBroz from "@/components/sections/WhyGridBroz";
 import { team } from "@/content/team";
 import { siteUrl } from "@/lib/site-url";
 
@@ -25,6 +28,9 @@ export default function Home() {
       {/* TODO: add logo, contact point and social profiles when confirmed */}
       <Hero />
       <ServiceHighlights />
+      <FeaturedProduct />
+      <HowWeWork />
+      <WhyGridBroz />
       <AtAGlance />
     </>
   );
