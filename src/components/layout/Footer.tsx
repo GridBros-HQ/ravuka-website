@@ -3,8 +3,12 @@ import { GridBrozLogo } from "@/components/brand";
 import { navItems } from "@/content/navigation";
 import Container from "./Container";
 import PalmSilhouette from "@/components/ui/PalmSilhouette";
+import { siteConfig } from "@/content/site";
 
 export default function Footer() {
+  const { email } = siteConfig.contact;
+  const { linkedin } = siteConfig.social;
+
   return (
     <footer className="relative overflow-hidden border-t border-white/10 bg-linear-to-t from-brand-purple/40 via-brand-navy/70 to-brand-navy/60 text-white md:backdrop-blur-md">
       <div aria-hidden="true" className="pointer-events-none absolute inset-0">
@@ -27,10 +31,31 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
+              {email && (
+                <li>
+                  <a
+                    className="text-sm text-white/80 underline-offset-4 hover:text-white hover:underline"
+                    href={`mailto:${email}`}
+                  >
+                    Email
+                  </a>
+                </li>
+              )}
+              {linkedin && (
+                <li>
+                  <a
+                    className="text-sm text-white/80 underline-offset-4 hover:text-white hover:underline"
+                    href={linkedin}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    LinkedIn
+                  </a>
+                </li>
+              )}
             </ul>
           </nav>
         </div>
-        {/* TODO: contact details */}
         <div className="mt-8 flex flex-col gap-3 border-t border-white/10 pt-4 text-sm text-white/70 sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} GridBroz Technologies</p>
           <nav aria-label="Legal">

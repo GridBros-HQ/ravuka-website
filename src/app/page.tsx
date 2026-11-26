@@ -5,6 +5,7 @@ import HowWeWork from "@/components/sections/HowWeWork";
 import IntroSplash from "@/components/sections/IntroSplash";
 import ServiceHighlights from "@/components/sections/ServiceHighlights";
 import WhyGridBroz from "@/components/sections/WhyGridBroz";
+import { siteConfig } from "@/content/site";
 import { team } from "@/content/team";
 import { siteUrl } from "@/lib/site-url";
 
@@ -15,6 +16,8 @@ export default function Home() {
     name: "GridBroz Technologies",
     url: siteUrl,
     slogan: "Build Beyond Boundaries.",
+    email: siteConfig.contact.email,
+    sameAs: [siteConfig.social.linkedin],
     founder: team.map((member) => ({ "@type": "Person", name: member.name })),
   };
 
@@ -25,7 +28,6 @@ export default function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      {/* TODO: add logo, contact point and social profiles when confirmed */}
       <Hero />
       <ServiceHighlights />
       <FeaturedProduct />

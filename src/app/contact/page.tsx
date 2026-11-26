@@ -11,6 +11,7 @@ export const metadata = {
 
 export default function ContactPage() {
   const { email, whatsapp } = siteConfig.contact;
+  const { linkedin } = siteConfig.social;
 
   return (
     <>
@@ -26,33 +27,37 @@ export default function ContactPage() {
                 Get in touch
               </h2>
               {email && (
-                <p className="mt-4">
-                  <span className="text-white/70">Email: </span>
-                  <a
-                    className="text-brand-cyan underline underline-offset-4 hover:text-white"
-                    href={`mailto:${email}`}
-                  >
-                    {email}
-                  </a>
-                </p>
+                <a
+                  aria-label="Email GridBroz"
+                  className="mt-4 flex min-h-11 items-center gap-2 text-brand-cyan underline underline-offset-4 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-cyan"
+                  href={`mailto:${email}`}
+                >
+                  <span className="text-white/70">Email:</span>
+                  {email}
+                </a>
+              )}
+              {linkedin && (
+                <a
+                  aria-label="GridBroz on LinkedIn (opens in a new tab)"
+                  className="mt-1 flex min-h-11 items-center gap-2 text-brand-cyan underline underline-offset-4 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-cyan"
+                  href={linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span className="text-white/70">LinkedIn:</span>
+                  GridBroz Technologies
+                </a>
               )}
               {whatsapp && (
-                <p className="mt-4">
-                  <span className="text-white/70">WhatsApp: </span>
-                  <a
-                    className="text-brand-cyan underline underline-offset-4 hover:text-white"
-                    href={`https://wa.me/${whatsapp}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Chat on WhatsApp
-                  </a>
-                </p>
-              )}
-              {!email && !whatsapp && (
-                <p className="mt-4 text-white/80">
-                  Contact details will be published soon.
-                </p>
+                <a
+                  className="mt-1 flex min-h-11 items-center gap-2 text-brand-cyan underline underline-offset-4 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-cyan"
+                  href={`https://wa.me/${whatsapp}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span className="text-white/70">WhatsApp:</span>
+                  Chat on WhatsApp
+                </a>
               )}
             </Card>
             <Card as="article" tone="purple">
