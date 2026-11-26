@@ -17,7 +17,11 @@ export default function Home() {
     url: siteUrl,
     slogan: "Build Beyond Boundaries.",
     email: siteConfig.contact.email,
-    sameAs: [siteConfig.social.linkedin],
+    sameAs: [
+      siteConfig.social.linkedin,
+      siteConfig.social.instagram,
+      siteConfig.social.facebook,
+    ],
     founder: team.map((member) => ({ "@type": "Person", name: member.name })),
   };
 

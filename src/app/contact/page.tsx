@@ -2,6 +2,13 @@ import Container from "@/components/layout/Container";
 import QuoteForm from "@/components/forms/QuoteForm";
 import PageHeader from "@/components/sections/PageHeader";
 import Card from "@/components/ui/Card";
+import {
+  IconFacebook,
+  IconInstagram,
+  IconLinkedIn,
+  IconMail,
+  IconWhatsApp,
+} from "@/components/ui/SocialIcons";
 import { siteConfig } from "@/content/site";
 
 export const metadata = {
@@ -9,9 +16,13 @@ export const metadata = {
   description: "Tell us about your project, or ask about Scholarax.",
 };
 
+function formatWhatsAppNumber(number: string) {
+  return `+${number.slice(0, 3)} ${number.slice(3, 6)} ${number.slice(6, 9)} ${number.slice(9)}`;
+}
+
 export default function ContactPage() {
   const { email, whatsapp } = siteConfig.contact;
-  const { linkedin } = siteConfig.social;
+  const { linkedin, instagram, facebook } = siteConfig.social;
 
   return (
     <>
@@ -26,39 +37,81 @@ export default function ContactPage() {
               <h2 className="font-display text-xl font-bold text-white">
                 Get in touch
               </h2>
-              {email && (
-                <a
-                  aria-label="Email GridBroz"
-                  className="mt-4 flex min-h-11 items-center gap-2 text-brand-cyan underline underline-offset-4 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-cyan"
-                  href={`mailto:${email}`}
-                >
-                  <span className="text-white/70">Email:</span>
-                  {email}
-                </a>
-              )}
-              {linkedin && (
-                <a
-                  aria-label="GridBroz on LinkedIn (opens in a new tab)"
-                  className="mt-1 flex min-h-11 items-center gap-2 text-brand-cyan underline underline-offset-4 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-cyan"
-                  href={linkedin}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <span className="text-white/70">LinkedIn:</span>
-                  GridBroz Technologies
-                </a>
-              )}
-              {whatsapp && (
-                <a
-                  className="mt-1 flex min-h-11 items-center gap-2 text-brand-cyan underline underline-offset-4 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-cyan"
-                  href={`https://wa.me/${whatsapp}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <span className="text-white/70">WhatsApp:</span>
-                  Chat on WhatsApp
-                </a>
-              )}
+              <ul className="mt-4 space-y-1">
+                {email && (
+                  <li className="flex min-h-11 items-center gap-3">
+                    <IconMail className="size-6 shrink-0 text-brand-cyan" />
+                    <span className="text-white/70">Email:</span>
+                    <a
+                      aria-label="Email GridBroz"
+                      className="min-h-11 min-w-0 break-all py-2 text-brand-cyan underline underline-offset-4 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-cyan"
+                      href={`mailto:${email}`}
+                    >
+                      {email}
+                    </a>
+                  </li>
+                )}
+                {whatsapp && (
+                  <li className="flex min-h-11 items-center gap-3">
+                    <IconWhatsApp className="size-6 shrink-0 text-brand-cyan" />
+                    <span className="text-white/70">WhatsApp:</span>
+                    <a
+                      aria-label="Chat with GridBroz on WhatsApp (opens in a new tab)"
+                      className="min-h-11 py-2 text-brand-cyan underline underline-offset-4 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-cyan"
+                      href={`https://wa.me/${whatsapp}?text=Hello%20GridBroz%2C%20I%20would%20like%20to%20ask%20about%20your%20services.`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {formatWhatsAppNumber(whatsapp)}
+                    </a>
+                  </li>
+                )}
+                {linkedin && (
+                  <li className="flex min-h-11 items-center gap-3">
+                    <IconLinkedIn className="size-6 shrink-0 text-brand-cyan" />
+                    <span className="text-white/70">LinkedIn:</span>
+                    <a
+                      aria-label="GridBroz on LinkedIn (opens in a new tab)"
+                      className="min-h-11 py-2 text-brand-cyan underline underline-offset-4 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-cyan"
+                      href={linkedin}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      LinkedIn
+                    </a>
+                  </li>
+                )}
+                {instagram && (
+                  <li className="flex min-h-11 items-center gap-3">
+                    <IconInstagram className="size-6 shrink-0 text-brand-cyan" />
+                    <span className="text-white/70">Instagram:</span>
+                    <a
+                      aria-label="GridBroz on Instagram (opens in a new tab)"
+                      className="min-h-11 py-2 text-brand-cyan underline underline-offset-4 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-cyan"
+                      href={instagram}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Instagram
+                    </a>
+                  </li>
+                )}
+                {facebook && (
+                  <li className="flex min-h-11 items-center gap-3">
+                    <IconFacebook className="size-6 shrink-0 text-brand-cyan" />
+                    <span className="text-white/70">Facebook:</span>
+                    <a
+                      aria-label="GridBroz on Facebook (opens in a new tab)"
+                      className="min-h-11 py-2 text-brand-cyan underline underline-offset-4 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-cyan"
+                      href={facebook}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Facebook
+                    </a>
+                  </li>
+                )}
+              </ul>
             </Card>
             <Card as="article" tone="purple">
               <h2 className="font-display text-xl font-bold text-white">

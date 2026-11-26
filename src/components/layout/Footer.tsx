@@ -3,11 +3,59 @@ import { GridBrozLogo } from "@/components/brand";
 import { navItems } from "@/content/navigation";
 import Container from "./Container";
 import PalmSilhouette from "@/components/ui/PalmSilhouette";
+import {
+  IconFacebook,
+  IconInstagram,
+  IconLinkedIn,
+  IconMail,
+  IconWhatsApp,
+} from "@/components/ui/SocialIcons";
 import { siteConfig } from "@/content/site";
 
 export default function Footer() {
-  const { email } = siteConfig.contact;
-  const { linkedin } = siteConfig.social;
+  const { email, whatsapp } = siteConfig.contact;
+  const { linkedin, instagram, facebook } = siteConfig.social;
+  const socialLinks = [
+    email
+      ? {
+          href: `mailto:${email}`,
+          label: "Email GridBroz",
+          Icon: IconMail,
+        }
+      : null,
+    whatsapp
+      ? {
+          href: `https://wa.me/${whatsapp}?text=Hello%20GridBroz%2C%20I%20would%20like%20to%20ask%20about%20your%20services.`,
+          label: "Chat with GridBroz on WhatsApp (opens in a new tab)",
+          Icon: IconWhatsApp,
+          external: true,
+        }
+      : null,
+    linkedin
+      ? {
+          href: linkedin,
+          label: "GridBroz on LinkedIn (opens in a new tab)",
+          Icon: IconLinkedIn,
+          external: true,
+        }
+      : null,
+    instagram
+      ? {
+          href: instagram,
+          label: "GridBroz on Instagram (opens in a new tab)",
+          Icon: IconInstagram,
+          external: true,
+        }
+      : null,
+    facebook
+      ? {
+          href: facebook,
+          label: "GridBroz on Facebook (opens in a new tab)",
+          Icon: IconFacebook,
+          external: true,
+        }
+      : null,
+  ].filter((link) => link !== null);
 
   return (
     <footer className="relative overflow-hidden border-t border-white/10 bg-linear-to-t from-brand-purple/40 via-brand-navy/70 to-brand-navy/60 text-white md:backdrop-blur-md">
@@ -31,29 +79,21 @@ export default function Footer() {
                   </Link>
                 </li>
               ))}
-              {email && (
-                <li>
-                  <a
-                    className="text-sm text-white/80 underline-offset-4 hover:text-white hover:underline"
-                    href={`mailto:${email}`}
-                  >
-                    Email
-                  </a>
-                </li>
-              )}
-              {linkedin && (
-                <li>
-                  <a
-                    className="text-sm text-white/80 underline-offset-4 hover:text-white hover:underline"
-                    href={linkedin}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    LinkedIn
-                  </a>
-                </li>
-              )}
             </ul>
+            <div className="mt-4 flex gap-3">
+              {socialLinks.map((link) => (
+                <a
+                  aria-label={link.label}
+                  className="flex size-11 items-center justify-center rounded-full border border-white/15 text-white/80 transition-colors hover:border-brand-cyan hover:text-brand-cyan focus-visible:border-brand-cyan focus-visible:text-brand-cyan focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-cyan"
+                  href={link.href}
+                  key={link.label}
+                  rel={link.external ? "noopener noreferrer" : undefined}
+                  target={link.external ? "_blank" : undefined}
+                >
+                  <link.Icon className="size-5" />
+                </a>
+              ))}
+            </div>
           </nav>
         </div>
         <div className="mt-8 flex flex-col gap-3 border-t border-white/10 pt-4 text-sm text-white/70 sm:flex-row sm:items-center sm:justify-between">
