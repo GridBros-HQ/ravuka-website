@@ -5,34 +5,30 @@ import { cn } from "@/lib/cn";
 import { glassBase, glassTones } from "@/lib/glass";
 
 const capabilities = [
-  "Sales and transaction management",
-  "Product and category management",
-  "Inventory and stock tracking",
-  "Customer management",
-  "Supplier management",
-  "Purchasing and expenses",
-  "Reports and business analytics",
-  "Staff accounts and permissions",
-  "Multi-branch management",
+  "Fee invoices with M-Pesa payment support",
+  "Grades and report cards",
+  "Attendance",
+  "Timetables",
 ];
 
 export default function FeaturedProduct() {
   return (
     <section
-      id="gridbroz-pos"
+      id="scholarax"
       className="relative scroll-mt-[var(--header-h)] py-16 sm:py-24"
     >
       <Container>
         <div className="text-center">
-          <Badge>In development</Badge>
+          <Badge>Coming soon</Badge>
           <h2 className="mt-4 font-display text-3xl font-bold text-white">
-            Smarter Business Management Starts Here.
+            Scholarax
           </h2>
+          <p className="mx-auto mt-3 max-w-2xl text-center font-display text-xl font-bold text-white">
+            Run the school. Not the paperwork.
+          </p>
           <p className="mx-auto mt-3 max-w-2xl text-center text-white/80">
-            GridBroz POS is designed to simplify everyday business operations by
-            bringing sales, inventory, customers and business reporting into one
-            organised platform. It is being built for retail shops, mini-marts
-            and small and medium-sized businesses in Kenya.
+            A school management system built for Kenyan schools, bringing fees, grades and daily
+            school records into one place.
           </p>
         </div>
         <div
@@ -43,11 +39,8 @@ export default function FeaturedProduct() {
           )}
         >
           <h3 className="font-display text-lg font-bold text-white">
-            Planned capabilities
+            Features
           </h3>
-          <p className="mt-1 text-sm text-white/80">
-            The final feature set and first release are still being defined.
-          </p>
           <ul className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {capabilities.map((capability) => (
               <li
@@ -64,10 +57,7 @@ export default function FeaturedProduct() {
           </ul>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Button size="lg" href="/products">
-              Discover GridBroz POS
-            </Button>
-            <Button size="lg" variant="secondary" href="/contact">
-              Enquire About the Product
+              See our products
             </Button>
           </div>
         </div>

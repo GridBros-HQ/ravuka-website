@@ -27,9 +27,9 @@ export default function AboutPage() {
                 Our own software products
               </h2>
               <p className="mt-3 text-white/80">
-                We design, build and maintain software products that we own,
-                starting with a point-of-sale and business management system for
-                businesses in Kenya.
+                We design, build and maintain our own software products, starting with Scholarax, a
+                school management system for Kenyan schools. A point-of-sale system is planned
+                next.
               </p>
             </Card>
             <Card as="article" tone={glassToneOrder[1]}>

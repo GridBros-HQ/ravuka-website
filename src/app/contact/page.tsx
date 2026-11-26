@@ -6,7 +6,7 @@ import { siteConfig } from "@/content/site";
 
 export const metadata = {
   title: "Contact",
-  description: "Tell us about your project, or ask about GridBroz POS.",
+  description: "Tell us about your project, or ask about Scholarax.",
 };
 
 export default function ContactPage() {
@@ -16,7 +16,7 @@ export default function ContactPage() {
     <>
       <PageHeader
         title="Contact"
-        intro="Tell us about your project, or ask about GridBroz POS."
+        intro="Tell us about your project, or ask about Scholarax."
       />
       <section className="py-16 sm:py-20">
         <Container>

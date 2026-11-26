@@ -6,7 +6,8 @@ import PageHeader from "@/components/sections/PageHeader";
 
 export const metadata = {
   title: "Products",
-  description: "GridBroz POS and future software products from GridBroz Technologies.",
+  description:
+    "Scholarax is the first GridBroz software product, with a point-of-sale system planned next.",
 };
 
 const plannedCapabilities = [
@@ -22,16 +23,58 @@ const plannedCapabilities = [
   "Multiple branches",
 ];
 
+const scholaraxFeatures = [
+  "Fee invoices with M-Pesa payment support",
+  "Grades and report cards",
+  "Attendance",
+  "Timetables",
+  "Inventory and library",
+  "Student, parent and staff records",
+];
+
 export default function ProductsPage() {
   return (
     <>
       <PageHeader
         title="Products"
-        intro="Software products we plan to design, build and maintain ourselves, starting with a point-of-sale and business management system."
+        intro="GridBroz builds its own software products, starting with Scholarax, a school management system, with a point-of-sale system planned next."
       />
       <section className="py-16 sm:py-20">
         <Container>
           <Card as="article" tone="pink" className="p-8 sm:p-10">
+            <div className="flex">
+              <Badge className="self-start">Coming soon</Badge>
+            </div>
+            <h2 className="mt-4 font-display text-3xl font-bold text-white">Scholarax</h2>
+            <p className="mt-3 font-display text-xl font-bold text-white">
+              Run the school. Not the paperwork.
+            </p>
+            <p className="mt-3 max-w-3xl text-white/80">
+              A school management system built for Kenyan schools, bringing fees, grades and daily
+              school records into one place.
+            </p>
+            <h3 className="mt-8 font-display text-lg font-bold text-white">Features</h3>
+            <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {scholaraxFeatures.map((feature) => (
+                <li
+                  key={feature}
+                  className="flex items-start gap-3 rounded-xl border border-white/10 bg-white/5 p-4 text-white/90"
+                >
+                  <span
+                    aria-hidden="true"
+                    className="mt-2 size-2 shrink-0 rounded-full bg-brand-cyan"
+                  />
+                  {feature}
+                </li>
+              ))}
+            </ul>
+            <div className="mt-8 flex justify-center">
+              <Button href="/contact" size="lg">
+                Talk to us about Scholarax
+              </Button>
+            </div>
+          </Card>
+          <Card as="article" tone="pink" className="mt-6 p-8 sm:p-10">
             <div className="flex">
               <Badge className="self-start">Planned</Badge>
             </div>
@@ -75,11 +118,6 @@ export default function ProductsPage() {
                 are ready.
               </p>
             </Card>
-          </div>
-          <div className="mt-10 flex justify-center">
-            <Button href="/contact" size="lg">
-              Talk to us about GridBroz POS
-            </Button>
           </div>
         </Container>
       </section>

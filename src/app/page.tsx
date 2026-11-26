@@ -1,4 +1,5 @@
 import AtAGlance from "@/components/sections/AtAGlance";
+import FeaturedProduct from "@/components/sections/FeaturedProduct";
 import Hero from "@/components/sections/Hero";
 import HowWeWork from "@/components/sections/HowWeWork";
 import IntroSplash from "@/components/sections/IntroSplash";
@@ -27,7 +28,7 @@ export default function Home() {
       {/* TODO: add logo, contact point and social profiles when confirmed */}
       <Hero />
       <ServiceHighlights />
-      {/* GridBroz POS section (FeaturedProduct) is hidden until development starts. Re-add <FeaturedProduct /> after <ServiceHighlights /> and change its badge text when the product is real. */}
+      <FeaturedProduct />
       <HowWeWork />
       <WhyGridBroz />
       <AtAGlance />

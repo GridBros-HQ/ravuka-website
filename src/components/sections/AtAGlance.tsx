@@ -10,7 +10,7 @@ const stats = [
     label: "Founding developers",
     color: "text-brand-cyan",
   },
-  { value: 1, label: "Product planned", color: "text-brand-orange" },
+  { value: 1, label: "Product built", color: "text-brand-orange" },
 ];
 
 export default function AtAGlance() {
