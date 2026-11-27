@@ -54,13 +54,13 @@ export default function HowWeWork() {
                 glassTones[glassToneOrder[index % glassToneOrder.length]],
               )}
             >
-              <span className="font-display text-3xl font-extrabold text-brand-cyan">
+              <span className="font-display text-3xl font-extrabold text-inherit">
                 {step.number}
               </span>
-              <h3 className="mt-3 font-display text-lg font-bold text-white">
+              <h3 className="mt-3 font-display text-lg font-bold text-inherit">
                 {step.title}
               </h3>
-              <p className="mt-2 text-sm text-white/80">{step.description}</p>
+              <p className="mt-2 text-sm text-inherit opacity-90">{step.description}</p>
             </li>
           ))}
         </ol>

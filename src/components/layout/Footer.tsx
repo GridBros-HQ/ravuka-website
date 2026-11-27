@@ -21,6 +21,7 @@ export default function Footer() {
           href: `mailto:${email}`,
           label: "Email GridBroz",
           Icon: IconMail,
+          color: "text-brand-pink",
         }
       : null,
     whatsapp
@@ -28,6 +29,7 @@ export default function Footer() {
           href: `https://wa.me/${whatsapp}?text=Hello%20GridBroz%2C%20I%20would%20like%20to%20ask%20about%20your%20services.`,
           label: "Chat with GridBroz on WhatsApp (opens in a new tab)",
           Icon: IconWhatsApp,
+          color: "text-[#25D366]",
           external: true,
         }
       : null,
@@ -36,6 +38,7 @@ export default function Footer() {
           href: linkedin,
           label: "GridBroz on LinkedIn (opens in a new tab)",
           Icon: IconLinkedIn,
+          color: "text-[#0A66C2]",
           external: true,
         }
       : null,
@@ -44,6 +47,7 @@ export default function Footer() {
           href: instagram,
           label: "GridBroz on Instagram (opens in a new tab)",
           Icon: IconInstagram,
+          color: "text-[#E4405F]",
           external: true,
         }
       : null,
@@ -52,6 +56,7 @@ export default function Footer() {
           href: facebook,
           label: "GridBroz on Facebook (opens in a new tab)",
           Icon: IconFacebook,
+          color: "text-[#1877F2]",
           external: true,
         }
       : null,
@@ -84,13 +89,13 @@ export default function Footer() {
               {socialLinks.map((link) => (
                 <a
                   aria-label={link.label}
-                  className="flex size-11 items-center justify-center rounded-full border border-white/15 text-white/80 transition-colors hover:border-brand-cyan hover:text-brand-cyan focus-visible:border-brand-cyan focus-visible:text-brand-cyan focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-cyan"
+                  className="flex size-11 items-center justify-center rounded-full bg-white motion-safe:transition-transform hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-cyan"
                   href={link.href}
                   key={link.label}
                   rel={link.external ? "noopener noreferrer" : undefined}
                   target={link.external ? "_blank" : undefined}
                 >
-                  <link.Icon className="size-5" />
+                  <link.Icon className={`size-5 ${link.color}`} />
                 </a>
               ))}
             </div>

@@ -24,11 +24,11 @@ export default function Card({
     <Component
       id={id}
       className={cn(
-        "rounded-2xl p-6 text-white",
+        "rounded-2xl p-6",
         glassBase,
         glassTones[tone],
         interactive &&
-          "motion-safe:transition-[border-color,box-shadow] hover:border-white/40 hover:shadow-brand-pink/20",
+          "motion-safe:transition-transform hover:-translate-y-0.5 hover:shadow-2xl",
         className,
       )}
     >

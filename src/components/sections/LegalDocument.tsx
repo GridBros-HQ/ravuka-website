@@ -27,18 +27,18 @@ export default function LegalDocument({
       <PageHeader title={title} intro={intro} />
       <section className="py-12 sm:py-16">
         <Container>
-          <Card className="mx-auto max-w-3xl p-6 sm:p-10">
-            <p className="text-sm text-white/80">
+          <Card tone="neutral" className="mx-auto max-w-3xl p-6 sm:p-10">
+            <p className="text-sm text-inherit opacity-90">
               Last updated: {legalLastUpdated}
             </p>
             {sections.map((section) => (
               <section className="mt-8 first:mt-6" key={section.heading}>
-                <h2 className="font-display text-xl font-bold text-white">
+                <h2 className="font-display text-xl font-bold text-inherit">
                   {section.heading}
                 </h2>
                 {section.paragraphs?.map((paragraph) => (
                   <p
-                    className="mt-3 leading-7 text-white/85"
+                    className="mt-3 leading-7 text-inherit opacity-90"
                     key={paragraph}
                   >
                     {paragraph}
@@ -48,12 +48,12 @@ export default function LegalDocument({
                   <ul className="mt-3 space-y-2">
                     {section.items.map((item) => (
                       <li
-                        className="flex items-start gap-3 text-white/90"
+                        className="flex items-start gap-3 text-inherit opacity-90"
                         key={item}
                       >
                         <span
                           aria-hidden="true"
-                          className="mt-2.5 size-2 shrink-0 rounded-full bg-brand-cyan"
+                          className="mt-2.5 size-2 shrink-0 rounded-full bg-current/60"
                         />
                         {item}
                       </li>
@@ -63,23 +63,23 @@ export default function LegalDocument({
               </section>
             ))}
             <section className="mt-8">
-              <h2 className="font-display text-xl font-bold text-white">
+              <h2 className="font-display text-xl font-bold text-inherit">
                 Contact us
               </h2>
-              <p className="mt-3 leading-7 text-white/85">
+              <p className="mt-3 leading-7 text-inherit opacity-90">
                 To ask a question about this page, use the{" "}
                 <Link
-                  className="text-brand-cyan underline underline-offset-4 hover:text-white"
+                  className="font-semibold text-inherit underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current"
                   href="/contact"
                 >
                   Contact page
                 </Link>
               </p>
               {siteConfig.contact.email && (
-                <p className="mt-3 leading-7 text-white/85">
+                <p className="mt-3 leading-7 text-inherit opacity-90">
                   Email:{" "}
                   <a
-                    className="text-brand-cyan underline underline-offset-4 hover:text-white"
+                    className="font-semibold text-inherit underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current"
                     href={`mailto:${siteConfig.contact.email}`}
                   >
                     {siteConfig.contact.email}
@@ -87,10 +87,10 @@ export default function LegalDocument({
                 </p>
               )}
               {siteConfig.contact.whatsapp && (
-                <p className="mt-3 leading-7 text-white/85">
+                <p className="mt-3 leading-7 text-inherit opacity-90">
                   WhatsApp:{" "}
                   <a
-                    className="text-brand-cyan underline underline-offset-4 hover:text-white"
+                    className="font-semibold text-inherit underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current"
                     href={`https://wa.me/${whatsappDigits}`}
                   >
                     {siteConfig.contact.whatsapp}

@@ -30,19 +30,19 @@ export default function ServicesPage() {
                 className="flex flex-col scroll-mt-24"
                 key={service.slug}
               >
-                <h2 className="font-display text-xl font-bold text-white">
+                <h2 className="font-display text-xl font-bold text-inherit">
                   {service.title}
                 </h2>
-                <p className="mt-3 text-white/80">{service.summary}</p>
+                <p className="mt-3 text-inherit opacity-90">{service.summary}</p>
                 <ul className="mt-5 space-y-2">
                   {service.items.map((item) => (
                     <li
-                      className="flex items-start gap-3 text-white/90"
+                      className="flex items-start gap-3 text-inherit opacity-90"
                       key={item}
                     >
                       <span
                         aria-hidden="true"
-                        className="mt-2 size-2 shrink-0 rounded-full bg-brand-cyan"
+                        className="mt-2 size-2 shrink-0 rounded-full bg-current/60"
                       />
                       {item}
                     </li>

@@ -38,18 +38,18 @@ export default function FeaturedProduct() {
             glassTones.pink,
           )}
         >
-          <h3 className="font-display text-lg font-bold text-white">
+          <h3 className="font-display text-lg font-bold text-inherit">
             Features
           </h3>
           <ul className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {capabilities.map((capability) => (
               <li
                 key={capability}
-                className="flex items-start gap-3 rounded-xl border border-white/10 bg-white/5 p-4 text-white/90"
+                className="flex items-start gap-3 rounded-xl border border-current/20 p-4 text-inherit"
               >
                 <span
                   aria-hidden="true"
-                  className="mt-1 size-2 shrink-0 rounded-full bg-brand-cyan"
+                  className="mt-1 size-2 shrink-0 rounded-full bg-current/60"
                 />
                 {capability}
               </li>

@@ -26,10 +26,10 @@ export default function PortfolioPage() {
             <div className="flex justify-center">
               <Badge>Coming soon</Badge>
             </div>
-            <h2 className="mt-4 font-display text-2xl font-bold text-white">
+            <h2 className="mt-4 font-display text-2xl font-bold text-inherit">
               Portfolio coming soon
             </h2>
-            <p className="mt-3 text-white/80">
+            <p className="mt-3 text-inherit opacity-90">
               We only showcase projects we have permission to share. In the
               meantime, get in touch to discuss your project.
             </p>

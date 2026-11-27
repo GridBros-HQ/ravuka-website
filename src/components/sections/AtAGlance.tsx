@@ -1,5 +1,7 @@
 import Button from "@/components/ui/Button";
 import Container from "@/components/layout/Container";
+import { cn } from "@/lib/cn";
+import { glassBase, glassTones } from "@/lib/glass";
 import { services } from "@/content/services";
 import { team } from "@/content/team";
 
@@ -32,11 +34,11 @@ export default function AtAGlance() {
             ))}
           </div>
         </div>
-        <div className="rounded-2xl border border-white/30 bg-linear-to-r from-brand-purple/55 to-brand-pink/35 p-6 md:backdrop-blur-md sm:p-8">
-          <h2 className="font-display text-3xl font-bold text-white sm:text-4xl">
-            Build <span className="text-brand-pink">Beyond Boundaries.</span>
+        <div className={cn("rounded-2xl p-6 sm:p-8", glassBase, glassTones.purple)}>
+          <h2 className="font-display text-3xl font-bold text-inherit sm:text-4xl">
+            Build <span className="text-inherit">Beyond Boundaries.</span>
           </h2>
-          <p className="mt-4 text-white/80">
+          <p className="mt-4 text-inherit opacity-90">
             Tell us about your project and we will reply with a quotation.
           </p>
           <Button href="/contact" className="mt-6">

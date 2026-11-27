@@ -75,13 +75,13 @@ export default function WhyGridBroz() {
                 glassTones[glassToneOrder[index % glassToneOrder.length]],
               )}
             >
-              <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-white/30 bg-white/15 text-brand-cyan">
+              <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-current/30 bg-current/15 text-inherit">
                 <CheckCircleIcon />
               </span>
-              <h3 className="mt-4 font-display text-lg font-bold text-white">
+              <h3 className="mt-4 font-display text-lg font-bold text-inherit">
                 {reason.title}
               </h3>
-              <p className="mt-2 text-sm text-white/80">{reason.description}</p>
+              <p className="mt-2 text-sm text-inherit opacity-90">{reason.description}</p>
             </article>
           ))}
         </div>

@@ -23,20 +23,20 @@ export default function AboutPage() {
         <Container className="space-y-16">
           <div className="grid gap-6 md:grid-cols-2">
             <Card as="article" tone={glassToneOrder[0]}>
-              <h2 className="font-display text-xl font-bold text-white">
+              <h2 className="font-display text-xl font-bold text-inherit">
                 Our own software products
               </h2>
-              <p className="mt-3 text-white/80">
+              <p className="mt-3 text-inherit opacity-90">
                 We design, build and maintain our own software products, starting with Scholarax, a
                 school management system for Kenyan schools. A point-of-sale system is planned
                 next.
               </p>
             </Card>
             <Card as="article" tone={glassToneOrder[1]}>
-              <h2 className="font-display text-xl font-bold text-white">
+              <h2 className="font-display text-xl font-bold text-inherit">
                 Services for clients
               </h2>
-              <p className="mt-3 text-white/80">
+              <p className="mt-3 text-inherit opacity-90">
                 We build websites, online stores, custom software and
                 AI-powered tools for clients, and provide consulting and
                 technical support.
@@ -95,14 +95,14 @@ export default function AboutPage() {
                   >
                     <div
                       aria-hidden="true"
-                      className="mx-auto flex size-16 items-center justify-center rounded-full border border-white/20 bg-white/10 font-display text-xl font-bold text-white"
+                      className="mx-auto flex size-16 items-center justify-center rounded-full border border-current/30 bg-current/15 font-display text-xl font-bold text-inherit"
                     >
                       {initials}
                     </div>
-                    <h3 className="mt-4 break-words text-balance font-display text-lg font-bold text-white">
+                    <h3 className="mt-4 break-words text-balance font-display text-lg font-bold text-inherit">
                       {member.name}
                     </h3>
-                    <p className="mt-1 text-sm text-white/90">{member.role}</p>
+                    <p className="mt-1 text-sm text-inherit opacity-90">{member.role}</p>
                   </Card>
                 );
               })}
