@@ -41,7 +41,7 @@ export default function ContactPage() {
                 {email && (
                   <li className="flex min-h-11 items-center gap-3">
                     <IconMail className="size-6 shrink-0 text-brand-cyan" />
-                    <span className="text-white/70">Email:</span>
+                    <span className="text-white/90">Email:</span>
                     <a
                       aria-label="Email GridBroz"
                       className="min-h-11 min-w-0 break-all py-2 text-brand-cyan underline underline-offset-4 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-cyan"
@@ -54,7 +54,7 @@ export default function ContactPage() {
                 {whatsapp && (
                   <li className="flex min-h-11 items-center gap-3">
                     <IconWhatsApp className="size-6 shrink-0 text-brand-cyan" />
-                    <span className="text-white/70">WhatsApp:</span>
+                    <span className="text-white/90">WhatsApp:</span>
                     <a
                       aria-label="Chat with GridBroz on WhatsApp (opens in a new tab)"
                       className="min-h-11 py-2 text-brand-cyan underline underline-offset-4 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-cyan"
@@ -69,7 +69,7 @@ export default function ContactPage() {
                 {linkedin && (
                   <li className="flex min-h-11 items-center gap-3">
                     <IconLinkedIn className="size-6 shrink-0 text-brand-cyan" />
-                    <span className="text-white/70">LinkedIn:</span>
+                    <span className="text-white/90">LinkedIn:</span>
                     <a
                       aria-label="GridBroz on LinkedIn (opens in a new tab)"
                       className="min-h-11 py-2 text-brand-cyan underline underline-offset-4 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-cyan"
@@ -84,7 +84,7 @@ export default function ContactPage() {
                 {instagram && (
                   <li className="flex min-h-11 items-center gap-3">
                     <IconInstagram className="size-6 shrink-0 text-brand-cyan" />
-                    <span className="text-white/70">Instagram:</span>
+                    <span className="text-white/90">Instagram:</span>
                     <a
                       aria-label="GridBroz on Instagram (opens in a new tab)"
                       className="min-h-11 py-2 text-brand-cyan underline underline-offset-4 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-cyan"
@@ -99,7 +99,7 @@ export default function ContactPage() {
                 {facebook && (
                   <li className="flex min-h-11 items-center gap-3">
                     <IconFacebook className="size-6 shrink-0 text-brand-cyan" />
-                    <span className="text-white/70">Facebook:</span>
+                    <span className="text-white/90">Facebook:</span>
                     <a
                       aria-label="GridBroz on Facebook (opens in a new tab)"
                       className="min-h-11 py-2 text-brand-cyan underline underline-offset-4 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-cyan"

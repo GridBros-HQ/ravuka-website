@@ -75,7 +75,7 @@ export default function WhyGridBroz() {
                 glassTones[glassToneOrder[index % glassToneOrder.length]],
               )}
             >
-              <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-white/20 bg-white/5 text-brand-cyan">
+              <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-white/30 bg-white/15 text-brand-cyan">
                 <CheckCircleIcon />
               </span>
               <h3 className="mt-4 font-display text-lg font-bold text-white">

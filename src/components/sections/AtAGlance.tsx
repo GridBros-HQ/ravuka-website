@@ -32,7 +32,7 @@ export default function AtAGlance() {
             ))}
           </div>
         </div>
-        <div className="rounded-2xl border border-white/20 bg-linear-to-r from-brand-purple/40 to-brand-pink/20 p-6 md:backdrop-blur-md sm:p-8">
+        <div className="rounded-2xl border border-white/30 bg-linear-to-r from-brand-purple/55 to-brand-pink/35 p-6 md:backdrop-blur-md sm:p-8">
           <h2 className="font-display text-3xl font-bold text-white sm:text-4xl">
             Build <span className="text-brand-pink">Beyond Boundaries.</span>
           </h2>

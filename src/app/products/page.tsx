@@ -84,7 +84,7 @@ export default function ProductsPage() {
               small and medium-sized businesses in Kenya.
             </p>
             <h3 className="mt-8 font-display text-lg font-bold text-white">Planned capabilities</h3>
-            <p className="mt-1 text-sm text-white/70">
+            <p className="mt-1 text-sm text-white/90">
               The final feature set and first release are still being defined.
             </p>
             <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">

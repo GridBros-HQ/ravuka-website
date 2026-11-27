@@ -102,7 +102,7 @@ export default function AboutPage() {
                     <h3 className="mt-4 break-words text-balance font-display text-lg font-bold text-white">
                       {member.name}
                     </h3>
-                    <p className="mt-1 text-sm text-white/70">{member.role}</p>
+                    <p className="mt-1 text-sm text-white/90">{member.role}</p>
                   </Card>
                 );
               })}

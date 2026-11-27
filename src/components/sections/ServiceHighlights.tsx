@@ -113,7 +113,7 @@ export default function ServiceHighlights() {
               )}
             >
               <div className="flex items-center gap-2">
-                <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-white/20 bg-white/5 text-brand-cyan">
+                <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-white/30 bg-white/15 text-brand-cyan">
                   <ServiceIcon name={card.icon} />
                 </span>
               </div>
