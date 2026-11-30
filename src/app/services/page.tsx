@@ -86,7 +86,7 @@ export default function ServicesPage() {
                         </p>
                       )}
                       <h4 className="mt-5 font-display text-sm font-bold text-inherit">
-                        What's included
+                        What&apos;s included
                       </h4>
                       <ul className="mt-3 space-y-2">
                         {service.items.map((item) => (
@@ -103,7 +103,7 @@ export default function ServicesPage() {
                         ))}
                       </ul>
                       <p className="mt-5 text-sm text-inherit opacity-90">
-                        <strong>Who it's for:</strong> {service.audience}
+                        <strong>Who it&apos;s for:</strong> {service.audience}
                       </p>
                       <div className="mt-auto pt-6">
                         <Button href="/contact">{service.cta}</Button>
