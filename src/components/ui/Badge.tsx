@@ -9,9 +9,9 @@ type Props = {
 };
 
 const variantClasses: Record<NonNullable<Props["variant"]>, string> = {
-  yellow: "bg-brand-yellow text-brand-navy",
-  cyan: "bg-brand-cyan text-brand-navy",
-  pink: "bg-brand-pink text-brand-navy",
+  yellow: "bg-brand-sand text-brand-green",
+  cyan: "bg-brand-green-soft text-white",
+  pink: "bg-brand-cognac text-white",
   outline: "border border-white/30 text-white",
 };
 

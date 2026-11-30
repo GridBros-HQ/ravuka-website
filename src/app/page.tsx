@@ -1,8 +1,8 @@
-import AtAGlance from "@/components/sections/AtAGlance";
 import FeaturedProduct from "@/components/sections/FeaturedProduct";
 import Hero from "@/components/sections/Hero";
 import HowWeWork from "@/components/sections/HowWeWork";
 import ServiceHighlights from "@/components/sections/ServiceHighlights";
+import StatsStrip from "@/components/sections/StatsStrip";
 import WhyGridBroz from "@/components/sections/WhyGridBroz";
 import { siteConfig } from "@/content/site";
 import { team } from "@/content/team";
@@ -30,12 +30,14 @@ export default function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <Hero />
-      <ServiceHighlights />
-      <FeaturedProduct />
-      <HowWeWork />
-      <WhyGridBroz />
-      <AtAGlance />
+      <div className="theme-cream bg-brand-cream text-brand-ink">
+        <Hero />
+        <StatsStrip />
+        <ServiceHighlights />
+        <FeaturedProduct />
+        <HowWeWork />
+        <WhyGridBroz />
+      </div>
     </>
   );
 }

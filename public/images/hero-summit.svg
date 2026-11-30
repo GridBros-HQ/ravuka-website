@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 960" width="1200" height="960" role="img" aria-label="Abstract summit artwork in green, cream and cognac">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0F3B2C"/><stop offset="1" stop-color="#0A2B20"/></linearGradient>
+<linearGradient id="glow" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#E39A69" stop-opacity=".30"/><stop offset="1" stop-color="#E39A69" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="960" fill="url(#sky)"/>
+<g stroke="#F6EFE2" stroke-opacity=".05" stroke-width="2"><path d="M0 160H1200M0 320H1200M0 480H1200M0 640H1200M0 800H1200M200 0V960M400 0V960M600 0V960M800 0V960M1000 0V960"/></g>
+<circle cx="830" cy="330" r="150" fill="#E39A69"/>
+<circle cx="830" cy="330" r="200" fill="none" stroke="#E39A69" stroke-opacity=".35" stroke-width="3"/>
+<circle cx="830" cy="330" r="255" fill="none" stroke="#E39A69" stroke-opacity=".18" stroke-width="3"/>
+<path d="M0 960V640L210 500 380 610 600 410 820 620 1010 520 1200 610V960Z" fill="#174733"/>
+<path d="M0 960V740L170 640 330 730 560 560 780 740 980 650 1200 760V960Z" fill="#1F5A45"/>
+<rect x="0" y="820" width="1200" height="140" fill="url(#glow)"/>
+<path d="M430 240 790 880H70Z" fill="#F6EFE2"/>
+<path d="M650 540 790 880H400Z" fill="#A6532E"/>
+<path d="M0 880H1200" stroke="#F6EFE2" stroke-opacity=".5" stroke-width="3"/>
+<rect x="0" y="880" width="1200" height="80" fill="#0A2B20"/>
+</svg>

@@ -35,13 +35,14 @@ export default function HowWeWork() {
   return (
     <section
       id="how-we-work"
-      className="relative scroll-mt-[var(--header-h)] py-16 sm:py-24"
+      className="relative scroll-mt-[var(--header-h)] border-t border-brand-green/10 bg-brand-sand/50 py-16 sm:py-24"
     >
       <Container>
-        <h2 className="text-center font-display text-3xl font-bold text-white">
+        <h2 className="text-center font-display text-3xl font-bold text-brand-green">
           How we work
         </h2>
-        <p className="mx-auto mt-3 max-w-2xl text-center text-white/80">
+        <span aria-hidden="true" className="mx-auto mt-4 block h-0.5 w-12 bg-brand-cognac" />
+        <p className="mx-auto mt-3 max-w-2xl text-center text-brand-ink/80">
           A clear process from first conversation to launch and beyond.
         </p>
         <ol className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">

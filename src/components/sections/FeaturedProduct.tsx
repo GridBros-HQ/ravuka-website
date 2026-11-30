@@ -15,18 +15,19 @@ export default function FeaturedProduct() {
   return (
     <section
       id="scholarax"
-      className="relative scroll-mt-[var(--header-h)] py-16 sm:py-24"
+      className="relative scroll-mt-[var(--header-h)] border-t border-brand-green/10 py-16 sm:py-24"
     >
       <Container>
         <div className="text-center">
-          <Badge>Coming soon</Badge>
-          <h2 className="mt-4 font-display text-3xl font-bold text-white">
+          <Badge variant="pink">Coming soon</Badge>
+          <h2 className="mt-4 font-display text-3xl font-bold text-brand-green">
             Scholarax
           </h2>
-          <p className="mx-auto mt-3 max-w-2xl text-center font-display text-xl font-bold text-white">
+          <span aria-hidden="true" className="mx-auto mt-4 block h-0.5 w-12 bg-brand-cognac" />
+          <p className="mx-auto mt-3 max-w-2xl text-center font-display text-xl font-bold text-brand-green">
             Run the school. Not the paperwork.
           </p>
-          <p className="mx-auto mt-3 max-w-2xl text-center text-white/80">
+          <p className="mx-auto mt-3 max-w-2xl text-center text-brand-ink/80">
             A school management system built for Kenyan schools, bringing fees, grades and daily
             school records into one place.
           </p>

@@ -93,10 +93,11 @@ export default function ServiceHighlights() {
       className="relative scroll-mt-[var(--header-h)] py-16 sm:py-24"
     >
       <Container>
-        <h2 className="text-center font-display text-3xl font-bold text-white">
+        <h2 className="text-center font-display text-3xl font-bold text-brand-green">
           What we do
         </h2>
-        <p className="mx-auto mt-3 max-w-2xl text-center text-white/80">
+        <span aria-hidden="true" className="mx-auto mt-4 block h-0.5 w-12 bg-brand-cognac" />
+        <p className="mx-auto mt-3 max-w-2xl text-center text-brand-ink/80">
           Software solutions and technology services we deliver for clients.
         </p>
         <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">

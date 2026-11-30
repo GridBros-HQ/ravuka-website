@@ -135,6 +135,10 @@ body {
   outline-offset: 2px;
 }
 
+.theme-cream :focus-visible {
+  outline-color: var(--color-brand-cognac);
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

@@ -15,7 +15,8 @@ const inter = Inter({
 
 const lora = Lora({
   subsets: ["latin"],
-  weight: ["600", "700"],
+  weight: ["500", "600", "700"],
+  style: ["normal"],
   variable: "--font-lora",
   display: "swap",
 });
