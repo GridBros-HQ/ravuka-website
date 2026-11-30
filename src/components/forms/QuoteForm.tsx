@@ -26,6 +26,8 @@ export default function QuoteForm() {
   const [values, setValues] = useState<QuoteInput>(emptyValues);
   const [errors, setErrors] = useState<FieldErrors>({});
   const [formError, setFormError] = useState<string | null>(null);
+  const [consent, setConsent] = useState(false);
+  const [consentError, setConsentError] = useState<string | null>(null);
   const [isSending, setIsSending] = useState(false);
   const [isSent, setIsSent] = useState(false);
 
@@ -48,6 +50,13 @@ export default function QuoteForm() {
       );
       return;
     }
+    if (!consent) {
+      setConsentError(
+        "Please confirm that you agree to the Terms of Use and Privacy Policy.",
+      );
+      document.getElementById("quote-consent")?.focus();
+      return;
+    }
 
     setErrors({});
     setFormError(null);
@@ -57,6 +66,7 @@ export default function QuoteForm() {
     const payload = {
       ...values,
       website: String(formData.get("website") ?? ""),
+      consent,
     };
     const controller = new AbortController();
     const timeoutId = window.setTimeout(() => controller.abort(), 15000);
@@ -101,6 +111,12 @@ export default function QuoteForm() {
           typeof result.errors === "object"
         ) {
           const responseErrors = result.errors as Record<string, unknown>;
+          if (typeof responseErrors.consent === "string") {
+            setConsentError(responseErrors.consent);
+            document.getElementById("quote-consent")?.focus();
+            return;
+          }
+
           const fieldErrors: FieldErrors = {};
           for (const field of fieldOrder) {
             const message = responseErrors[field];
@@ -149,6 +165,8 @@ export default function QuoteForm() {
             setValues({ ...emptyValues });
             setErrors({});
             setFormError(null);
+            setConsent(false);
+            setConsentError(null);
             setIsSent(false);
           }}
         >
@@ -314,16 +332,52 @@ export default function QuoteForm() {
         />
       </fieldset>
 
-      <p className="mt-2 text-sm text-brand-ink/70">
-        We use your details only to reply to your request. Read our{" "}
-        <Link
-          href="/privacy"
-          className="text-brand-cognac underline underline-offset-4 hover:text-brand-green"
-        >
-          Privacy Policy
-        </Link>
-        .
-      </p>
+      <div className="mt-4">
+        <label className="flex items-start gap-3 text-sm text-brand-ink/80">
+          <input
+            id="quote-consent"
+            type="checkbox"
+            checked={consent}
+            onChange={(event) => {
+              setConsent(event.target.checked);
+              setConsentError(null);
+            }}
+            aria-invalid={consentError ? true : undefined}
+            aria-describedby={consentError ? "quote-consent-error" : undefined}
+            className="mt-1 size-5 shrink-0 accent-brand-cognac"
+          />
+          <span>
+            I have read and agree to the{" "}
+            <Link
+              href="/terms"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-brand-cognac underline underline-offset-4 hover:text-brand-green"
+            >
+              Terms of Use
+            </Link>{" "}
+            and the{" "}
+            <Link
+              href="/privacy"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-brand-cognac underline underline-offset-4 hover:text-brand-green"
+            >
+              Privacy Policy
+            </Link>
+            . We use your details only to reply to your request.
+          </span>
+        </label>
+        {consentError && (
+          <p
+            id="quote-consent-error"
+            className="mt-2 text-sm font-semibold text-brand-cognac"
+            role="alert"
+          >
+            {consentError}
+          </p>
+        )}
+      </div>
       <div className="mt-6">
         <Button
           className="w-full sm:w-auto"

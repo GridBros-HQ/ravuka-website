@@ -29,6 +29,23 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "rate-limited" }, { status: 429 });
   }
 
+  if (
+    body === null ||
+    typeof body !== "object" ||
+    !("consent" in body) ||
+    body.consent !== true
+  ) {
+    return NextResponse.json(
+      {
+        errors: {
+          consent:
+            "Please confirm that you agree to the Terms of Use and Privacy Policy.",
+        },
+      },
+      { status: 400 },
+    );
+  }
+
   const result = validateQuote(body);
   if (!result.ok) {
     return NextResponse.json({ errors: result.errors }, { status: 400 });
