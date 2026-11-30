@@ -7,9 +7,9 @@ type RavukaLogoProps = {
 };
 
 const dimensions = {
-  sm: { width: 131, height: 36 },
-  md: { width: 174, height: 48 },
-  lg: { width: 233, height: 64 },
+  sm: { width: 166, height: 36 },
+  md: { width: 222, height: 48 },
+  lg: { width: 296, height: 64 },
 } as const;
 
 export default function RavukaLogo({
