@@ -65,7 +65,12 @@ export default function Footer() {
     <footer className="relative border-t border-white/10 bg-brand-green-deep text-white">
       <Container className="relative py-10">
         <div className="flex flex-col gap-6 sm:flex-row sm:items-start sm:justify-between">
-          <RavukaLogo variant="dark" size="md" />
+          <div>
+            <RavukaLogo variant="dark" size="md" />
+            <p className="mt-3 text-sm italic text-brand-cognac-light">
+              Build Beyond Boundaries.
+            </p>
+          </div>
           <div className="flex flex-col items-start gap-5 sm:items-end">
             <nav aria-label="Footer navigation">
               <ul className="flex flex-wrap gap-x-5 gap-y-2 sm:justify-end">

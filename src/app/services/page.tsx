@@ -4,7 +4,6 @@ import Badge from "@/components/ui/Badge";
 import Button from "@/components/ui/Button";
 import Card from "@/components/ui/Card";
 import { services } from "@/content/services";
-import { glassToneOrder } from "@/lib/glass";
 
 const groups = ["Websites", "Software", "Design", "Training", "Support"] as const;
 
@@ -47,72 +46,128 @@ export default function ServicesPage() {
             ))}
           </nav>
 
-          {groups.map((group) => (
-            <section className="mb-12 last:mb-0" key={group}>
-              <h2 className="mb-5 font-display text-2xl font-bold text-brand-green">
-                {group}
-              </h2>
-              <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-                {services
-                  .filter((service) => service.group === group)
-                  .map((service, index) => (
+          {groups.map((group) => {
+            const groupServices = services.filter(
+              (service) => service.group === group,
+            );
+            const isSingleService = groupServices.length === 1;
+            const gridClassName =
+              groupServices.length === 3
+                ? "grid gap-6 md:grid-cols-2 lg:grid-cols-3 items-stretch"
+                : groupServices.length === 1
+                  ? "grid gap-6 items-stretch"
+                  : "grid gap-6 md:grid-cols-2 items-stretch";
+
+            return (
+              <section className="mb-12 last:mb-0" key={group}>
+                <h2 className="mb-5 font-display text-2xl font-bold text-brand-green">
+                  {group}
+                </h2>
+                <div className={gridClassName}>
+                  {groupServices.map((service) => (
                     <Card
                       as="article"
                       id={service.slug}
                       interactive
-                      tone={glassToneOrder[index % glassToneOrder.length]}
-                      className="flex flex-col scroll-mt-[var(--header-h)]"
+                      tone="yellow"
+                      className="flex h-full flex-col border-t-4 border-t-brand-cognac scroll-mt-[var(--header-h)] p-6 sm:p-8"
                       key={service.slug}
                     >
-                      <h3 className="font-display text-xl font-bold text-inherit">
-                        {service.title}
-                      </h3>
-                      {service.slug === "websites" && (
-                        <div className="mt-4">
-                          <Badge variant="yellow">
-                            Websites from KES 10,000
-                          </Badge>
+                      <div
+                        className={
+                          isSingleService
+                            ? "grid flex-1 gap-8 lg:grid-cols-2"
+                            : "flex h-full flex-col"
+                        }
+                      >
+                        <div className="flex flex-col">
+                          <h3 className="font-display text-2xl font-bold text-brand-green">
+                            {service.title}
+                          </h3>
+                          {service.slug === "websites" && (
+                            <div className="mt-4">
+                              <Badge variant="yellow">
+                                Websites from KES 10,000
+                              </Badge>
+                            </div>
+                          )}
+                          <p className="mt-2 text-base text-brand-ink/80">
+                            {service.summary}
+                          </p>
+                          {service.slug === "websites" && (
+                            <p className="mt-3 text-sm text-brand-ink/80">
+                              The starting price covers a simple site of up to
+                              3 pages, mobile-friendly, with a contact form and
+                              WhatsApp button. Domain and hosting are billed
+                              separately. Final price depends on pages and
+                              features.
+                            </p>
+                          )}
+                          {!isSingleService && (
+                            <>
+                              <h4 className="mt-6 font-display text-lg font-bold text-brand-green">
+                                What&apos;s included
+                              </h4>
+                              <ul className="mt-3 space-y-2 text-base text-brand-ink">
+                                {service.items.map((item) => (
+                                  <li
+                                    className="flex items-start gap-3"
+                                    key={item}
+                                  >
+                                    <span
+                                      aria-hidden="true"
+                                      className="mt-2 size-2 rounded-full bg-brand-cognac shrink-0"
+                                    />
+                                    {item}
+                                  </li>
+                                ))}
+                              </ul>
+                              <p className="mt-6 text-sm text-brand-ink/80">
+                                <strong className="font-semibold text-brand-ink">
+                                  Who it&apos;s for:
+                                </strong>{" "}
+                                {service.audience}
+                              </p>
+                            </>
+                          )}
+                          <div className="mt-auto pt-8">
+                            <Button href="/contact">{service.cta}</Button>
+                          </div>
                         </div>
-                      )}
-                      <p className="mt-3 text-inherit opacity-90">
-                        {service.summary}
-                      </p>
-                      {service.slug === "websites" && (
-                        <p className="mt-3 text-sm text-inherit opacity-90">
-                          The starting price covers a simple site of up to 3
-                          pages, mobile-friendly, with a contact form and
-                          WhatsApp button. Domain and hosting are billed
-                          separately. Final price depends on pages and features.
-                        </p>
-                      )}
-                      <h4 className="mt-5 font-display text-sm font-bold text-inherit">
-                        What&apos;s included
-                      </h4>
-                      <ul className="mt-3 space-y-2">
-                        {service.items.map((item) => (
-                          <li
-                            className="flex items-start gap-3 text-inherit opacity-90"
-                            key={item}
-                          >
-                            <span
-                              aria-hidden="true"
-                              className="mt-2 size-2 shrink-0 rounded-full bg-current/60"
-                            />
-                            {item}
-                          </li>
-                        ))}
-                      </ul>
-                      <p className="mt-5 text-sm text-inherit opacity-90">
-                        <strong>Who it&apos;s for:</strong> {service.audience}
-                      </p>
-                      <div className="mt-auto pt-6">
-                        <Button href="/contact">{service.cta}</Button>
+                        {isSingleService && (
+                          <div>
+                            <h4 className="mt-6 font-display text-lg font-bold text-brand-green">
+                              What&apos;s included
+                            </h4>
+                            <ul className="mt-3 space-y-2 text-base text-brand-ink">
+                              {service.items.map((item) => (
+                                <li
+                                  className="flex items-start gap-3"
+                                  key={item}
+                                >
+                                  <span
+                                    aria-hidden="true"
+                                    className="mt-2 size-2 rounded-full bg-brand-cognac shrink-0"
+                                  />
+                                  {item}
+                                </li>
+                              ))}
+                            </ul>
+                            <p className="mt-6 text-sm text-brand-ink/80">
+                              <strong className="font-semibold text-brand-ink">
+                                Who it&apos;s for:
+                              </strong>{" "}
+                              {service.audience}
+                            </p>
+                          </div>
+                        )}
                       </div>
                     </Card>
                   ))}
-              </div>
-            </section>
-          ))}
+                </div>
+              </section>
+            );
+          })}
         </Container>
       </section>
     </>
