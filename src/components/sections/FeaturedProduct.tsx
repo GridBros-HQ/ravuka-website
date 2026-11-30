@@ -36,41 +36,51 @@ export default function FeaturedProduct() {
         </div>
         <div
           className={cn(
-            "mx-auto mt-10 max-w-5xl rounded-2xl p-6 sm:p-10",
+            "relative isolate overflow-hidden mx-auto mt-10 max-w-5xl rounded-2xl p-6 sm:p-10",
             glassBase,
             glassTones.pink,
           )}
         >
-          <h3 className="font-display text-lg font-bold text-inherit">
-            Features
-          </h3>
-          <ul className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {scholaraxFeatures.map((capability) => (
-              <li
-                key={capability}
-                className="flex items-start gap-3 rounded-xl border border-current/20 p-4 text-inherit"
+          <Image
+            src="/brand/scholarax-mark.svg"
+            alt=""
+            aria-hidden="true"
+            width={520}
+            height={520}
+            className="pointer-events-none absolute -bottom-24 -right-16 z-0 w-[22rem] max-w-none opacity-15 sm:w-[30rem]"
+          />
+          <div className="relative z-10">
+            <h3 className="font-display text-lg font-bold text-inherit">
+              Features
+            </h3>
+            <ul className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {scholaraxFeatures.map((capability) => (
+                <li
+                  key={capability}
+                  className="flex items-start gap-3 rounded-xl border border-current/20 p-4 text-inherit"
+                >
+                  <span
+                    aria-hidden="true"
+                    className="mt-1 size-2 shrink-0 rounded-full bg-current/60"
+                  />
+                  {capability}
+                </li>
+              ))}
+            </ul>
+            <div className="mt-8 flex flex-wrap justify-center gap-4">
+              <Button
+                size="lg"
+                href={scholaraxUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit Scholarax (opens in a new tab)"
               >
-                <span
-                  aria-hidden="true"
-                  className="mt-1 size-2 shrink-0 rounded-full bg-current/60"
-                />
-                {capability}
-              </li>
-            ))}
-          </ul>
-          <div className="mt-8 flex flex-wrap justify-center gap-4">
-            <Button
-              size="lg"
-              href={scholaraxUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Visit Scholarax (opens in a new tab)"
-            >
-              Visit Scholarax
-            </Button>
-            <Button href="/contact" size="lg" variant="outline">
-              Talk to us about Scholarax
-            </Button>
+                Visit Scholarax
+              </Button>
+              <Button href="/contact" size="lg" variant="outline">
+                Talk to us about Scholarax
+              </Button>
+            </div>
           </div>
         </div>
       </Container>
