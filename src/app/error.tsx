@@ -25,7 +25,7 @@ export default function ErrorPage({ reset }: ErrorPageProps) {
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
           <Button onClick={reset}>Try again</Button>
-          <Button variant="outline" href="/">
+          <Button variant="outlineGreen" href="/">
             Go to the home page
           </Button>
         </div>

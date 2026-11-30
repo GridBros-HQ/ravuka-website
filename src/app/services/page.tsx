@@ -33,12 +33,12 @@ export default function ServicesPage() {
         <Container>
           <nav
             aria-label="Service groups"
-            className="mb-10 flex flex-nowrap gap-2 overflow-x-auto pb-2 sm:flex-wrap sm:overflow-visible sm:pb-0"
+            className="mb-10 flex flex-nowrap gap-3 overflow-x-auto pb-2 sm:flex-wrap sm:overflow-visible sm:pb-0"
           >
             {groups.map((group) => (
               <Button
                 key={group}
-                variant="outline"
+                variant="outlineGreen"
                 size="md"
                 href={`#${groupAnchors[group]}`}
               >

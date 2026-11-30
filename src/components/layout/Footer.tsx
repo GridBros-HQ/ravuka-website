@@ -66,20 +66,22 @@ export default function Footer() {
       <Container className="relative py-10">
         <div className="flex flex-col gap-6 sm:flex-row sm:items-start sm:justify-between">
           <RavukaLogo variant="dark" size="md" />
-          <nav aria-label="Footer navigation">
-            <ul className="flex flex-wrap gap-x-5 gap-y-2">
-              {navItems.map((item) => (
-                <li key={item.href}>
-                  <Link
-                    className="text-sm text-white/80 underline-offset-4 hover:text-white hover:underline"
-                    href={item.href}
-                  >
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-            <div className="mt-4 flex gap-3">
+          <div className="flex flex-col items-start gap-5 sm:items-end">
+            <nav aria-label="Footer navigation">
+              <ul className="flex flex-wrap gap-x-5 gap-y-2 sm:justify-end">
+                {navItems.map((item) => (
+                  <li key={item.href}>
+                    <Link
+                      className="text-sm text-white/80 underline-offset-4 hover:text-white hover:underline"
+                      href={item.href}
+                    >
+                      {item.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+            <div className="flex justify-start gap-3 sm:justify-end">
               {socialLinks.map((link) => (
                 <a
                   aria-label={link.label}
@@ -93,7 +95,7 @@ export default function Footer() {
                 </a>
               ))}
             </div>
-          </nav>
+          </div>
         </div>
         <div className="mt-8 flex flex-col gap-3 border-t border-white/10 pt-4 text-sm text-white/70 sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} Ravuka Technologies Limited</p>

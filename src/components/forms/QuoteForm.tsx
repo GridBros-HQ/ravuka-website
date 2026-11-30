@@ -144,7 +144,7 @@ export default function QuoteForm() {
       <div role="status" className="mt-6 space-y-4">
         <p>Thank you. We have received your request and will reply soon.</p>
         <Button
-          variant="outline"
+          variant="outlineGreen"
           onClick={() => {
             setValues({ ...emptyValues });
             setErrors({});
@@ -159,7 +159,7 @@ export default function QuoteForm() {
   }
 
   return (
-    <form className="mt-6 space-y-5" noValidate onSubmit={handleSubmit}>
+    <form className="mt-6" noValidate onSubmit={handleSubmit}>
       <fieldset
         className="m-0 min-w-0 space-y-5 border-0 p-0"
         disabled={isSending}
@@ -314,30 +314,23 @@ export default function QuoteForm() {
         />
       </fieldset>
 
-      {formError && (
-        <p className="font-semibold text-brand-cognac" role="alert">
-          {formError}
-        </p>
-      )}
-
-      {!isOnline && (
-        <p className="font-semibold text-brand-cognac" role="status">
-          Notice: You are offline. Reconnect to send your request.
-        </p>
-      )}
-
-      <div>
-        <p className="text-sm text-brand-ink/80">
-          We use your details only to reply to your request. Read our{" "}
-          <Link
-            href="/privacy"
-            className="text-brand-cognac underline underline-offset-4 hover:text-brand-green"
-          >
-            Privacy Policy
-          </Link>
-          .
-        </p>
-        <Button className="min-h-11" disabled={isSending} type="submit">
+      <p className="mt-2 text-sm text-brand-ink/70">
+        We use your details only to reply to your request. Read our{" "}
+        <Link
+          href="/privacy"
+          className="text-brand-cognac underline underline-offset-4 hover:text-brand-green"
+        >
+          Privacy Policy
+        </Link>
+        .
+      </p>
+      <div className="mt-6">
+        <Button
+          className="w-full sm:w-auto"
+          disabled={isSending}
+          size="lg"
+          type="submit"
+        >
           {isSending ? (
             <span className="inline-flex items-center gap-2">
               <span
@@ -350,15 +343,26 @@ export default function QuoteForm() {
             "Send request"
           )}
         </Button>
-        {isSending && (
-          <p className="mt-3 text-sm text-brand-ink/70" role="status">
-            Please wait, sending your request...
-          </p>
-        )}
-        <p className="mt-3 text-sm text-brand-ink/70">
-          We will use these details only to respond to your request.
-        </p>
       </div>
+      {(formError || !isOnline || isSending) && (
+        <div className="mt-3 space-y-2">
+          {formError && (
+            <p className="font-semibold text-brand-cognac" role="alert">
+              {formError}
+            </p>
+          )}
+          {!isOnline && (
+            <p className="font-semibold text-brand-cognac" role="status">
+              Notice: You are offline. Reconnect to send your request.
+            </p>
+          )}
+          {isSending && (
+            <p className="text-sm text-brand-ink/70" role="status">
+              Please wait, sending your request...
+            </p>
+          )}
+        </div>
+      )}
     </form>
   );
 }

@@ -37,10 +37,10 @@ export default function ContactPage() {
               <h2 className="font-display text-xl font-bold text-inherit">
                 Get in touch
               </h2>
-              <ul className="mt-4 space-y-1">
+              <ul className="mt-4 space-y-3">
                 {email && (
                   <li className="flex min-h-11 items-center gap-3">
-                    <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-white">
+                    <span className="flex size-12 shrink-0 items-center justify-center rounded-full bg-white">
                       <IconMail className="size-5 text-brand-cognac" />
                     </span>
                     <span className="text-inherit opacity-90">Email:</span>
@@ -55,7 +55,7 @@ export default function ContactPage() {
                 )}
                 {whatsapp && (
                   <li className="flex min-h-11 items-center gap-3">
-                    <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-white">
+                    <span className="flex size-12 shrink-0 items-center justify-center rounded-full bg-white">
                       <IconWhatsApp className="size-5 text-[#25D366]" />
                     </span>
                     <span className="text-inherit opacity-90">WhatsApp:</span>
@@ -72,7 +72,7 @@ export default function ContactPage() {
                 )}
                 {linkedin && (
                   <li className="flex min-h-11 items-center gap-3">
-                    <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-white">
+                    <span className="flex size-12 shrink-0 items-center justify-center rounded-full bg-white">
                       <IconLinkedIn className="size-5 text-[#0A66C2]" />
                     </span>
                     <span className="text-inherit opacity-90">LinkedIn:</span>
@@ -89,7 +89,7 @@ export default function ContactPage() {
                 )}
                 {instagram && (
                   <li className="flex min-h-11 items-center gap-3">
-                    <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-white">
+                    <span className="flex size-12 shrink-0 items-center justify-center rounded-full bg-white">
                       <IconInstagram className="size-5 text-[#E4405F]" />
                     </span>
                     <span className="text-inherit opacity-90">Instagram:</span>
@@ -106,7 +106,7 @@ export default function ContactPage() {
                 )}
                 {facebook && (
                   <li className="flex min-h-11 items-center gap-3">
-                    <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-white">
+                    <span className="flex size-12 shrink-0 items-center justify-center rounded-full bg-white">
                       <IconFacebook className="size-5 text-[#1877F2]" />
                     </span>
                     <span className="text-inherit opacity-90">Facebook:</span>
