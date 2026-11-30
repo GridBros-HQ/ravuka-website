@@ -53,7 +53,7 @@ export default function RootLayout({
       className={`${inter.variable} ${lora.variable}`}
       suppressHydrationWarning
     >
-      <body className="flex min-h-screen flex-col bg-brand-green-deep text-brand-white antialiased">
+      <body className="flex min-h-screen flex-col bg-brand-cream text-brand-ink antialiased">
         <a
           className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-brand-yellow focus:px-4 focus:py-2 focus:text-brand-navy"
           href="#main-content"

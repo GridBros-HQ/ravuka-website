@@ -41,7 +41,7 @@ export default function ContactPage() {
                 {email && (
                   <li className="flex min-h-11 items-center gap-3">
                     <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-white">
-                      <IconMail className="size-5 text-brand-pink" />
+                      <IconMail className="size-5 text-brand-cognac" />
                     </span>
                     <span className="text-inherit opacity-90">Email:</span>
                     <a
@@ -123,7 +123,7 @@ export default function ContactPage() {
                 )}
               </ul>
             </Card>
-            <Card as="article" tone="purple">
+            <Card as="article" tone="neutral">
               <h2 className="font-display text-xl font-bold text-inherit">
                 Request a quotation
               </h2>

@@ -165,12 +165,12 @@ export default function QuoteForm() {
         disabled={isSending}
       >
         <div>
-          <label className="mb-2 block" htmlFor="quote-name">
+          <label className="mb-2 block text-brand-ink" htmlFor="quote-name">
             Name (required)
           </label>
           <input
             autoComplete="name"
-            className="min-h-11 w-full rounded-lg border border-white/20 bg-white/5 px-4 py-3 text-white placeholder:text-white/70"
+            className="min-h-11 w-full rounded-lg border border-brand-green/25 bg-white px-4 py-3 text-brand-ink placeholder:text-brand-ink/60"
             id="quote-name"
             maxLength={100}
             name="name"
@@ -181,19 +181,19 @@ export default function QuoteForm() {
             aria-invalid={Boolean(errors.name)}
           />
           {errors.name && (
-            <p className="mt-2 text-sm text-brand-orange" id="quote-name-error">
+            <p className="mt-2 text-sm font-semibold text-brand-cognac" id="quote-name-error">
               Error: {errors.name}
             </p>
           )}
         </div>
 
         <div>
-          <label className="mb-2 block" htmlFor="quote-email">
+          <label className="mb-2 block text-brand-ink" htmlFor="quote-email">
             Email (required)
           </label>
           <input
             autoComplete="email"
-            className="min-h-11 w-full rounded-lg border border-white/20 bg-white/5 px-4 py-3 text-white placeholder:text-white/70"
+            className="min-h-11 w-full rounded-lg border border-brand-green/25 bg-white px-4 py-3 text-brand-ink placeholder:text-brand-ink/60"
             id="quote-email"
             maxLength={200}
             name="email"
@@ -205,19 +205,19 @@ export default function QuoteForm() {
             aria-invalid={Boolean(errors.email)}
           />
           {errors.email && (
-            <p className="mt-2 text-sm text-brand-orange" id="quote-email-error">
+            <p className="mt-2 text-sm font-semibold text-brand-cognac" id="quote-email-error">
               Error: {errors.email}
             </p>
           )}
         </div>
 
         <div>
-          <label className="mb-2 block" htmlFor="quote-phone">
+          <label className="mb-2 block text-brand-ink" htmlFor="quote-phone">
             Phone (optional)
           </label>
           <input
             autoComplete="tel"
-            className="min-h-11 w-full rounded-lg border border-white/20 bg-white/5 px-4 py-3 text-white placeholder:text-white/70"
+            className="min-h-11 w-full rounded-lg border border-brand-green/25 bg-white px-4 py-3 text-brand-ink placeholder:text-brand-ink/60"
             id="quote-phone"
             maxLength={30}
             name="phone"
@@ -228,18 +228,18 @@ export default function QuoteForm() {
             aria-invalid={Boolean(errors.phone)}
           />
           {errors.phone && (
-            <p className="mt-2 text-sm text-brand-orange" id="quote-phone-error">
+            <p className="mt-2 text-sm font-semibold text-brand-cognac" id="quote-phone-error">
               Error: {errors.phone}
             </p>
           )}
         </div>
 
         <div>
-          <label className="mb-2 block" htmlFor="quote-service">
+          <label className="mb-2 block text-brand-ink" htmlFor="quote-service">
             What do you need? (required)
           </label>
           <select
-            className="min-h-11 w-full rounded-lg border border-white/20 bg-white/5 px-4 py-3 text-white"
+            className="min-h-11 w-full rounded-lg border border-brand-green/25 bg-white px-4 py-3 text-brand-ink"
             id="quote-service"
             name="service"
             required
@@ -248,25 +248,25 @@ export default function QuoteForm() {
             aria-describedby={errors.service ? "quote-service-error" : undefined}
             aria-invalid={Boolean(errors.service)}
           >
-            <option className="bg-brand-navy" value="">
+            <option className="bg-white text-brand-ink" value="">
               Select a service
             </option>
             {services.map((service) => (
               <option
-                className="bg-brand-navy"
+                className="bg-white text-brand-ink"
                 key={service.slug}
                 value={service.title}
               >
                 {service.title}
               </option>
             ))}
-            <option className="bg-brand-navy" value="Something else">
+            <option className="bg-white text-brand-ink" value="Something else">
               Something else
             </option>
           </select>
           {errors.service && (
             <p
-              className="mt-2 text-sm text-brand-orange"
+              className="mt-2 text-sm font-semibold text-brand-cognac"
               id="quote-service-error"
             >
               Error: {errors.service}
@@ -275,11 +275,11 @@ export default function QuoteForm() {
         </div>
 
         <div>
-          <label className="mb-2 block" htmlFor="quote-message">
+          <label className="mb-2 block text-brand-ink" htmlFor="quote-message">
             Project details (required)
           </label>
           <textarea
-            className="min-h-11 w-full rounded-lg border border-white/20 bg-white/5 px-4 py-3 text-white placeholder:text-white/70"
+            className="min-h-11 w-full rounded-lg border border-brand-green/25 bg-white px-4 py-3 text-brand-ink placeholder:text-brand-ink/60"
             id="quote-message"
             maxLength={2000}
             minLength={10}
@@ -291,12 +291,12 @@ export default function QuoteForm() {
             aria-describedby={errors.message ? "quote-message-error" : undefined}
             aria-invalid={Boolean(errors.message)}
           />
-          <p className="text-sm text-white/70">
+          <p className="text-sm text-brand-ink/70">
             {values.message.length} / 2000
           </p>
           {errors.message && (
             <p
-              className="mt-2 text-sm text-brand-orange"
+              className="mt-2 text-sm font-semibold text-brand-cognac"
               id="quote-message-error"
             >
               Error: {errors.message}
@@ -315,23 +315,23 @@ export default function QuoteForm() {
       </fieldset>
 
       {formError && (
-        <p className="text-brand-orange" role="alert">
+        <p className="font-semibold text-brand-cognac" role="alert">
           {formError}
         </p>
       )}
 
       {!isOnline && (
-        <p className="text-brand-orange" role="status">
+        <p className="font-semibold text-brand-cognac" role="status">
           Notice: You are offline. Reconnect to send your request.
         </p>
       )}
 
       <div>
-        <p className="text-sm text-white/80">
+        <p className="text-sm text-brand-ink/80">
           We use your details only to reply to your request. Read our{" "}
           <Link
             href="/privacy"
-            className="text-brand-cyan underline underline-offset-4 hover:text-white"
+            className="text-brand-cognac underline underline-offset-4 hover:text-brand-green"
           >
             Privacy Policy
           </Link>
@@ -342,7 +342,7 @@ export default function QuoteForm() {
             <span className="inline-flex items-center gap-2">
               <span
                 aria-hidden="true"
-                className="size-4 rounded-full border-2 border-brand-navy border-t-transparent motion-safe:animate-spin"
+                className="size-4 rounded-full border-2 border-brand-cream border-t-transparent motion-safe:animate-spin"
               />
               Sending...
             </span>
@@ -351,11 +351,11 @@ export default function QuoteForm() {
           )}
         </Button>
         {isSending && (
-          <p className="mt-3 text-sm text-white/70" role="status">
+          <p className="mt-3 text-sm text-brand-ink/70" role="status">
             Please wait, sending your request...
           </p>
         )}
-        <p className="mt-3 text-sm text-white/70">
+        <p className="mt-3 text-sm text-brand-ink/70">
           We will use these details only to respond to your request.
         </p>
       </div>

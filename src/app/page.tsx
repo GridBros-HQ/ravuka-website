@@ -30,7 +30,7 @@ export default function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <div className="theme-cream bg-brand-cream text-brand-ink">
+      <div>
         <Hero />
         <StatsStrip />
         <ServiceHighlights />

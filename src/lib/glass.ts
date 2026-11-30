@@ -1,5 +1,5 @@
 export const glassTones = {
-  neutral: "bg-brand-green-deep border-white/15 text-white",
+  neutral: "bg-white border-brand-green/15 text-brand-ink shadow-brand-green/10",
   pink: "bg-linear-to-br from-brand-cognac to-brand-green-soft border-white/15 text-white shadow-black/30",
   cyan: "bg-linear-to-br from-brand-green-soft to-brand-green border-white/15 text-white shadow-black/30",
   purple: "bg-linear-to-br from-brand-green to-brand-cognac/70 border-white/15 text-white shadow-black/30",

@@ -3,7 +3,7 @@ import Container from "@/components/layout/Container";
 
 export default function CtaBand() {
   return (
-    <section className="relative overflow-hidden bg-brand-cognac text-white">
+    <section className="on-dark relative overflow-hidden bg-brand-cognac text-white">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 opacity-10 [background-image:repeating-linear-gradient(135deg,#fff_0,#fff_2px,transparent_2px,transparent_14px)]"

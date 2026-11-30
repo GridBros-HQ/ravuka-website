@@ -44,16 +44,16 @@ export default function AboutPage() {
             </Card>
           </div>
           <div>
-            <h2 className="font-display text-3xl font-bold text-white">
+            <h2 className="font-display text-3xl font-bold text-brand-green">
               Our ambition
             </h2>
-            <p className="mt-4 max-w-3xl text-lg text-white/80">
+            <p className="mt-4 max-w-3xl text-lg text-brand-ink/80">
               To grow GridBroz into a recognised technology brand with multiple
               software products serving businesses and organisations.
             </p>
           </div>
           <div>
-            <h2 className="font-display text-3xl font-bold text-white">
+            <h2 className="font-display text-3xl font-bold text-brand-green">
               What we stand for
             </h2>
             <ul className="mt-6 flex flex-wrap gap-3">
@@ -73,14 +73,14 @@ export default function AboutPage() {
             </ul>
           </div>
           <div>
-            <h2 className="font-display text-3xl font-bold text-white">
+            <h2 className="font-display text-3xl font-bold text-brand-green">
               Founding team
             </h2>
-            <p className="mt-4 max-w-3xl text-lg text-white/80">
+            <p className="mt-4 max-w-3xl text-lg text-brand-ink/80">
               GridBroz Technologies is built by a founder and three co-founders, all developers.
             </p>
             <ul className="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-4">
-              {team.map((member, index) => {
+              {team.map((member) => {
                 const initials = member.name
                   .split(" ")
                   .map((part) => part[0])
@@ -90,19 +90,19 @@ export default function AboutPage() {
                   <Card
                     as="li"
                     key={member.name}
-                    tone={glassToneOrder[index % glassToneOrder.length]}
+                    tone="neutral"
                     className="text-center"
                   >
                     <div
                       aria-hidden="true"
-                      className="mx-auto flex size-16 items-center justify-center rounded-full border border-current/30 bg-current/15 font-display text-xl font-bold text-inherit"
+                      className="mx-auto flex size-16 items-center justify-center rounded-full border border-brand-green/30 bg-brand-green/10 font-display text-xl font-bold text-brand-green"
                     >
                       {initials}
                     </div>
-                    <h3 className="mt-4 break-words text-balance font-display text-lg font-bold text-inherit">
+                    <h3 className="mt-4 break-words text-balance font-display text-lg font-bold text-brand-ink">
                       {member.name}
                     </h3>
-                    <p className="mt-1 text-sm text-inherit opacity-90">{member.role}</p>
+                    <p className="mt-1 text-sm text-brand-ink/70">{member.role}</p>
                   </Card>
                 );
               })}
@@ -110,7 +110,7 @@ export default function AboutPage() {
           </div>
           {/* TODO: add photos and short bios when available */}
           <div className="text-center">
-            <p className="font-display text-2xl font-bold text-white">
+            <p className="font-display text-2xl font-bold text-brand-green">
               Build Beyond Boundaries.
             </p>
             <Button className="mt-6" href="/contact">
