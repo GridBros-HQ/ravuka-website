@@ -34,7 +34,7 @@ export default function Hero() {
         </div>
         <div className="border border-brand-cognac/50 bg-brand-cream p-3 shadow-xl shadow-brand-green/10">
           <Image
-            src="/images/hero-summit.svg"
+            src="/images/hero-dashboard.webp"
             alt=""
             width={1200}
             height={960}

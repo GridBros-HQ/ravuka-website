@@ -66,7 +66,7 @@ export default function AboutPage() {
                 "Business-focused",
               ].map((word) => (
                 <li key={word}>
-                  <Badge variant="outline">{word}</Badge>
+                  <Badge variant="green">{word}</Badge>
                 </li>
               ))}
             </ul>
