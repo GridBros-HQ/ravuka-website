@@ -3,7 +3,7 @@ import Hero from "@/components/sections/Hero";
 import HowWeWork from "@/components/sections/HowWeWork";
 import ServiceHighlights from "@/components/sections/ServiceHighlights";
 import StatsStrip from "@/components/sections/StatsStrip";
-import WhyGridBroz from "@/components/sections/WhyGridBroz";
+import WhyRavuka from "@/components/sections/WhyRavuka";
 import { siteConfig } from "@/content/site";
 import { team } from "@/content/team";
 import { siteUrl } from "@/lib/site-url";
@@ -12,7 +12,7 @@ export default function Home() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "GridBroz Technologies",
+    name: "Ravuka Technologies",
     url: siteUrl,
     slogan: "Build Beyond Boundaries.",
     email: siteConfig.contact.email,
@@ -36,7 +36,7 @@ export default function Home() {
         <ServiceHighlights />
         <FeaturedProduct />
         <HowWeWork />
-        <WhyGridBroz />
+        <WhyRavuka />
       </div>
     </>
   );

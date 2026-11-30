@@ -6,7 +6,7 @@ import { privacyIntro, privacySections } from "@/content/legal";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "How GridBroz Technologies collects and uses personal information.",
+    "How Ravuka Technologies collects and uses personal information.",
 };
 
 export default function PrivacyPage() {

@@ -45,7 +45,7 @@ export default function ContactPage() {
                     </span>
                     <span className="text-inherit opacity-90">Email:</span>
                     <a
-                      aria-label="Email GridBroz"
+                      aria-label="Email Ravuka"
                       className="min-h-11 min-w-0 break-all py-2 font-semibold text-inherit underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current"
                       href={`mailto:${email}`}
                     >
@@ -60,9 +60,9 @@ export default function ContactPage() {
                     </span>
                     <span className="text-inherit opacity-90">WhatsApp:</span>
                     <a
-                      aria-label="Chat with GridBroz on WhatsApp (opens in a new tab)"
+                      aria-label="Chat with Ravuka on WhatsApp (opens in a new tab)"
                       className="min-h-11 py-2 font-semibold text-inherit underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current"
-                      href={`https://wa.me/${whatsapp}?text=Hello%20GridBroz%2C%20I%20would%20like%20to%20ask%20about%20your%20services.`}
+                      href={`https://wa.me/${whatsapp}?text=Hello%20Ravuka%2C%20I%20would%20like%20to%20ask%20about%20your%20services.`}
                       target="_blank"
                       rel="noopener noreferrer"
                     >
@@ -77,7 +77,7 @@ export default function ContactPage() {
                     </span>
                     <span className="text-inherit opacity-90">LinkedIn:</span>
                     <a
-                      aria-label="GridBroz on LinkedIn (opens in a new tab)"
+                      aria-label="Ravuka on LinkedIn (opens in a new tab)"
                       className="min-h-11 py-2 font-semibold text-inherit underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current"
                       href={linkedin}
                       target="_blank"
@@ -94,7 +94,7 @@ export default function ContactPage() {
                     </span>
                     <span className="text-inherit opacity-90">Instagram:</span>
                     <a
-                      aria-label="GridBroz on Instagram (opens in a new tab)"
+                      aria-label="Ravuka on Instagram (opens in a new tab)"
                       className="min-h-11 py-2 font-semibold text-inherit underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current"
                       href={instagram}
                       target="_blank"
@@ -111,7 +111,7 @@ export default function ContactPage() {
                     </span>
                     <span className="text-inherit opacity-90">Facebook:</span>
                     <a
-                      aria-label="GridBroz on Facebook (opens in a new tab)"
+                      aria-label="Ravuka on Facebook (opens in a new tab)"
                       className="min-h-11 py-2 font-semibold text-inherit underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current"
                       href={facebook}
                       target="_blank"

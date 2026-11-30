@@ -7,7 +7,7 @@ import Card from "@/components/ui/Card";
 import { glassToneOrder } from "@/lib/glass";
 
 export const metadata = {
-  title: "About",
+  title: "About Ravuka Technologies",
   description:
     "A software and technology company building products and solutions that businesses can depend on.",
 };
@@ -16,7 +16,7 @@ export default function AboutPage() {
   return (
     <>
       <PageHeader
-        title="About GridBroz Technologies"
+        title="About Ravuka Technologies"
         intro="A software and technology company building products and solutions that businesses can depend on."
       />
       <section className="py-16 sm:py-20">
@@ -48,7 +48,7 @@ export default function AboutPage() {
               Our ambition
             </h2>
             <p className="mt-4 max-w-3xl text-lg text-brand-ink/80">
-              To grow GridBroz into a recognised technology brand with multiple
+              To grow Ravuka into a recognised technology brand with multiple
               software products serving businesses and organisations.
             </p>
           </div>
@@ -77,7 +77,7 @@ export default function AboutPage() {
               Founding team
             </h2>
             <p className="mt-4 max-w-3xl text-lg text-brand-ink/80">
-              GridBroz Technologies is built by a founder and three co-founders, all developers.
+              Ravuka Technologies is led by a founder and three co-founders.
             </p>
             <ul className="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-4">
               {team.map((member) => {

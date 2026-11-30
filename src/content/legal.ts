@@ -8,13 +8,13 @@ export type LegalSection = {
 export const legalLastUpdated = "25 November 2026";
 
 export const privacyIntro =
-  "This policy explains how GridBroz Technologies collects and uses personal information when you visit this website or send us a request.";
+  "This policy explains how Ravuka Technologies collects and uses personal information when you visit this website or send us a request.";
 
 export const privacySections: LegalSection[] = [
   {
     heading: "Who we are",
     paragraphs: [
-      'GridBroz Technologies ("GridBroz", "we", "us") is a software company based in Kenya. We are the data controller for the personal information described in this policy.',
+      'Ravuka Technologies ("Ravuka", "we", "us") is a software company based in Kenya. We are the data controller for the personal information described in this policy.',
     ],
   },
   {
@@ -115,7 +115,7 @@ export const privacySections: LegalSection[] = [
 ];
 
 export const termsIntro =
-  "These terms apply to your use of the GridBroz Technologies website.";
+  "These terms apply to your use of the Ravuka Technologies website.";
 
 export const termsSections: LegalSection[] = [
   {
@@ -127,7 +127,7 @@ export const termsSections: LegalSection[] = [
   {
     heading: "About our information",
     paragraphs: [
-      "The website describes GridBroz Technologies and our products and services. GridBroz POS is currently in development, and the features shown are planned and may change. Nothing on this site is an offer that you can accept without a written agreement with us.",
+      "The website describes Ravuka Technologies and our products and services. Ravuka POS is currently in development, and the features shown are planned and may change. Nothing on this site is an offer that you can accept without a written agreement with us.",
     ],
   },
   {
@@ -149,7 +149,7 @@ export const termsSections: LegalSection[] = [
   {
     heading: "Intellectual property",
     paragraphs: [
-      "The GridBroz name, logo, design and content on this site belong to GridBroz Technologies or are used with permission. You may not copy, reproduce or use them without our written permission, except for ordinary personal viewing and sharing of the link.",
+      "The Ravuka name, logo, design and content on this site belong to Ravuka Technologies or are used with permission. You may not copy, reproduce or use them without our written permission, except for ordinary personal viewing and sharing of the link.",
     ],
   },
   {
@@ -161,7 +161,7 @@ export const termsSections: LegalSection[] = [
   {
     heading: "Limitation of liability",
     paragraphs: [
-      "To the extent allowed by Kenyan law, GridBroz Technologies is not liable for losses arising from your use of, or inability to use, this website. Nothing in these terms limits liability that cannot be limited by law.",
+      "To the extent allowed by Kenyan law, Ravuka Technologies is not liable for losses arising from your use of, or inability to use, this website. Nothing in these terms limits liability that cannot be limited by law.",
     ],
   },
   {
@@ -191,7 +191,7 @@ export const cookieSections: LegalSection[] = [
   {
     heading: "Our approach",
     paragraphs: [
-      "GridBroz Technologies does not use cookies for advertising, tracking or analytics, and the site does not set cookies of its own.",
+      "Ravuka Technologies does not use cookies for advertising, tracking or analytics, and the site does not set cookies of its own.",
     ],
   },
   {

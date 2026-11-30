@@ -52,15 +52,15 @@ function CheckCircleIcon() {
   );
 }
 
-export default function WhyGridBroz() {
+export default function WhyRavuka() {
   return (
     <section
-      id="why-gridbroz"
+      id="why-ravuka"
       className="relative scroll-mt-[var(--header-h)] border-t border-brand-green/10 py-16 sm:py-24"
     >
       <Container>
         <h2 className="text-center font-display text-3xl font-bold text-brand-green">
-          Why GridBroz
+          Why Ravuka
         </h2>
         <span aria-hidden="true" className="mx-auto mt-4 block h-0.5 w-12 bg-brand-cognac" />
         <p className="mx-auto mt-3 max-w-2xl text-center text-brand-ink/80">

@@ -7,7 +7,7 @@ import PageHeader from "@/components/sections/PageHeader";
 export const metadata = {
   title: "Products",
   description:
-    "Scholarax is the first GridBroz software product, with a point-of-sale system planned next.",
+    "Scholarax is the first Ravuka software product, with a point-of-sale system planned next.",
 };
 
 const plannedCapabilities = [
@@ -37,7 +37,7 @@ export default function ProductsPage() {
     <>
       <PageHeader
         title="Products"
-        intro="GridBroz builds its own software products, starting with Scholarax, a school management system, with a point-of-sale system planned next."
+        intro="Ravuka builds its own software products, starting with Scholarax, a school management system, with a point-of-sale system planned next."
       />
       <section className="py-16 sm:py-20">
         <Container>
@@ -78,7 +78,7 @@ export default function ProductsPage() {
             <div className="flex">
               <Badge className="self-start">Planned</Badge>
             </div>
-            <h2 className="mt-4 font-display text-3xl font-bold text-inherit">GridBroz POS</h2>
+            <h2 className="mt-4 font-display text-3xl font-bold text-inherit">Ravuka POS</h2>
             <p className="mt-3 max-w-3xl text-inherit opacity-90">
               A point-of-sale and business management system for retail shops, mini-marts and other
               small and medium-sized businesses in Kenya.
@@ -114,7 +114,7 @@ export default function ProductsPage() {
             <Card as="article" tone="purple">
               <h3 className="font-display text-xl font-bold text-inherit">More products to come</h3>
               <p className="mt-3 text-inherit opacity-90">
-                GridBroz is building a portfolio of software products. We will add them here as they
+                Ravuka is building a portfolio of software products. We will add them here as they
                 are ready.
               </p>
             </Card>
