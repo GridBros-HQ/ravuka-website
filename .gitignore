@@ -37,3 +37,8 @@ next-env.d.ts
 
 # Vercel
 .vercel
+
+# Cloudflare
+.open-next
+.wrangler
+.dev.vars
