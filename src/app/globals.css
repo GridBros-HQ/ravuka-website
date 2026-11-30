@@ -1,14 +1,23 @@
 @import "tailwindcss";
 
 @theme {
-  --color-brand-pink: #ff168f;
-  --color-brand-purple: #7426d9;
-  --color-brand-orange: #ff9d35;
-  --color-brand-yellow: #ffd400;
-  --color-brand-cyan: #00d5e8;
-  --color-brand-navy: #090b20;
-  --font-display: var(--font-oxanium), "Arial Black", sans-serif;
+  --color-brand-green: #0f3b2c;
+  --color-brand-green-deep: #0a2b20;
+  --color-brand-green-soft: #1f5a45;
+  --color-brand-cognac: #a6532e;
+  --color-brand-cognac-light: #e39a69;
+  --color-brand-cream: #f6efe2;
+  --color-brand-sand: #e9dfcc;
+  --color-brand-ink: #1a2a23;
+  /* LEGACY ALIASES: remove in the cleanup stage */
+  --color-brand-navy: #0a2b20;
+  --color-brand-pink: #a6532e;
+  --color-brand-purple: #1f5a45;
+  --color-brand-orange: #e39a69;
+  --color-brand-yellow: #e9dfcc;
+  --color-brand-cyan: #f6efe2;
   --color-brand-white: #ffffff;
+  --font-display: var(--font-lora), Georgia, serif;
   --font-sans: var(--font-inter), sans-serif;
   --animate-grid-scroll: grid-scroll 2.4s linear infinite;
   --animate-fade-up: fade-up 0.6s ease-out both;
@@ -67,7 +76,7 @@
 }
 
 @utility bg-brand-gradient {
-  background-image: linear-gradient(100deg, #ff168f 0%, #7426d9 45%, #ff9d35 100%);
+  background-image: linear-gradient(100deg, #a6532e 0%, #e39a69 100%);
 }
 
 @keyframes dim-on-scroll {
@@ -92,7 +101,7 @@
 }
 
 :root {
-  --background: #090b20;
+  --background: #0a2b20;
   --foreground: #ffffff;
   --header-h: 5rem;
 }

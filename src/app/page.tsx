@@ -2,7 +2,6 @@ import AtAGlance from "@/components/sections/AtAGlance";
 import FeaturedProduct from "@/components/sections/FeaturedProduct";
 import Hero from "@/components/sections/Hero";
 import HowWeWork from "@/components/sections/HowWeWork";
-import IntroSplash from "@/components/sections/IntroSplash";
 import ServiceHighlights from "@/components/sections/ServiceHighlights";
 import WhyGridBroz from "@/components/sections/WhyGridBroz";
 import { siteConfig } from "@/content/site";
@@ -27,7 +26,6 @@ export default function Home() {
 
   return (
     <>
-      <IntroSplash />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

@@ -1,8 +1,7 @@
 import Link from "next/link";
-import { GridBrozLogo } from "@/components/brand";
+import { RavukaLogo } from "@/components/brand";
 import { navItems } from "@/content/navigation";
 import Container from "./Container";
-import PalmSilhouette from "@/components/ui/PalmSilhouette";
 import {
   IconFacebook,
   IconInstagram,
@@ -19,15 +18,15 @@ export default function Footer() {
     email
       ? {
           href: `mailto:${email}`,
-          label: "Email GridBroz",
+          label: "Email Ravuka",
           Icon: IconMail,
-          color: "text-brand-pink",
+          color: "text-brand-cognac",
         }
       : null,
     whatsapp
       ? {
-          href: `https://wa.me/${whatsapp}?text=Hello%20GridBroz%2C%20I%20would%20like%20to%20ask%20about%20your%20services.`,
-          label: "Chat with GridBroz on WhatsApp (opens in a new tab)",
+          href: `https://wa.me/${whatsapp}?text=Hello%20Ravuka%2C%20I%20would%20like%20to%20ask%20about%20your%20services.`,
+          label: "Chat with Ravuka on WhatsApp (opens in a new tab)",
           Icon: IconWhatsApp,
           color: "text-[#25D366]",
           external: true,
@@ -36,7 +35,7 @@ export default function Footer() {
     linkedin
       ? {
           href: linkedin,
-          label: "GridBroz on LinkedIn (opens in a new tab)",
+          label: "Ravuka on LinkedIn (opens in a new tab)",
           Icon: IconLinkedIn,
           color: "text-[#0A66C2]",
           external: true,
@@ -45,7 +44,7 @@ export default function Footer() {
     instagram
       ? {
           href: instagram,
-          label: "GridBroz on Instagram (opens in a new tab)",
+          label: "Ravuka on Instagram (opens in a new tab)",
           Icon: IconInstagram,
           color: "text-[#E4405F]",
           external: true,
@@ -54,7 +53,7 @@ export default function Footer() {
     facebook
       ? {
           href: facebook,
-          label: "GridBroz on Facebook (opens in a new tab)",
+          label: "Ravuka on Facebook (opens in a new tab)",
           Icon: IconFacebook,
           color: "text-[#1877F2]",
           external: true,
@@ -63,15 +62,10 @@ export default function Footer() {
   ].filter((link) => link !== null);
 
   return (
-    <footer className="relative overflow-hidden border-t border-white/10 bg-linear-to-t from-brand-purple/40 via-brand-navy/70 to-brand-navy/60 text-white md:backdrop-blur-md">
-      <div aria-hidden="true" className="pointer-events-none absolute inset-0">
-        <PalmSilhouette className="absolute bottom-0 right-4 h-full w-auto text-brand-purple/30" />
-        <PalmSilhouette className="absolute bottom-0 right-44 hidden h-3/4 w-auto text-brand-purple/20 md:block" />
-      </div>
-      <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1 bg-brand-gradient" />
+    <footer className="relative border-t border-white/10 bg-brand-green-deep text-white">
       <Container className="relative py-10">
         <div className="flex flex-col gap-6 sm:flex-row sm:items-start sm:justify-between">
-          <GridBrozLogo variant="horizontal" theme="dark" size="md" showTagline />
+          <RavukaLogo variant="dark" size="md" />
           <nav aria-label="Footer navigation">
             <ul className="flex flex-wrap gap-x-5 gap-y-2">
               {navItems.map((item) => (
@@ -102,7 +96,7 @@ export default function Footer() {
           </nav>
         </div>
         <div className="mt-8 flex flex-col gap-3 border-t border-white/10 pt-4 text-sm text-white/70 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} GridBroz Technologies</p>
+          <p>© {new Date().getFullYear()} Ravuka Technologies Limited</p>
           <nav aria-label="Legal">
             <ul className="flex flex-wrap gap-x-5 gap-y-2">
               <li>

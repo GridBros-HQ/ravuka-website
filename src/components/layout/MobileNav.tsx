@@ -33,7 +33,7 @@ export default function MobileNav() {
       </button>
       <nav
         aria-label="Mobile navigation"
-        className="absolute inset-x-0 top-full border-b border-white/10 bg-brand-navy/95 backdrop-blur-xl"
+        className="absolute inset-x-0 top-full border-b border-white/10 bg-brand-green-deep"
         hidden={!isOpen}
         id="mobile-navigation"
       >
