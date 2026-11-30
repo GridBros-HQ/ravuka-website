@@ -3,21 +3,14 @@ import Badge from "@/components/ui/Badge";
 import Button from "@/components/ui/Button";
 import Card from "@/components/ui/Card";
 import PageHeader from "@/components/sections/PageHeader";
+import Image from "next/image";
+import { scholaraxFeatures, scholaraxUrl } from "@/content/scholarax";
 
 export const metadata = {
   title: "Products",
   description:
     "Scholarax is Ravuka's first software product, a live school management system for Kenyan schools.",
 };
-
-const scholaraxFeatures = [
-  "Fee invoices and balances, set once per term",
-  "M-Pesa payments requested by STK push and matched to the student's invoice",
-  "Parent fee portal for checking balances and paying from a phone",
-  "Multi-campus support, each campus with its own records",
-  "Printable CBC and KCSE (8-4-4) report cards",
-  "Attendance, timetables and inventory",
-];
 
 export default function ProductsPage() {
   return (
@@ -29,7 +22,16 @@ export default function ProductsPage() {
       <section className="py-16 sm:py-20">
         <Container>
           <Card as="article" tone="pink" className="p-8 sm:p-10">
-            <div className="flex">
+            <div className="flex items-center gap-4">
+              <div className="inline-flex rounded-xl bg-white px-4 py-3">
+                <Image
+                  src="/brand/scholarax-logo.svg"
+                  alt="Scholarax"
+                  width={160}
+                  height={50}
+                  className="h-10 w-auto"
+                />
+              </div>
               <Badge className="self-start">Live</Badge>
             </div>
             <h2 className="mt-4 font-display text-3xl font-bold text-inherit">Scholarax</h2>
@@ -57,7 +59,7 @@ export default function ProductsPage() {
             </ul>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
               <Button
-                href="https://scholarax.co.ke"
+                href={scholaraxUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Visit Scholarax (opens in a new tab)"

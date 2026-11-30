@@ -1,15 +1,10 @@
 import Container from "@/components/layout/Container";
 import Badge from "@/components/ui/Badge";
 import Button from "@/components/ui/Button";
+import Image from "next/image";
+import { scholaraxFeatures, scholaraxUrl } from "@/content/scholarax";
 import { cn } from "@/lib/cn";
 import { glassBase, glassTones } from "@/lib/glass";
-
-const capabilities = [
-  "Fee invoices with M-Pesa payment support",
-  "Grades and report cards",
-  "Attendance",
-  "Timetables",
-];
 
 export default function FeaturedProduct() {
   return (
@@ -19,6 +14,13 @@ export default function FeaturedProduct() {
     >
       <Container>
         <div className="text-center">
+          <Image
+            src="/brand/scholarax-logo.svg"
+            alt="Scholarax"
+            width={192}
+            height={60}
+            className="mx-auto mb-4 h-12 w-auto"
+          />
           <Badge variant="pink">Live</Badge>
           <h2 className="mt-4 font-display text-3xl font-bold text-brand-green">
             Scholarax
@@ -43,7 +45,7 @@ export default function FeaturedProduct() {
             Features
           </h3>
           <ul className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {capabilities.map((capability) => (
+            {scholaraxFeatures.map((capability) => (
               <li
                 key={capability}
                 className="flex items-start gap-3 rounded-xl border border-current/20 p-4 text-inherit"
@@ -59,12 +61,15 @@ export default function FeaturedProduct() {
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Button
               size="lg"
-              href="https://scholarax.co.ke"
+              href={scholaraxUrl}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Visit Scholarax (opens in a new tab)"
             >
               Visit Scholarax
+            </Button>
+            <Button href="/contact" size="lg" variant="outline">
+              Talk to us about Scholarax
             </Button>
           </div>
         </div>
