@@ -16,23 +16,23 @@ function getServiceCard(slug: string, href: string, icon: string) {
 
 const serviceCards = [
   {
-    ...getServiceCard(
-      "final-year-projects",
-      "/services#final-year-projects",
-      "graduation",
-    ),
-    title: "Final Year Projects",
+    ...getServiceCard("websites", "/services#websites", "browser"),
   },
   {
-    title: "Websites and E-commerce",
-    summary:
-      "Professional websites and online stores for businesses and organisations.",
-    href: "/services#websites",
-    icon: "browser",
+    ...getServiceCard("custom-software", "/services#custom-software", "code"),
   },
-  { ...getServiceCard("custom-software", "/services#custom-software", "code"), title: "Custom Software" },
-  { ...getServiceCard("ai-automation", "/services#ai-automation", "chip"), title: "AI and Automation" },
-  { ...getServiceCard("consulting", "/services#consulting", "headset"), title: "Consulting and Support" },
+  {
+    ...getServiceCard("mobile-apps", "/services#mobile-apps", "phone"),
+  },
+  {
+    ...getServiceCard("ai-automation", "/services#ai-automation", "chip"),
+  },
+  {
+    ...getServiceCard("training", "/services#training", "book"),
+  },
+  {
+    ...getServiceCard("consulting", "/services#consulting", "headset"),
+  },
 ];
 
 function ServiceIcon({ name }: { name: string }) {
@@ -49,11 +49,18 @@ function ServiceIcon({ name }: { name: string }) {
   };
 
   switch (name) {
-    case "graduation":
+    case "phone":
       return (
         <svg {...commonProps}>
-          <path d="M2 9l10-5 10 5-10 5L2 9Z" />
-          <path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5M22 9v6" />
+          <rect x="7" y="2" width="10" height="20" rx="2" />
+          <path d="M11 18h2" />
+        </svg>
+      );
+    case "book":
+      return (
+        <svg {...commonProps}>
+          <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v16H6.5A2.5 2.5 0 0 0 4 21.5v-16Z" />
+          <path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H13v16h4.5a2.5 2.5 0 0 1 2.5 2.5v-16Z" />
         </svg>
       );
     case "browser":
@@ -100,7 +107,7 @@ export default function ServiceHighlights() {
         <p className="mx-auto mt-3 max-w-2xl text-center text-brand-ink/80">
           Software solutions and technology services we deliver for clients.
         </p>
-        <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
+        <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {serviceCards.map((card, index) => (
             <Link
               key={card.href}
@@ -118,16 +125,15 @@ export default function ServiceHighlights() {
                   <ServiceIcon name={card.icon} />
                 </span>
               </div>
-              <h3 className="mt-4 min-h-[3.5rem] text-balance font-display text-lg font-bold text-inherit">
-                {card.title === "Websites and E-commerce" ? (
-                  <>
-                    Websites and <span className="whitespace-nowrap">E-commerce</span>
-                  </>
-                ) : (
-                  card.title
-                )}
+              <h3 className="mt-4 min-h-[3.5rem] line-clamp-2 text-balance font-display text-lg font-bold text-inherit">
+                {card.title}
               </h3>
               <p className="mt-2 text-sm text-inherit opacity-90">{card.summary}</p>
+              {card.slug === "websites" && (
+                <p className="mt-2 text-sm font-semibold text-inherit">
+                  From KES 10,000
+                </p>
+              )}
               <span className="mt-auto inline-flex items-center gap-2 pt-4 text-sm font-semibold text-inherit underline underline-offset-4">
                 Learn more <span aria-hidden="true">→</span>
               </span>
