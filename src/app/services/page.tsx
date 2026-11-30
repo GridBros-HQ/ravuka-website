@@ -81,7 +81,7 @@ export default function ServicesPage() {
                         }
                       >
                         <div className="flex flex-col">
-                          <h3 className="font-display text-2xl font-bold text-brand-green">
+                          <h3 className="text-balance font-display text-2xl font-bold text-brand-green">
                             {service.title}
                           </h3>
                           {service.slug === "websites" && (

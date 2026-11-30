@@ -103,7 +103,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="mt-8 flex flex-col gap-3 border-t border-white/10 pt-4 text-sm text-white/70 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} Ravuka Technologies Limited</p>
+          <p>© {new Date().getFullYear()} Ravuka Technologies</p>
           <nav aria-label="Legal">
             <ul className="flex flex-wrap gap-x-5 gap-y-2">
               <li>

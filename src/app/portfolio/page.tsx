@@ -1,12 +1,14 @@
+import Image from "next/image";
 import Container from "@/components/layout/Container";
 import PageHeader from "@/components/sections/PageHeader";
 import Badge from "@/components/ui/Badge";
 import Button from "@/components/ui/Button";
 import Card from "@/components/ui/Card";
+import { scholaraxFeatures, scholaraxUrl } from "@/content/scholarax";
 
 export const metadata = {
   title: "Portfolio",
-  description: "Projects we have built and are permitted to share.",
+  description: "Projects built by Ravuka Technologies, starting with Scholarax.",
 };
 
 export default function PortfolioPage() {
@@ -20,27 +22,64 @@ export default function PortfolioPage() {
         <Container>
           <Card
             as="article"
-            tone="pink"
-            className="mx-auto max-w-2xl p-8 text-center sm:p-10"
+            tone="yellow"
+            className="mx-auto max-w-3xl border-t-4 border-t-brand-cognac p-6 sm:p-8"
           >
-            <div className="flex justify-center">
-              <Badge>Coming soon</Badge>
+            <div className="flex flex-wrap justify-center gap-2">
+              <Badge variant="green">Our own product</Badge>
+              <Badge variant="pink">Live</Badge>
             </div>
-            <h2 className="mt-4 font-display text-2xl font-bold text-inherit">
-              Portfolio coming soon
+            <div className="mt-5 flex justify-center">
+              <Image
+                src="/brand/scholarax-logo.svg"
+                width={323}
+                height={100}
+                className="h-12 w-auto"
+                alt="Scholarax"
+              />
+            </div>
+            <h2 className="mt-4 text-center font-display text-2xl font-bold text-brand-green">
+              Scholarax
             </h2>
-            <p className="mt-3 text-inherit opacity-90">
-              We only showcase projects we have permission to share. In the
-              meantime, get in touch to discuss your project.
+            <p className="mt-3 text-center text-brand-ink/80">
+              A school management system built for Kenyan schools, bringing
+              fees, grades and daily school records into one place. Designed
+              and built by the Ravuka founding team.
             </p>
+            <ul className="mx-auto mt-5 max-w-2xl space-y-2 text-brand-ink">
+              {scholaraxFeatures.slice(0, 3).map((feature) => (
+                <li className="flex items-start gap-3" key={feature}>
+                  <span
+                    aria-hidden="true"
+                    className="mt-2 size-2 shrink-0 rounded-full bg-brand-cognac"
+                  />
+                  {feature}
+                </li>
+              ))}
+            </ul>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
-              <Button href="/contact">Discuss your project</Button>
-              <Button variant="outline" href="/services">
-                View services
+              <Button
+                href={scholaraxUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Visit Scholarax (opens in a new tab)"
+              >
+                Visit Scholarax
+              </Button>
+              <Button variant="outlineGreen" href="/products">
+                See product details
               </Button>
             </div>
           </Card>
-          {/* TODO: real projects, screenshots, technologies and case studies once permission is given */}
+          <div className="mt-8 flex flex-col items-center gap-4">
+            <p className="text-center text-sm text-brand-ink/70">
+              More projects will be added here as we have permission to share
+              them.
+            </p>
+            <div className="flex flex-wrap justify-center gap-3">
+              <Button href="/contact">Discuss your project</Button>
+            </div>
+          </div>
         </Container>
       </section>
     </>
