@@ -17,8 +17,14 @@
   --color-brand-yellow: #e9dfcc;
   --color-brand-cyan: #f6efe2;
   --color-brand-white: #ffffff;
+  --color-scholarax-charcoal: #24262c;
+  --color-scholarax-deep: #1b1d22;
+  --color-scholarax-red: #b3202a;
+  --color-scholarax-red-hover: #8e1a21;
+  --color-scholarax-red-on-dark: #f47a7d;
   --font-display: var(--font-lora), Georgia, serif;
   --font-sans: var(--font-inter), sans-serif;
+  --font-scholarax: var(--font-barlow), "Arial Narrow", sans-serif;
   --animate-grid-scroll: grid-scroll 2.4s linear infinite;
   --animate-fade-up: fade-up 0.6s ease-out both;
   --animate-ken-burns: ken-burns 22s ease-in-out infinite alternate;

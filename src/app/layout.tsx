@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Lora } from "next/font/google";
+import { Barlow_Condensed, Inter, Lora } from "next/font/google";
 import Footer from "@/components/layout/Footer";
 import Header from "@/components/layout/Header";
 import OfflineBanner from "@/components/layout/OfflineBanner";
@@ -18,6 +18,13 @@ const lora = Lora({
   weight: ["500", "600", "700"],
   style: ["normal"],
   variable: "--font-lora",
+  display: "swap",
+});
+
+const barlow = Barlow_Condensed({
+  subsets: ["latin"],
+  weight: ["600", "700"],
+  variable: "--font-barlow",
   display: "swap",
 });
 
@@ -50,7 +57,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${lora.variable}`}
+      className={`${inter.variable} ${lora.variable} ${barlow.variable}`}
       suppressHydrationWarning
     >
       <body className="flex min-h-screen flex-col bg-brand-cream text-brand-ink antialiased">
