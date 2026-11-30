@@ -21,6 +21,9 @@ type ButtonProps = SharedProps &
 
 type LinkButtonProps = SharedProps & {
   href: string;
+  target?: string;
+  rel?: string;
+  "aria-label"?: string;
 };
 
 type Props = ButtonProps | LinkButtonProps;
@@ -46,9 +49,24 @@ function getClasses(variant: Variant, size: Size, className?: string) {
 
 export default function Button(props: Props) {
   if ("href" in props && props.href !== undefined) {
-    const { href, variant = "primary", size = "md", className, children } = props;
+    const {
+      href,
+      variant = "primary",
+      size = "md",
+      className,
+      children,
+      target,
+      rel,
+      "aria-label": ariaLabel,
+    } = props;
     return (
-      <Link href={href} className={getClasses(variant, size, className)}>
+      <Link
+        href={href}
+        target={target}
+        rel={rel}
+        aria-label={ariaLabel}
+        className={getClasses(variant, size, className)}
+      >
         {children}
       </Link>
     );

@@ -127,7 +127,7 @@ export const termsSections: LegalSection[] = [
   {
     heading: "About our information",
     paragraphs: [
-      "The website describes Ravuka Technologies and our products and services. Ravuka POS is currently in development, and the features shown are planned and may change. Nothing on this site is an offer that you can accept without a written agreement with us.",
+      "The website describes Ravuka Technologies and our products and services. Nothing on this site is an offer that you can accept without a written agreement with us.",
     ],
   },
   {

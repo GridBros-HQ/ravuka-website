@@ -19,7 +19,7 @@ export default function FeaturedProduct() {
     >
       <Container>
         <div className="text-center">
-          <Badge variant="pink">Coming soon</Badge>
+          <Badge variant="pink">Live</Badge>
           <h2 className="mt-4 font-display text-3xl font-bold text-brand-green">
             Scholarax
           </h2>
@@ -57,8 +57,14 @@ export default function FeaturedProduct() {
             ))}
           </ul>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
-            <Button size="lg" href="/products">
-              See our products
+            <Button
+              size="lg"
+              href="https://scholarax.co.ke"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit Scholarax (opens in a new tab)"
+            >
+              Visit Scholarax
             </Button>
           </div>
         </div>

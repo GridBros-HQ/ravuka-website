@@ -28,8 +28,7 @@ export default function AboutPage() {
               </h2>
               <p className="mt-3 text-inherit opacity-90">
                 We design, build and maintain our own software products, starting with Scholarax, a
-                school management system for Kenyan schools. A point-of-sale system is planned
-                next.
+                school management system for Kenyan schools, which is live today.
               </p>
             </Card>
             <Card as="article" tone={glassToneOrder[1]}>
