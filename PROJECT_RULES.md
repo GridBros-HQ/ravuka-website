@@ -1,4 +1,4 @@
-# PROJECT_RULES.md — GridBroz Technologies Website
+# PROJECT_RULES.md — Ravuka Technologies Website
 
 > **Tagline:** "Build Beyond Boundaries."
 
@@ -25,7 +25,7 @@ These rules govern all development on this project. Every contributor (human or 
 
 - Brand gradient: Pink to Purple to Orange (`bg-brand-gradient`). Use only for buttons, branding and selected highlights, not for every card.
 - No other colours. Surfaces use White at low opacity (for example bg-white/5, border-white/10) over Navy.
-- The visual style is original to GridBroz. Never copy another brand's logo, art or assets.
+- The visual style is original to Ravuka Technologies. Never copy another brand's logo, art or assets.
 - Always use the Tailwind tokens (brand-*), never hard-coded hex values in components.
 
 ## 3. Typography & Visual Style

@@ -1,7 +1,5 @@
-// Prefer the configured site URL, then Vercel's production URL, then localhost.
+// Prefer the configured site URL, then the Ravuka Technologies domain.
 export const siteUrl = (
   process.env.NEXT_PUBLIC_SITE_URL ||
-  (process.env.VERCEL_PROJECT_PRODUCTION_URL
-    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-    : "http://localhost:3000")
+  "https://ravuka.tech"
 ).replace(/\/+$/, "");

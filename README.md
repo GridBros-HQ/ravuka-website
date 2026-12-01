@@ -1,8 +1,8 @@
-# GridBroz Technologies Website
+# Ravuka Technologies Website
 
 > **Tagline:** Build Beyond Boundaries.
 
-Official company website for GridBroz Technologies, engineered with modern web standards, strict accessibility, and brand consistency.
+Official company website for Ravuka Technologies, engineered with modern web standards, strict accessibility, and brand consistency.
 
 ---
 

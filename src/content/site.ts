@@ -2,7 +2,7 @@ export const siteConfig = {
   name: "Ravuka Technologies",
   tagline: "Build Beyond Boundaries.",
   contact: {
-    email: "hello@gridbroz.tech",
+    email: "hello@ravuka.tech",
     whatsapp: "254793843767",
   },
   social: {
