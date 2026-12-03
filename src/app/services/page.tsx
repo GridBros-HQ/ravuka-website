@@ -5,13 +5,12 @@ import Button from "@/components/ui/Button";
 import Card from "@/components/ui/Card";
 import { services } from "@/content/services";
 
-const groups = ["Websites", "Software", "Design", "Training", "Support"] as const;
+const groups = ["Websites", "Software", "Design", "Support"] as const;
 
 const groupAnchors = {
   Websites: "websites",
   Software: "custom-software",
   Design: "design",
-  Training: "training",
   Support: "care-plans",
 };
 

@@ -28,7 +28,7 @@ const serviceCards = [
     ...getServiceCard("ai-automation", "/services#ai-automation", "chip"),
   },
   {
-    ...getServiceCard("training", "/services#training", "book"),
+    ...getServiceCard("design", "/services#design", "book"),
   },
   {
     ...getServiceCard("consulting", "/services#consulting", "headset"),

@@ -1,11 +1,11 @@
 export type Service = {
   slug: string;
-  group: "Websites" | "Software" | "Design" | "Training" | "Support";
+  group: "Websites" | "Software" | "Design" | "Support";
   title: string;
   summary: string;
   items: string[];
   audience: string;
-  cta: "Request a quote" | "Book a session";
+  cta: "Request a quote";
 };
 
 export const services: Service[] = [
@@ -106,7 +106,7 @@ export const services: Service[] = [
       "Data cleaning and connection",
       "Live dashboards",
       "Reports your team can read",
-      "Training on how to use them",
+      "Guidance on how to use them",
     ],
     audience: "Teams that track sales, operations or performance",
     cta: "Request a quote",
@@ -125,20 +125,6 @@ export const services: Service[] = [
     ],
     audience: "Startups, businesses and new brands",
     cta: "Request a quote",
-  },
-  {
-    slug: "training",
-    group: "Training",
-    title: "Tech Training and Mentorship",
-    summary:
-      "Hands-on training in web development, software, and AI for students, teams, and organisations.",
-    items: [
-      "Student mentorship, including final-year project guidance (you stay the author: we guide, you build and present)",
-      "Bootcamps and short courses in web development, software, and AI and automation",
-      "Corporate and team training",
-    ],
-    audience: "University students first, then teams and organisations",
-    cta: "Book a session",
   },
   {
     slug: "care-plans",
