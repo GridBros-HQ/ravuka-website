@@ -4,9 +4,10 @@ import PageHeader from "@/components/sections/PageHeader";
 import ScholaraxCard from "@/components/sections/ScholaraxCard";
 
 export const metadata = {
-  title: "Products",
+  title: "Scholarax School Software",
   description:
-    "Scholarax is Ravuka's first software product, a live school management system for Kenyan schools.",
+    "Discover Scholarax, Ravuka's live school management system for Kenyan schools, with academic and finance suites and pricing from KES 80 per student per term.",
+  alternates: { canonical: "/products" },
 };
 
 export default function ProductsPage() {

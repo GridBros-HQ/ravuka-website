@@ -15,9 +15,10 @@ const groupAnchors = {
 };
 
 export const metadata = {
-  title: "Services",
+  title: "Digital Services in Kenya",
   description:
-    "Custom technology solutions for businesses and organisations, from websites to AI-powered tools.",
+    "Custom software development in Kenya, website design and development, mobile app development, business systems, AI and automation, dashboards, design, support.",
+  alternates: { canonical: "/services" },
 };
 
 export default function ServicesPage() {

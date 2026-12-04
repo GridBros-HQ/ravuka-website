@@ -12,8 +12,10 @@ import {
 import { siteConfig } from "@/content/site";
 
 export const metadata = {
-  title: "Contact",
-  description: "Tell us about your project, or ask about Scholarax.",
+  title: "Contact Us",
+  description:
+    "Contact Ravuka Technologies to discuss a website, online store, custom software, AI or automation project, or ask about Scholarax, our school management system.",
+  alternates: { canonical: "/contact" },
 };
 
 function formatWhatsAppNumber(number: string) {

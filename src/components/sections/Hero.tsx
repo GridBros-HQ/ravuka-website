@@ -13,8 +13,8 @@ export default function Hero() {
             Software products &amp; services
           </p>
           <h1 className="mt-6 font-display text-4xl font-bold uppercase leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">
-            <span className="block text-brand-green">Smart Software.</span>
-            <span className="block text-brand-cognac">Powerful Possibilities.</span>
+            <span className="block text-brand-green">Software Products</span>
+            <span className="block text-brand-cognac">&amp; Digital Solutions</span>
           </h1>
           <p className="mt-6 max-w-xl text-lg text-brand-ink/80">
             We build innovative software products and digital solutions that help businesses

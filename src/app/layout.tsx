@@ -4,8 +4,12 @@ import Footer from "@/components/layout/Footer";
 import Header from "@/components/layout/Header";
 import OfflineBanner from "@/components/layout/OfflineBanner";
 import CtaBandGate from "@/components/sections/CtaBandGate";
+import { siteConfig } from "@/content/site";
 import { siteUrl } from "@/lib/site-url";
 import "./globals.css";
+
+const siteDescription =
+  "Ravuka Technologies in Kenya builds websites, online stores, custom software, mobile apps, AI tools and dashboards, with design, hosting, support and marketing.";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -31,20 +35,48 @@ const barlow = Barlow_Condensed({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Ravuka Technologies | Build Beyond Boundaries",
+    default:
+      "Ravuka Technologies | Software Development and Digital Solutions in Kenya",
     template: "%s | Ravuka Technologies",
   },
-  description:
-    "Ravuka Technologies builds software products and custom technology solutions for businesses. Build Beyond Boundaries.",
+  description: siteDescription,
+  alternates: { canonical: "/" },
+  robots: { index: true, follow: true },
   openGraph: {
     type: "website",
     siteName: "Ravuka Technologies",
     locale: "en_KE",
-    title: "Ravuka Technologies | Build Beyond Boundaries",
-    description:
-      "Ravuka Technologies builds software products and custom technology solutions for businesses. Build Beyond Boundaries.",
+    url: siteUrl,
   },
   twitter: { card: "summary_large_image" },
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${siteUrl}#organization`,
+      name: siteConfig.name,
+      url: siteUrl,
+      logo: `${siteUrl}/brand/ravuka-logo-dark.svg`,
+      email: siteConfig.contact.email,
+      description: siteDescription,
+      areaServed: "Kenya",
+      sameAs: [
+        siteConfig.social.linkedin,
+        siteConfig.social.instagram,
+        siteConfig.social.facebook,
+      ],
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${siteUrl}#website`,
+      name: siteConfig.name,
+      url: siteUrl,
+      publisher: { "@id": `${siteUrl}#organization` },
+    },
+  ],
 };
 
 export const viewport: Viewport = { themeColor: "#0a2b20" };
@@ -61,6 +93,12 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <body className="flex min-h-screen flex-col bg-brand-cream text-brand-ink antialiased">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+          }}
+        />
         <a
           className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:bg-brand-yellow focus:px-4 focus:py-2 focus:text-brand-navy"
           href="#main-content"

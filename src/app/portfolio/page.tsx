@@ -7,8 +7,10 @@ import Card from "@/components/ui/Card";
 import { scholaraxFeatures, scholaraxUrl } from "@/content/scholarax";
 
 export const metadata = {
-  title: "Portfolio",
-  description: "Projects built by Ravuka Technologies, starting with Scholarax.",
+  title: "Ravuka Project Portfolio",
+  description:
+    "Browse projects Ravuka Technologies has built and is permitted to share, including Scholarax, a live school management system built for Kenyan schools.",
+  alternates: { canonical: "/portfolio" },
 };
 
 export default function PortfolioPage() {

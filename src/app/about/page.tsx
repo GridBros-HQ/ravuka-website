@@ -7,9 +7,10 @@ import Card from "@/components/ui/Card";
 import { glassToneOrder } from "@/lib/glass";
 
 export const metadata = {
-  title: "About Ravuka Technologies",
+  title: "About Ravuka",
   description:
-    "A software and technology company building products and solutions that businesses can depend on.",
+    "Learn about Ravuka Technologies, a software company building products and client solutions, including websites, online stores, custom software and AI tools.",
+  alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {

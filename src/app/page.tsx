@@ -1,43 +1,27 @@
+import type { Metadata } from "next";
 import FeaturedProduct from "@/components/sections/FeaturedProduct";
 import Hero from "@/components/sections/Hero";
 import HowWeWork from "@/components/sections/HowWeWork";
 import ServiceHighlights from "@/components/sections/ServiceHighlights";
 import StatsStrip from "@/components/sections/StatsStrip";
 import WhyRavuka from "@/components/sections/WhyRavuka";
-import { siteConfig } from "@/content/site";
-import { team } from "@/content/team";
-import { siteUrl } from "@/lib/site-url";
+
+export const metadata: Metadata = {
+  title: "Software Development in Kenya",
+  description:
+    "Ravuka Technologies builds software products, websites, online stores, custom software, mobile apps, AI tools and dashboards for Kenyan businesses and teams.",
+  alternates: { canonical: "/" },
+};
 
 export default function Home() {
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    name: "Ravuka Technologies",
-    url: siteUrl,
-    slogan: "Build Beyond Boundaries.",
-    email: siteConfig.contact.email,
-    sameAs: [
-      siteConfig.social.linkedin,
-      siteConfig.social.instagram,
-      siteConfig.social.facebook,
-    ],
-    founder: team.map((member) => ({ "@type": "Person", name: member.name })),
-  };
-
   return (
-    <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <div>
-        <Hero />
-        <StatsStrip />
-        <ServiceHighlights />
-        <FeaturedProduct />
-        <HowWeWork />
-        <WhyRavuka />
-      </div>
-    </>
+    <div>
+      <Hero />
+      <StatsStrip />
+      <ServiceHighlights />
+      <FeaturedProduct />
+      <HowWeWork />
+      <WhyRavuka />
+    </div>
   );
 }
