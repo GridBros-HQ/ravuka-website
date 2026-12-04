@@ -79,7 +79,7 @@ export default function ContactPage() {
                     </span>
                     <span className="text-inherit opacity-90">LinkedIn:</span>
                     <a
-                      aria-label="Ravuka on LinkedIn (opens in a new tab)"
+                      aria-label="Ravuka Technologies on LinkedIn (opens in a new tab)"
                       className="min-h-11 py-2 font-semibold text-inherit underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current"
                       href={linkedin}
                       target="_blank"
@@ -96,7 +96,7 @@ export default function ContactPage() {
                     </span>
                     <span className="text-inherit opacity-90">Instagram:</span>
                     <a
-                      aria-label="Ravuka on Instagram (opens in a new tab)"
+                      aria-label="Ravuka Technologies on Instagram (opens in a new tab)"
                       className="min-h-11 py-2 font-semibold text-inherit underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current"
                       href={instagram}
                       target="_blank"
@@ -113,7 +113,7 @@ export default function ContactPage() {
                     </span>
                     <span className="text-inherit opacity-90">Facebook:</span>
                     <a
-                      aria-label="Ravuka on Facebook (opens in a new tab)"
+                      aria-label="Ravuka Technologies on Facebook (opens in a new tab)"
                       className="min-h-11 py-2 font-semibold text-inherit underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current"
                       href={facebook}
                       target="_blank"

@@ -6,8 +6,8 @@ export const siteConfig = {
     whatsapp: "254793843767",
   },
   social: {
-    linkedin: "https://www.linkedin.com/company/gridbroz-technologies",
-    instagram: "https://www.instagram.com/gridbroztech/",
-    facebook: "https://www.facebook.com/share/1Jb3SxEo52/",
+    linkedin: "https://www.linkedin.com/company/ravuka-technologies/",
+    instagram: "https://www.instagram.com/ravuka_tech",
+    facebook: "https://www.facebook.com/share/1E1uR6RLgY/",
   },
 };

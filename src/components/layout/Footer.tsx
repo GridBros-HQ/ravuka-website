@@ -35,7 +35,7 @@ export default function Footer() {
     linkedin
       ? {
           href: linkedin,
-          label: "Ravuka on LinkedIn (opens in a new tab)",
+          label: "Ravuka Technologies on LinkedIn (opens in a new tab)",
           Icon: IconLinkedIn,
           color: "text-[#0A66C2]",
           external: true,
@@ -44,7 +44,7 @@ export default function Footer() {
     instagram
       ? {
           href: instagram,
-          label: "Ravuka on Instagram (opens in a new tab)",
+          label: "Ravuka Technologies on Instagram (opens in a new tab)",
           Icon: IconInstagram,
           color: "text-[#E4405F]",
           external: true,
@@ -53,7 +53,7 @@ export default function Footer() {
     facebook
       ? {
           href: facebook,
-          label: "Ravuka on Facebook (opens in a new tab)",
+          label: "Ravuka Technologies on Facebook (opens in a new tab)",
           Icon: IconFacebook,
           color: "text-[#1877F2]",
           external: true,
