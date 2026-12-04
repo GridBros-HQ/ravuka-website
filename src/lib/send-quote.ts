@@ -9,6 +9,7 @@ export async function sendQuote(
 
   if (!apiKey || !to || !from) return "not-configured";
 
+  const removeLineBreaks = (value: string) => value.replace(/[\r\n]/g, "");
   const service = data.service.replace(/[\u0000-\u001F\u007F-\u009F]/g, "");
   const subject = `New quote request: ${service}`.slice(0, 150);
   const text = [
@@ -23,14 +24,14 @@ export async function sendQuote(
     const response = await fetch("https://api.resend.com/emails", {
       method: "POST",
       headers: {
-        Authorization: `Bearer ${apiKey}`,
+        Authorization: `Bearer ${removeLineBreaks(apiKey)}`,
         "Content-Type": "application/json",
       },
       signal: AbortSignal.timeout(10000),
       body: JSON.stringify({
-        from,
-        to: [to],
-        reply_to: data.email,
+        from: removeLineBreaks(from),
+        to: [removeLineBreaks(to)],
+        reply_to: removeLineBreaks(data.email),
         subject,
         text,
       }),

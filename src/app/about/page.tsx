@@ -103,17 +103,6 @@ export default function AboutPage() {
                       {member.name}
                     </h3>
                     <p className="mt-1 text-sm text-brand-ink/70">{member.role}</p>
-                    {member.role === "Founder and CEO" && (
-                      <a
-                        aria-label={`${member.name} on LinkedIn (opens in a new tab)`}
-                        className="mt-3 inline-block min-h-11 py-2 text-sm font-semibold text-brand-cyan underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-cyan"
-                        href="https://www.linkedin.com/in/cornellious-saiyalel-19b234339"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                      >
-                        LinkedIn
-                      </a>
-                    )}
                   </Card>
                 );
               })}

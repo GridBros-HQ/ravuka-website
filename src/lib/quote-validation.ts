@@ -36,10 +36,10 @@ export function validateQuote(
 
   if (
     typeof source.email !== "string" ||
-    data.email.length > 200 ||
+    data.email.length > 254 ||
     !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)
   ) {
-    errors.email = "Enter a valid email address (up to 200 characters).";
+    errors.email = "Enter a valid email address (up to 254 characters).";
   }
 
   if (
@@ -53,17 +53,17 @@ export function validateQuote(
   if (
     typeof source.service !== "string" ||
     data.service.length === 0 ||
-    data.service.length > 100
+    data.service.length > 200
   ) {
-    errors.service = "Choose a service (up to 100 characters).";
+    errors.service = "Choose a service (up to 200 characters).";
   }
 
   if (
     typeof source.message !== "string" ||
     data.message.length < 10 ||
-    data.message.length > 2000
+    data.message.length > 3000
   ) {
-    errors.message = "Enter project details between 10 and 2000 characters.";
+    errors.message = "Enter project details between 10 and 3000 characters.";
   }
 
   return Object.keys(errors).length > 0
