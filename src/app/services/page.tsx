@@ -1,9 +1,12 @@
 import Container from "@/components/layout/Container";
+import Faq from "@/components/sections/Faq";
 import PageHeader from "@/components/sections/PageHeader";
 import Badge from "@/components/ui/Badge";
 import Button from "@/components/ui/Button";
 import Card from "@/components/ui/Card";
+import { faqs } from "@/content/faqs";
 import { services } from "@/content/services";
+import { siteUrl } from "@/lib/site-url";
 
 const groups = ["Websites", "Software", "Design", "Support"] as const;
 
@@ -12,6 +15,19 @@ const groupAnchors = {
   Software: "custom-software",
   Design: "design",
   Support: "care-plans",
+};
+
+const faqPageJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: faqs.map((faq) => ({
+    "@type": "Question",
+    name: faq.question,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: faq.answer,
+    },
+  })),
 };
 
 export const metadata = {
@@ -170,6 +186,13 @@ export default function ServicesPage() {
           })}
         </Container>
       </section>
+      <Faq />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(faqPageJsonLd).replace(/</g, "\\u003c"),
+        }}
+      />
     </>
   );
 }

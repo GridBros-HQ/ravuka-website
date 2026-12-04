@@ -4,6 +4,7 @@ import Footer from "@/components/layout/Footer";
 import Header from "@/components/layout/Header";
 import OfflineBanner from "@/components/layout/OfflineBanner";
 import CtaBandGate from "@/components/sections/CtaBandGate";
+import { services } from "@/content/services";
 import { siteConfig } from "@/content/site";
 import { siteUrl } from "@/lib/site-url";
 import "./globals.css";
@@ -56,13 +57,17 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "Organization",
-      "@id": `${siteUrl}#organization`,
+      "@id": `${siteUrl}/#organization`,
       name: siteConfig.name,
       url: siteUrl,
-      logo: `${siteUrl}/brand/ravuka-logo-dark.svg`,
+      logo: {
+        "@type": "ImageObject",
+        url: `${siteUrl}/brand/ravuka-logo-dark.svg`,
+      },
       email: siteConfig.contact.email,
       description: siteDescription,
       areaServed: "Kenya",
+      knowsAbout: services.map((service) => service.title),
       sameAs: [
         siteConfig.social.linkedin,
         siteConfig.social.instagram,
@@ -71,10 +76,10 @@ const jsonLd = {
     },
     {
       "@type": "WebSite",
-      "@id": `${siteUrl}#website`,
+      "@id": `${siteUrl}/#website`,
       name: siteConfig.name,
       url: siteUrl,
-      publisher: { "@id": `${siteUrl}#organization` },
+      publisher: { "@id": `${siteUrl}/#organization` },
     },
   ],
 };
