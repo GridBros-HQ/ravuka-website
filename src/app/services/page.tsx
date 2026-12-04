@@ -6,7 +6,6 @@ import Button from "@/components/ui/Button";
 import Card from "@/components/ui/Card";
 import { faqs } from "@/content/faqs";
 import { services } from "@/content/services";
-import { siteUrl } from "@/lib/site-url";
 
 const groups = ["Websites", "Software", "Design", "Support"] as const;
 

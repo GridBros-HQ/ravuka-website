@@ -6,9 +6,12 @@ Ravuka Technologies provides websites and online stores, custom software, mobile
 
 ## Main pages
 
-- https://ravuka.tech/ — Ravuka Technologies' digital services for businesses and organisations.
-- https://ravuka.tech/services — Websites, software, design, and support services.
-- https://ravuka.tech/contact — Contact Ravuka Technologies to request a quote.
+- https://ravuka.tech/ - Ravuka Technologies' digital services for businesses and organisations.
+- https://ravuka.tech/products - Discover Scholarax, Ravuka's live school management system for Kenyan schools, with academic and finance suites and pricing from KES 80 per student per term.
+- https://ravuka.tech/about - Learn about Ravuka Technologies, a software company building products and client solutions, including websites, online stores, custom software and AI tools.
+- https://ravuka.tech/services - Websites, software, design, and support services.
+- https://ravuka.tech/portfolio - Browse projects Ravuka Technologies has built and is permitted to share, including Scholarax, a live school management system built for Kenyan schools.
+- https://ravuka.tech/contact - Contact Ravuka Technologies to request a quote.
 
 ## Contact
 
