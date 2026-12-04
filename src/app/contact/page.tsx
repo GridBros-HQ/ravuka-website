@@ -2,7 +2,6 @@ import Container from "@/components/layout/Container";
 import QuoteForm from "@/components/forms/QuoteForm";
 import PageHeader from "@/components/sections/PageHeader";
 import Card from "@/components/ui/Card";
-import CopyEmailButton from "@/components/ui/CopyEmailButton";
 import {
   IconFacebook,
   IconInstagram,
@@ -45,16 +44,13 @@ export default function ContactPage() {
                       <IconMail className="size-5 text-brand-cognac" />
                     </span>
                     <span className="text-inherit opacity-90">Email:</span>
-                    <div className="flex flex-wrap items-center gap-3">
-                      <a
-                        aria-label="Email Ravuka"
-                        className="min-h-11 min-w-0 break-all py-2 font-semibold text-inherit underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current"
-                        href={`mailto:${email}`}
-                      >
-                        {email}
-                      </a>
-                      <CopyEmailButton email={email} />
-                    </div>
+                    <a
+                      aria-label="Email Ravuka"
+                      className="min-h-11 min-w-0 break-all py-2 font-semibold text-inherit underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current"
+                      href={`mailto:${email}`}
+                    >
+                      {email}
+                    </a>
                   </li>
                 )}
                 {whatsapp && (
