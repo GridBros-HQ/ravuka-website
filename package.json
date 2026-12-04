@@ -30,6 +30,6 @@
     "prettier": "^3.9.10",
     "tailwindcss": "^4",
     "typescript": "^5",
-    "wrangler": "^4.169.1"
+    "wrangler": "^4.170.0"
   }
 }
