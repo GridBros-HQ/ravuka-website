@@ -1,35 +1,42 @@
 import Container from "@/components/layout/Container";
 import { cn } from "@/lib/cn";
-import { glassBase, glassToneOrder, glassTones } from "@/lib/glass";
+import { getCardTone } from "@/lib/card-tones";
+import { glassBase } from "@/lib/glass";
 
 const reasons = [
   {
     title: "Built around real needs",
     description: "We start with your business problem, not with a template.",
+    tone: 0,
   },
   {
     title: "Modern, maintainable software",
     description:
       "Clean code and current tools that are easier to maintain and extend.",
+    tone: 1,
   },
   {
     title: "User-focused design",
     description:
       "Interfaces that are clear, accessible and comfortable to use.",
+    tone: 2,
   },
   {
     title: "Clear communication",
     description:
       "Plain language and regular updates throughout the project.",
+    tone: 1,
   },
   {
     title: "Scalable architecture",
     description: "Technical foundations that can grow with your business.",
+    tone: 2,
   },
   {
     title: "Long-term support",
     description:
       "Help with hosting, maintenance and improvements after launch.",
+    tone: 0,
   },
 ];
 
@@ -67,24 +74,41 @@ export default function WhyRavuka() {
           How we approach every project.
         </p>
         <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {reasons.map((reason, index) => (
-            <article
-              key={reason.title}
-              className={cn(
-                "flex h-full flex-col rounded-2xl p-6",
-                glassBase,
-                glassTones[glassToneOrder[index % glassToneOrder.length]],
-              )}
-            >
-              <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-current/30 bg-current/15 text-inherit">
-                <CheckCircleIcon />
-              </span>
-              <h3 className="mt-4 font-display text-lg font-bold text-inherit">
-                {reason.title}
-              </h3>
-              <p className="mt-2 text-sm text-inherit opacity-90">{reason.description}</p>
-            </article>
-          ))}
+          {reasons.map((reason) => {
+            const tone = getCardTone(reason.tone);
+
+            return (
+              <article
+                key={reason.title}
+                className={cn(
+                  "flex h-full flex-col rounded-2xl p-6",
+                  glassBase,
+                  tone.background,
+                  tone.border,
+                )}
+              >
+                <span
+                  className={cn(
+                    "flex size-10 shrink-0 items-center justify-center rounded-xl border border-current/30 bg-current/15",
+                    tone.accent,
+                  )}
+                >
+                  <CheckCircleIcon />
+                </span>
+                <h3
+                  className={cn(
+                    "mt-4 font-display text-lg font-bold",
+                    tone.heading,
+                  )}
+                >
+                  {reason.title}
+                </h3>
+                <p className={cn("mt-2 text-sm", tone.body)}>
+                  {reason.description}
+                </p>
+              </article>
+            );
+          })}
         </div>
       </Container>
     </section>
