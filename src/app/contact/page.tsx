@@ -129,27 +129,6 @@ export default function ContactPage() {
               <h2 className="font-display text-xl font-bold text-inherit">
                 Request a quotation
               </h2>
-              <p className="mt-3 text-inherit opacity-90">
-                To help us respond quickly, include:
-              </p>
-              <ul className="mt-5 space-y-2">
-                {[
-                  "The type of project (website, online store, custom software, AI or automation)",
-                  "What you want to achieve",
-                  "Your preferred timeline",
-                ].map((item) => (
-                  <li
-                    className="flex items-start gap-3 text-inherit opacity-90"
-                    key={item}
-                  >
-                    <span
-                      aria-hidden="true"
-                      className="mt-2 size-2 shrink-0 rounded-full bg-current/60"
-                    />
-                    {item}
-                  </li>
-                ))}
-              </ul>
               <QuoteForm />
             </Card>
           </div>
