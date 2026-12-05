@@ -5,6 +5,7 @@
   --color-brand-green-deep: #0a2b20;
   --color-brand-green-soft: #1f5a45;
   --color-brand-cognac: #a6532e;
+  --color-brand-cognac-deep: color-mix(in srgb, var(--color-brand-cognac) 90%, black);
   --color-brand-cognac-light: #e39a69;
   --color-brand-cream: #f6efe2;
   --color-brand-sand: #e9dfcc;

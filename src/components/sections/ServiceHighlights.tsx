@@ -1,7 +1,8 @@
 import Link from "next/link";
 
 import Container from "@/components/layout/Container";
-import { glassBase, glassToneOrder, glassTones } from "@/lib/glass";
+import { getCardTone } from "@/lib/card-tones";
+import { glassBase } from "@/lib/glass";
 import { cn } from "@/lib/cn";
 import { services } from "@/content/services";
 
@@ -108,37 +109,53 @@ export default function ServiceHighlights() {
           Software solutions and technology services we deliver for clients.
         </p>
         <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {serviceCards.map((card, index) => (
-            <Link
-              key={card.href}
-              href={card.href}
-              style={{ animationDelay: `${(index + 1) * 0.1}s` }}
-              className={cn(
-                "group flex h-full flex-col rounded-2xl p-5",
-                glassBase,
-                glassTones[glassToneOrder[index % glassToneOrder.length]],
-                "motion-safe:transition-transform hover:shadow-2xl motion-safe:hover:-translate-y-0.5 motion-safe:animate-fade-up focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current",
-              )}
-            >
-              <div className="flex items-center gap-2">
-                <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-current/30 bg-current/15 text-inherit">
-                  <ServiceIcon name={card.icon} />
+          {serviceCards.map((card, index) => {
+            const tone = getCardTone(index);
+
+            return (
+              <Link
+                key={card.href}
+                href={card.href}
+                style={{ animationDelay: `${(index + 1) * 0.1}s` }}
+                className={cn(
+                  "group flex h-full flex-col rounded-2xl p-5",
+                  glassBase,
+                  tone.background,
+                  tone.border,
+                  tone.body,
+                  "motion-safe:transition-transform hover:shadow-2xl motion-safe:hover:-translate-y-0.5 motion-safe:animate-fade-up focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current",
+                )}
+              >
+                <div className="flex items-center gap-2">
+                  <span className="flex size-10 shrink-0 items-center justify-center rounded-xl border border-current/30 bg-current/15 text-inherit">
+                    <ServiceIcon name={card.icon} />
+                  </span>
+                </div>
+                <h3
+                  className={cn(
+                    "mt-4 min-h-[3.5rem] line-clamp-2 text-balance font-display text-lg font-bold",
+                    tone.heading,
+                  )}
+                >
+                  {card.title}
+                </h3>
+                <p className={cn("mt-2 text-sm", tone.body)}>{card.summary}</p>
+                {card.slug === "websites" && (
+                  <p className={cn("mt-2 text-sm font-semibold", tone.body)}>
+                    From KES 10,000
+                  </p>
+                )}
+                <span
+                  className={cn(
+                    "mt-auto inline-flex items-center gap-2 pt-4 text-sm font-semibold underline underline-offset-4",
+                    tone.accent,
+                  )}
+                >
+                  Learn more <span aria-hidden="true">→</span>
                 </span>
-              </div>
-              <h3 className="mt-4 min-h-[3.5rem] line-clamp-2 text-balance font-display text-lg font-bold text-inherit">
-                {card.title}
-              </h3>
-              <p className="mt-2 text-sm text-inherit opacity-90">{card.summary}</p>
-              {card.slug === "websites" && (
-                <p className="mt-2 text-sm font-semibold text-inherit">
-                  From KES 10,000
-                </p>
-              )}
-              <span className="mt-auto inline-flex items-center gap-2 pt-4 text-sm font-semibold text-inherit underline underline-offset-4">
-                Learn more <span aria-hidden="true">→</span>
-              </span>
-            </Link>
-          ))}
+              </Link>
+            );
+          })}
         </div>
       </Container>
     </section>

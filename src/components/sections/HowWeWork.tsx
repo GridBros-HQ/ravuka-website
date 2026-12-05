@@ -1,6 +1,7 @@
 import Container from "@/components/layout/Container";
 import { cn } from "@/lib/cn";
-import { glassBase, glassToneOrder, glassTones } from "@/lib/glass";
+import { getCardTone } from "@/lib/card-tones";
+import { glassBase } from "@/lib/glass";
 
 const steps = [
   {
@@ -46,24 +47,30 @@ export default function HowWeWork() {
           A clear process from first conversation to launch and beyond.
         </p>
         <ol className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
-          {steps.map((step, index) => (
-            <li
-              key={step.number}
-              className={cn(
-                "flex h-full flex-col rounded-2xl p-5",
-                glassBase,
-                glassTones[glassToneOrder[index % glassToneOrder.length]],
-              )}
-            >
-              <span className="font-display text-3xl font-extrabold text-inherit">
-                {step.number}
-              </span>
-              <h3 className="mt-3 font-display text-lg font-bold text-inherit">
-                {step.title}
-              </h3>
-              <p className="mt-2 text-sm text-inherit opacity-90">{step.description}</p>
-            </li>
-          ))}
+          {steps.map((step, index) => {
+            const tone = getCardTone(index);
+
+            return (
+              <li
+                key={step.number}
+                className={cn(
+                  "flex h-full flex-col rounded-2xl p-5",
+                  glassBase,
+                  tone.background,
+                  tone.border,
+                  tone.body,
+                )}
+              >
+                <span className={cn("font-display text-3xl font-extrabold", tone.accent)}>
+                  {step.number}
+                </span>
+                <h3 className={cn("mt-3 font-display text-lg font-bold", tone.heading)}>
+                  {step.title}
+                </h3>
+                <p className={cn("mt-2 text-sm", tone.body)}>{step.description}</p>
+              </li>
+            );
+          })}
         </ol>
       </Container>
     </section>
